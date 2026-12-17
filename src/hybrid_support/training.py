@@ -41,6 +41,7 @@ class TrainingSummary:
     loss_per_epoch: list[float]
     seconds: float
     adapter_sha256: str
+    adapter_bytes: int
 
 
 def encode(tokenizer, example: dict, max_len: int):
@@ -130,6 +131,7 @@ def train(settings: Settings, seed: int, epochs: int | None = None, log=print) -
         loss_per_epoch=losses,
         seconds=seconds,
         adapter_sha256=_sha_dir(out_dir),
+        adapter_bytes=(out_dir / "adapter_model.safetensors").stat().st_size,
     )
     text = json.dumps(asdict(summary), indent=2) + "\n"
     (out_dir / "training_summary.json").write_text(text)

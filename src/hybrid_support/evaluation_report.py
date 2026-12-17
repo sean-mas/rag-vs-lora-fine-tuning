@@ -457,11 +457,7 @@ def write_evaluation_report() -> str:
     )
 
     # Cost
-    sizes = []
-    for t in training:
-        f = ROOT / t["adapter_path"] / "adapter_model.safetensors"
-        if f.exists():
-            sizes.append(f.stat().st_size / 1e6)
+    sizes = [t["adapter_bytes"] / 1e6 for t in training if t.get("adapter_bytes")]
     few_shot_words = sum(len(FEW_SHOT[k].split()) for k in ("evidence", "question", "answer"))
     lat = {a: answer_metrics(v["stress"][a])["latency"] for a in ["S1", "S2", "S3"]}
     add(

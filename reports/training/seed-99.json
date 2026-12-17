@@ -42,5 +42,6 @@
     0.4943
   ],
   "seconds": 9.5,
-  "adapter_sha256": "b67577d51bf398b7112e2f2589d12b03df3e7b81f23e70cf24b09f3a3947e796"
+  "adapter_sha256": "b67577d51bf398b7112e2f2589d12b03df3e7b81f23e70cf24b09f3a3947e796",
+  "adapter_bytes": 1858776
 }
