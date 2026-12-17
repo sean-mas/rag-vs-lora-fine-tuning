@@ -9,7 +9,7 @@ from .config import REPORTS
 from .metrics import ABSTAINED, ANSWERED, REJECTED
 
 RUNS = REPORTS / "runs"
-SET_LABELS = {"cases": "Given (14)", "stress": "Stress (40)", "counterfactual": "Counterfactual (12)"}
+SET_LABELS = {"cases": "Given (14)", "stress": "Stress (40)", "counterfactual": "Changed policies (12)"}
 ARM_ORDER = ["S0", "S1", "S2", "S3"]
 
 FAILURES = {
@@ -264,7 +264,8 @@ def results_chart() -> str:
 
     v = case_runs(load_runs(), "verdict")
     sets = [s for s in SET_LABELS if s in v]
-    colors = {"S0": "#9aa3b2", "S1": "#5b6270", "S2": "#e8a33d", "S3": "#0a5cff"}
+    colors = {"S0": "#d5dae1", "S1": "#9aa5b4", "S2": "#6b88b3", "S3": "#0b2545"}
+    plt.rcParams["font.family"] = ["Helvetica Neue", "Arial", "DejaVu Sans"]
     labels = {
         "S0": "Base, no retrieval",
         "S1": "Baseline RAG",
@@ -293,15 +294,28 @@ def results_chart() -> str:
             label=labels[arm],
             yerr=err,
             capsize=3,
-            error_kw={"elinewidth": 1, "ecolor": "#10131a"},
+            error_kw={"elinewidth": 0.8, "ecolor": "#5a6472"},
         )
         for k, (x, y) in enumerate(zip(xs, ys, strict=True)):
             top = y + (hi[k] if arm == "S3" else 0)
-            ax.text(x, top + 0.015, f"{y:.2f}", ha="center", va="bottom", fontsize=7)
+            ax.text(
+                x,
+                top + 0.015,
+                f"{y:.2f}",
+                ha="center",
+                va="bottom",
+                fontsize=7.5,
+                color="#0b2545" if arm == "S3" else "#3d4653",
+                fontweight="bold" if arm == "S3" else "normal",
+            )
     ax.set_xticks(range(len(sets)), [SET_LABELS[s] for s in sets])
-    ax.set_ylabel("Task score (share of cases fully right)")
+    ax.set_ylabel("Task score (share of cases fully right)", color="#3d4653")
     ax.set_ylim(0, 0.75)
-    ax.spines[["top", "right"]].set_visible(False)
+    ax.spines[["top", "right", "left"]].set_visible(False)
+    ax.spines["bottom"].set_color("#9aa5b4")
+    ax.tick_params(colors="#3d4653", length=0)
+    ax.yaxis.grid(True, color="#e6e9ee", linewidth=0.6)
+    ax.set_axisbelow(True)
     ax.legend(fontsize=8, frameon=False, ncol=2, loc="upper left")
     fig.tight_layout()
     path = REPORTS.parent / "docs" / "images" / "results.png"

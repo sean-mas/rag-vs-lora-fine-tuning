@@ -12,7 +12,7 @@ S0 = base model without retrieval · S1 = baseline RAG · S2 = RAG + one worked 
 |---|---:|---:|---:|---:|
 | Given (14) | 0.000 | 0.143 | 0.214 | 0.429 (0.36–0.50) |
 | Stress (40) | 0.000 | 0.150 | 0.250 | 0.275 (0.23–0.33) |
-| Counterfactual (12) | 0.000 | 0.000 | 0.250 | 0.483 (0.42–0.67) |
+| Changed policies (12) | 0.000 | 0.000 | 0.250 | 0.483 (0.42–0.67) |
 
 ## Supported questions answered right / should-refuse questions refused
 
@@ -20,7 +20,7 @@ S0 = base model without retrieval · S1 = baseline RAG · S2 = RAG + one worked 
 |---|---:|---:|---:|---:|
 | Given (14) | 0.000 | 0.000 | 0.100 | 0.400 (0.30–0.50) |
 | Stress (40) | 0.000 | 0.000 | 0.148 | 0.170 (0.11–0.22) |
-| Counterfactual (12) | 0.000 | 0.000 | 0.250 | 0.483 (0.42–0.67) |
+| Changed policies (12) | 0.000 | 0.000 | 0.250 | 0.483 (0.42–0.67) |
 
 | Set | S0 | S1 | S2 | S3 |
 |---|---:|---:|---:|---:|
@@ -51,7 +51,7 @@ S0 = base model without retrieval · S1 = baseline RAG · S2 = RAG + one worked 
 |---|---:|---:|---:|---:|
 | Given (14) | 0.000 | 0.143 | 0.214 | 0.429 (0.36–0.50) |
 | Stress (40) | 0.000 | 0.100 | 0.225 | 0.225 (0.15–0.28) |
-| Counterfactual (12) | 0.000 | 0.000 | 0.250 | 0.483 (0.42–0.67) |
+| Changed policies (12) | 0.000 | 0.000 | 0.250 | 0.483 (0.42–0.67) |
 
 ## Forgetting check (no retrieval, no support prompt)
 

@@ -42,6 +42,7 @@ No ports, no Docker. Qdrant will run in local in-memory mode, rebuilt by every c
 | scoring anything | Use `metrics.py` (rules rung); every rule has a unit test on hand-made answers. Terms: whole words, case-insensitive, `a\|b` = either | `src/hybrid_support/metrics.py` |
 | starting a milestone | Read `docs/adlc/intent.md` and `plan.md`; one PR per milestone, squash-merged after CI is green | `docs/adlc/` |
 | adding a CLI command or workflow | Add it to this file in the same PR; `tests/test_claude_md.py` fails otherwise | this file |
+| choosing or changing a model (generator, embedder, judge) | The owner decides, asked explicitly with trade-offs; never inherit a default silently | `docs/decisions.md` |
 | writing a number into README, docs or slides | It must come from saved results: README results block via `hybrid write-report` (drift test), slides via `scripts/build_slides.py`; never typed by hand | `reports/` |
 | looking at the course reference | Read it to cross-check, never copy code from `solution/` | `solution/` (ignored) |
 | making a choice with an alternative | Record choice, why, and what was not picked | `docs/decisions.md` |
@@ -72,5 +73,6 @@ Course conventions: `checkout@v6`, `setup-uv@v7` with uv 0.13.5, `permissions` a
 - M4 (benchmark, traces, error analysis) merged: stress task score S0 0.00, S1 0.15, S2 0.25, S3 0.275 (seed range 0.23–0.33). Owner's 20 labels in `data/labels/owner_labels.json`.
 - M5 merged: verdict **Reject** (C1 gain +0.025 < +0.10); hybrid beats baseline RAG by +0.125 on stress. Judge: 25 S3 stress answers ungraded (Groq 100 requests/day); re-run `hybrid judge` + `hybrid write-report`.
 - M6 merged; `v1.0.0` released (private): adapter retrained in CI, report, verdict. `policy-change.yml` demo run flagged 7 of 16 training rows.
-- Optional next: SmolLM2-360M as an extra comparison; finish the judge on 25 answers (`hybrid judge`, Groq 100 requests/day); decide on making the repo public.
+- 2026-12-17 owner decisions: story = deliberate small-model experiment; **no more models and no more benchmark runs** (360M and cloud baselines out of scope). Slides restyled as a consulting deck.
+- Last step before going public: finish the judge on the ungraded answers (`hybrid judge`, Groq 100 requests/day), then `hybrid write-report` and `uv run python scripts/build_slides.py`, PR, then the owner makes the repo public.
 - Open: deadline (Q1); adapter on Hugging Face Hub needs the owner's token and OK (Q6).

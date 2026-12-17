@@ -70,3 +70,9 @@ A different model family from SmolLM2, on the free tier the owner already uses. 
 ### 18. Bootstrap over cases and seeds, McNemar as a second view
 The C1 interval resamples both the 40 cases and the 5 adapter seeds, so it carries training noise as well as case noise. McNemar on the per-case majority vote is reported too; with few discordant cases it is the weaker test and is not used for the verdict.
 *Not picked:* a t-test on five seed scores (ignores case noise), resampling cases only (ignores seed noise).
+
+### 19. Frame the project as a deliberate small-model experiment; no further models or runs
+
+*Chosen (owner, 2026-12-17):* present the 135M model as the point of the experiment (how far does a laptop-sized model get with RAG and fine-tuning?) and stop here: no SmolLM2-360M run, no cloud-model baseline, no further benchmark runs. Only the outstanding judge calls are finished.
+*Why:* the question is about the low end, and the verdict was fixed by a pre-registered rule; more models would add a different study, not a better answer to this one. The model was originally the course's default, kept by the pre-registered rule; from now on the owner picks every model explicitly.
+*Not picked:* a 360M comparison (would test model size, not fine-tuning), a Groq 70B "ceiling" line (cannot carry the adapter, so it answers a different question).
