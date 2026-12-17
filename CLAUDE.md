@@ -71,6 +71,6 @@ Course conventions: `checkout@v6`, `setup-uv@v7` with uv 0.13.5, `permissions` a
 - M3 (training, generation, arms, smoke CI) merged: 5 adapters, loss 1.60 -> 0.51, 0.34% trainable. Pre-registered model check: S1 0.15, S2 0.25, S3 0.275 on stress, so 135M stays.
 - M4 (benchmark, traces, error analysis) merged: stress task score S0 0.00, S1 0.15, S2 0.25, S3 0.275 (seed range 0.23–0.33). Owner's 20 labels in `data/labels/owner_labels.json`.
 - M5 merged: verdict **Reject** (C1 gain +0.025 < +0.10); hybrid beats baseline RAG by +0.125 on stress. Judge: 25 S3 stress answers ungraded (Groq 100 requests/day); re-run `hybrid judge` + `hybrid write-report`.
-- M6 on branch `m6-release`: README with generated results, slides, `policy-check` + `policy-change.yml`, `release.yml`.
-- Next: tag `v1.0.0` (private release); optional 360M comparison; finish judge on 25 answers.
-- Open: deadline (Q1), Hugging Face token for publishing the adapter (Q6, needed at M6).
+- M6 merged; `v1.0.0` released (private): adapter retrained in CI, report, verdict. `policy-change.yml` demo run flagged 7 of 16 training rows.
+- Optional next: SmolLM2-360M as an extra comparison; finish the judge on 25 answers (`hybrid judge`, Groq 100 requests/day); decide on making the repo public.
+- Open: deadline (Q1); adapter on Hugging Face Hub needs the owner's token and OK (Q6).
