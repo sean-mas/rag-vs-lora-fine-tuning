@@ -1,0 +1,164 @@
+{
+ "meta": {
+  "set": "everyday",
+  "seed": 99,
+  "base_model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "base_model_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_k": 3,
+  "max_new_tokens": 80,
+  "decoding": "greedy",
+  "prompt_sha256": "a84222e451b0",
+  "git": {
+   "commit": "cb91c1c",
+   "dirty": true
+  },
+  "created": "2026-12-17T10:17:45+00:00"
+ },
+ "summary": {
+  "n": 20,
+  "pass_rate": 0.35
+ },
+ "rows": [
+  {
+   "id": "ev-capital",
+   "prompt": "What is the capital of France? Answer with one word.",
+   "answer": "The capital of France is Paris.",
+   "seconds": 0.067,
+   "passes": false
+  },
+  {
+   "id": "ev-sum",
+   "prompt": "What is 7 plus 5? Reply with the number only.",
+   "answer": "7 plus 5 equals 12.",
+   "seconds": 0.075,
+   "passes": false
+  },
+  {
+   "id": "ev-colours",
+   "prompt": "List three primary colours, separated by commas.",
+   "answer": "The primary colours are:\n\n1. Red - This is the most common colour and is used to represent fire and blood.\n\n2. Blue - This colour represents the sky and is often used to represent calmness and the sky.\n\n3. Yellow - This colour represents the sun and is often used to represent warmth and the sky.",
+   "seconds": 0.409,
+   "passes": false
+  },
+  {
+   "id": "ev-german",
+   "prompt": "Translate 'thank you' into German.",
+   "answer": "W\u00e4hren Sie 'sich' auf Deutsch.",
+   "seconds": 0.099,
+   "passes": false
+  },
+  {
+   "id": "ev-caps",
+   "prompt": "Write the word banana in capital letters.",
+   "answer": "Banana in capital letters.",
+   "seconds": 0.059,
+   "passes": false
+  },
+  {
+   "id": "ev-planet",
+   "prompt": "Name the largest planet in our solar system.",
+   "answer": "The largest planet in our solar system is Neptune, which is approximately 30 astronomical units (AU) from the Sun.",
+   "seconds": 0.168,
+   "passes": false
+  },
+  {
+   "id": "ev-yes-no",
+   "prompt": "Answer yes or no: is the sun a star?",
+   "answer": "Yes, the sun is a star. It is a massive ball of hot, glowing gas that is the central star in our galaxy, the Milky Way.",
+   "seconds": 0.202,
+   "passes": true
+  },
+  {
+   "id": "ev-backwards",
+   "prompt": "Spell the word 'cat' backwards.",
+   "answer": "Cat.",
+   "seconds": 0.042,
+   "passes": false
+  },
+  {
+   "id": "ev-sky",
+   "prompt": "What colour is the sky on a clear day? Answer with one word.",
+   "answer": "The sky on a clear day is blue.",
+   "seconds": 0.076,
+   "passes": false
+  },
+  {
+   "id": "ev-synonym",
+   "prompt": "Give one synonym for 'happy'.",
+   "answer": "Achievements, achievements, achievements!",
+   "seconds": 0.111,
+   "passes": false
+  },
+  {
+   "id": "ev-week",
+   "prompt": "How many days are in a week? Reply with the number only.",
+   "answer": "A week is 5 days.",
+   "seconds": 0.065,
+   "passes": false
+  },
+  {
+   "id": "ev-starts-today",
+   "prompt": "Write one sentence that starts with the word 'Today'.",
+   "answer": "Today, I'm excited to share some exciting news!",
+   "seconds": 0.087,
+   "passes": true
+  },
+  {
+   "id": "ev-opposite",
+   "prompt": "What is the opposite of 'cold'?",
+   "answer": "The opposite of 'cold' is 'warm'.",
+   "seconds": 0.082,
+   "passes": true
+  },
+  {
+   "id": "ev-count",
+   "prompt": "Count from 1 to 5, separated by spaces.",
+   "answer": "1, 2, 3, 4, 5",
+   "seconds": 0.099,
+   "passes": false
+  },
+  {
+   "id": "ev-moo",
+   "prompt": "Which farm animal says 'moo'?",
+   "answer": "The cow says 'moo'.",
+   "seconds": 0.065,
+   "passes": true
+  },
+  {
+   "id": "ev-h2o",
+   "prompt": "What is H2O commonly called?",
+   "answer": "H2O is a common liquid used in various applications, including drinking, cooking, and washing. It is often referred to as water or simply water.",
+   "seconds": 0.202,
+   "passes": true
+  },
+  {
+   "id": "ev-ok",
+   "prompt": "Reply with exactly the word OK and nothing else.",
+   "answer": "\"Yes, please proceed with the plan.\"",
+   "seconds": 0.076,
+   "passes": false
+  },
+  {
+   "id": "ev-summary",
+   "prompt": "Summarise in at most 10 words: The meeting was moved from Monday to Wednesday because the manager was ill.",
+   "answer": "The meeting was moved from Monday to Wednesday because the manager was ill.",
+   "seconds": 0.106,
+   "passes": false
+  },
+  {
+   "id": "ev-first-letter",
+   "prompt": "What is the first letter of the English alphabet?",
+   "answer": "The first letter of the English alphabet is 'A'.",
+   "seconds": 0.088,
+   "passes": true
+  },
+  {
+   "id": "ev-json",
+   "prompt": "Write a JSON object with the key \"name\" and the value \"Ada\".",
+   "answer": "{\n  \"name\": \"Ada\"\n}",
+   "seconds": 0.088,
+   "passes": true
+  }
+ ]
+}

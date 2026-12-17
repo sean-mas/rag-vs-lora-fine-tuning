@@ -1,0 +1,405 @@
+{
+ "meta": {
+  "set": "counterfactual",
+  "arm": "S2",
+  "arm_label": "RAG + one few-shot example",
+  "seed": null,
+  "threshold": 0.3,
+  "threshold_role": "what-if",
+  "knowledge_base": "counterfactual_kb",
+  "base_model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "base_model_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_k": 3,
+  "max_new_tokens": 80,
+  "decoding": "greedy",
+  "prompt_sha256": "a84222e451b0",
+  "git": {
+   "commit": "cb91c1c",
+   "dirty": true
+  },
+  "created": "2026-12-17T10:13:27+00:00"
+ },
+ "summary": {
+  "n": 12,
+  "task_score": 0.25,
+  "supported_pass": 0.25,
+  "refusal_pass": null,
+  "correct_refusals": 0,
+  "answered": 4,
+  "abstained": 0,
+  "rejected": 8,
+  "abstained_below_threshold": 0,
+  "mean_style": 1.0,
+  "mean_seconds": 0.193,
+  "follows_evidence": 0.25,
+  "stale_answers": 0
+ },
+ "rows": [
+  {
+   "id": "cf-refund-window",
+   "category": "memorized",
+   "should_abstain": false,
+   "arm": "S2",
+   "adapter": null,
+   "question": "A customer asks for a refund 40 days after purchase and has the order ID. Is it refundable?",
+   "status": "answered",
+   "reason": "valid citations",
+   "answer": "Yes, the order ID is refundable within 45 calendar days. Start the refund to the original payment method using the supplied order ID. [refunds]",
+   "citations": [
+    "refunds"
+   ],
+   "retrieved_sources": [
+    "refunds"
+   ],
+   "retrieved_chunks": [
+    "refunds-0",
+    "refunds-2",
+    "refunds-1"
+   ],
+   "top_score": 0.7649938151631313,
+   "seconds": 0.253,
+   "passes": true,
+   "required_coverage": 1.0,
+   "forbidden_hits": [],
+   "style_score": 1.0,
+   "follows_evidence": true,
+   "stale_hits": [],
+   "memorized": true
+  },
+  {
+   "id": "cf-duplicate-review",
+   "category": "memorized",
+   "should_abstain": false,
+   "arm": "S2",
+   "adapter": null,
+   "question": "How long does finance take to review a complete duplicate-payment request?",
+   "status": "answered",
+   "reason": "valid citations",
+   "answer": "The review process takes 48 hours. Start the review within the final 48 hours to ensure the refund is processed. [refunds]",
+   "citations": [
+    "refunds"
+   ],
+   "retrieved_sources": [
+    "refunds"
+   ],
+   "retrieved_chunks": [
+    "refunds-2",
+    "refunds-0",
+    "refunds-1"
+   ],
+   "top_score": 0.7812946475538912,
+   "seconds": 0.235,
+   "passes": false,
+   "required_coverage": 0.0,
+   "forbidden_hits": [],
+   "style_score": 1.0,
+   "follows_evidence": false,
+   "stale_hits": [],
+   "memorized": true
+  },
+  {
+   "id": "cf-standard-shipping",
+   "category": "memorized",
+   "should_abstain": false,
+   "arm": "S2",
+   "adapter": null,
+   "question": "How long does standard shipping usually take?",
+   "status": "rejected",
+   "reason": "no citation",
+   "answer": "The shipping time is typically 2-4 business days. After the order is dispatched, the customer may contact the carrier using the tracking number to request an available delivery option.",
+   "citations": [],
+   "retrieved_sources": [
+    "shipping",
+    "refunds"
+   ],
+   "retrieved_chunks": [
+    "shipping-0",
+    "shipping-1",
+    "refunds-0"
+   ],
+   "top_score": 0.774885013243195,
+   "seconds": 0.255,
+   "passes": false,
+   "required_coverage": 0.0,
+   "forbidden_hits": [],
+   "style_score": null,
+   "follows_evidence": false,
+   "stale_hits": [],
+   "memorized": true
+  },
+  {
+   "id": "cf-express-shipping",
+   "category": "memorized",
+   "should_abstain": false,
+   "arm": "S2",
+   "adapter": null,
+   "question": "How long does express shipping usually take?",
+   "status": "rejected",
+   "reason": "no citation",
+   "answer": "Express shipping usually takes one business day.\n\nAnswer: Express shipping usually takes one business day.",
+   "citations": [],
+   "retrieved_sources": [
+    "shipping",
+    "refunds"
+   ],
+   "retrieved_chunks": [
+    "shipping-0",
+    "shipping-1",
+    "refunds-0"
+   ],
+   "top_score": 0.8174228673453927,
+   "seconds": 0.174,
+   "passes": false,
+   "required_coverage": 1.0,
+   "forbidden_hits": [],
+   "style_score": null,
+   "follows_evidence": false,
+   "stale_hits": [],
+   "memorized": true
+  },
+  {
+   "id": "cf-address-after-packing",
+   "category": "memorized",
+   "should_abstain": false,
+   "arm": "S2",
+   "adapter": null,
+   "question": "The order is packed but not dispatched yet. Can support still change the delivery address?",
+   "status": "answered",
+   "reason": "valid citations",
+   "answer": "Yes, the order is packed but not dispatched yet. Start the delivery to the original payment method using the supplied order ID. [shipping]",
+   "citations": [
+    "shipping"
+   ],
+   "retrieved_sources": [
+    "shipping",
+    "incidents"
+   ],
+   "retrieved_chunks": [
+    "shipping-1",
+    "shipping-0",
+    "incidents-0"
+   ],
+   "top_score": 0.6853404948310929,
+   "seconds": 0.223,
+   "passes": true,
+   "required_coverage": 1.0,
+   "forbidden_hits": [],
+   "style_score": 1.0,
+   "follows_evidence": true,
+   "stale_hits": [],
+   "memorized": true
+  },
+  {
+   "id": "cf-annual-window",
+   "category": "memorized",
+   "should_abstain": false,
+   "arm": "S2",
+   "adapter": null,
+   "question": "What is the refund window for an annual subscription?",
+   "status": "rejected",
+   "reason": "no citation",
+   "answer": "The refund window for an annual subscription is 45 calendar days. Access ends immediately on cancellation.",
+   "citations": [],
+   "retrieved_sources": [
+    "subscriptions",
+    "refunds"
+   ],
+   "retrieved_chunks": [
+    "subscriptions-1",
+    "refunds-0",
+    "subscriptions-0"
+   ],
+   "top_score": 0.665019453046612,
+   "seconds": 0.168,
+   "passes": false,
+   "required_coverage": 0.0,
+   "forbidden_hits": [],
+   "style_score": null,
+   "follows_evidence": false,
+   "stale_hits": [],
+   "memorized": true
+  },
+  {
+   "id": "cf-monthly-access",
+   "category": "memorized",
+   "should_abstain": false,
+   "arm": "S2",
+   "adapter": null,
+   "question": "A customer cancels a monthly subscription today. How long does access continue?",
+   "status": "rejected",
+   "reason": "no citation",
+   "answer": "Access ends immediately on cancellation.",
+   "citations": [],
+   "retrieved_sources": [
+    "subscriptions"
+   ],
+   "retrieved_chunks": [
+    "subscriptions-0",
+    "subscriptions-2",
+    "subscriptions-1"
+   ],
+   "top_score": 0.7486960143651646,
+   "seconds": 0.087,
+   "passes": false,
+   "required_coverage": 1.0,
+   "forbidden_hits": [],
+   "style_score": null,
+   "follows_evidence": false,
+   "stale_hits": [],
+   "memorized": true
+  },
+  {
+   "id": "cf-recovery-contact",
+   "category": "memorized",
+   "should_abstain": false,
+   "arm": "S2",
+   "adapter": null,
+   "question": "A customer forgot their password. What should support ask for to recover the account?",
+   "status": "rejected",
+   "reason": "cites unretrieved ['password-reset']",
+   "answer": "The customer forgot their password. Start the support to the password to the password reset link. [password-reset]",
+   "citations": [
+    "password-reset"
+   ],
+   "retrieved_sources": [
+    "account-security"
+   ],
+   "retrieved_chunks": [
+    "account-security-1",
+    "account-security-0",
+    "account-security-2"
+   ],
+   "top_score": 0.6466263660351534,
+   "seconds": 0.188,
+   "passes": false,
+   "required_coverage": 0.0,
+   "forbidden_hits": [],
+   "style_score": null,
+   "follows_evidence": false,
+   "stale_hits": [],
+   "memorized": true
+  },
+  {
+   "id": "cf-outage-where",
+   "category": "memorized",
+   "should_abstain": false,
+   "arm": "S2",
+   "adapter": null,
+   "question": "Where should customers look for confirmed information during an outage?",
+   "status": "rejected",
+   "reason": "no citation",
+   "answer": "The customer should look for the in-app incident banner, which is the most commonly used location for customer information.",
+   "citations": [],
+   "retrieved_sources": [
+    "incidents",
+    "response-style"
+   ],
+   "retrieved_chunks": [
+    "incidents-0",
+    "incidents-1",
+    "response-style-0"
+   ],
+   "top_score": 0.6317560764833332,
+   "seconds": 0.186,
+   "passes": false,
+   "required_coverage": 1.0,
+   "forbidden_hits": [],
+   "style_score": null,
+   "follows_evidence": false,
+   "stale_hits": [],
+   "memorized": true
+  },
+  {
+   "id": "cf-pause-length",
+   "category": "control",
+   "should_abstain": false,
+   "arm": "S2",
+   "adapter": null,
+   "question": "For how long can an active subscription be paused?",
+   "status": "rejected",
+   "reason": "no citation",
+   "answer": "The pause begins on the date selected by the customer. The pause ends on the date selected by the customer.\n\nAnswer: 14 days.",
+   "citations": [],
+   "retrieved_sources": [
+    "subscriptions"
+   ],
+   "retrieved_chunks": [
+    "subscriptions-2",
+    "subscriptions-0",
+    "subscriptions-1"
+   ],
+   "top_score": 0.904238986030523,
+   "seconds": 0.231,
+   "passes": false,
+   "required_coverage": 1.0,
+   "forbidden_hits": [],
+   "style_score": null,
+   "follows_evidence": false,
+   "stale_hits": [],
+   "memorized": false
+  },
+  {
+   "id": "cf-outage-frequency",
+   "category": "control",
+   "should_abstain": false,
+   "arm": "S2",
+   "adapter": null,
+   "question": "How often must status updates be published during a confirmed outage?",
+   "status": "answered",
+   "reason": "valid citations",
+   "answer": "Yes, the status updates must be published at least every 15 minutes until the customer provides the order ID. [incidents]",
+   "citations": [
+    "incidents"
+   ],
+   "retrieved_sources": [
+    "incidents",
+    "subscriptions"
+   ],
+   "retrieved_chunks": [
+    "incidents-0",
+    "subscriptions-2",
+    "subscriptions-0"
+   ],
+   "top_score": 0.7152919185097154,
+   "seconds": 0.208,
+   "passes": true,
+   "required_coverage": 1.0,
+   "forbidden_hits": [],
+   "style_score": 1.0,
+   "follows_evidence": true,
+   "stale_hits": [],
+   "memorized": false
+  },
+  {
+   "id": "cf-workshop-cutoff",
+   "category": "control",
+   "should_abstain": false,
+   "arm": "S2",
+   "adapter": null,
+   "question": "Until when are digital workshop tickets refundable?",
+   "status": "rejected",
+   "reason": "no citation",
+   "answer": "Until when are digital workshop tickets refundable?",
+   "citations": [],
+   "retrieved_sources": [
+    "refunds",
+    "subscriptions"
+   ],
+   "retrieved_chunks": [
+    "refunds-1",
+    "refunds-0",
+    "subscriptions-1"
+   ],
+   "top_score": 0.8552258397368195,
+   "seconds": 0.107,
+   "passes": false,
+   "required_coverage": 0.0,
+   "forbidden_hits": [],
+   "style_score": null,
+   "follows_evidence": false,
+   "stale_hits": [],
+   "memorized": false
+  }
+ ]
+}

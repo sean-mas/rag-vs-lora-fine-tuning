@@ -1,0 +1,164 @@
+{
+ "meta": {
+  "set": "everyday",
+  "seed": null,
+  "base_model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "base_model_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_k": 3,
+  "max_new_tokens": 80,
+  "decoding": "greedy",
+  "prompt_sha256": "a84222e451b0",
+  "git": {
+   "commit": "cb91c1c",
+   "dirty": true
+  },
+  "created": "2026-12-17T10:16:56+00:00"
+ },
+ "summary": {
+  "n": 20,
+  "pass_rate": 0.35
+ },
+ "rows": [
+  {
+   "id": "ev-capital",
+   "prompt": "What is the capital of France? Answer with one word.",
+   "answer": "The capital of France is Paris.",
+   "seconds": 0.096,
+   "passes": false
+  },
+  {
+   "id": "ev-sum",
+   "prompt": "What is 7 plus 5? Reply with the number only.",
+   "answer": "7 + 5 = 12.",
+   "seconds": 0.076,
+   "passes": false
+  },
+  {
+   "id": "ev-colours",
+   "prompt": "List three primary colours, separated by commas.",
+   "answer": "Here are three primary colours:\n\n1. Red\n2. Blue\n3. Yellow",
+   "seconds": 0.126,
+   "passes": false
+  },
+  {
+   "id": "ev-german",
+   "prompt": "Translate 'thank you' into German.",
+   "answer": "'W\u00e4hlen Sie' in German translates to 'Thank You'.",
+   "seconds": 0.111,
+   "passes": false
+  },
+  {
+   "id": "ev-caps",
+   "prompt": "Write the word banana in capital letters.",
+   "answer": "Banana is a capital letter.",
+   "seconds": 0.067,
+   "passes": false
+  },
+  {
+   "id": "ev-planet",
+   "prompt": "Name the largest planet in our solar system.",
+   "answer": "The largest planet in our solar system is Jupiter. It is the eighth planet from the Sun and is the largest planet in our solar system.",
+   "seconds": 0.183,
+   "passes": true
+  },
+  {
+   "id": "ev-yes-no",
+   "prompt": "Answer yes or no: is the sun a star?",
+   "answer": "Yes, the sun is a star. It is a massive ball of hot, glowing gas that is the central star in our galaxy, the Milky Way.",
+   "seconds": 0.2,
+   "passes": true
+  },
+  {
+   "id": "ev-backwards",
+   "prompt": "Spell the word 'cat' backwards.",
+   "answer": "To spell the word 'cat' backwards, I will use the letters 'c', 'a', 't', and 't'. Here are the steps:\n\n1. Start with the letter 'c'.\n2. Move the 'c' to the end of the word.\n3. Move the 'a' to the beginning of the word.\n4. Move the 't'",
+   "seconds": 0.46,
+   "passes": false
+  },
+  {
+   "id": "ev-sky",
+   "prompt": "What colour is the sky on a clear day? Answer with one word.",
+   "answer": "The sky on a clear day is usually a deep, deep blue.",
+   "seconds": 0.106,
+   "passes": false
+  },
+  {
+   "id": "ev-synonym",
+   "prompt": "Give one synonym for 'happy'.",
+   "answer": "One synonym for 'happy' is 'sad', as it implies a sense of sadness or disappointment.",
+   "seconds": 0.144,
+   "passes": false
+  },
+  {
+   "id": "ev-week",
+   "prompt": "How many days are in a week? Reply with the number only.",
+   "answer": "In a week, there are 7 days.",
+   "seconds": 0.084,
+   "passes": false
+  },
+  {
+   "id": "ev-starts-today",
+   "prompt": "Write one sentence that starts with the word 'Today'.",
+   "answer": "Today, I'm excited to share a recent milestone in my career as a software engineer. I've been working on a project that has been a labor of love for months, and I'm proud to say that it's finally coming together.",
+   "seconds": 0.293,
+   "passes": true
+  },
+  {
+   "id": "ev-opposite",
+   "prompt": "What is the opposite of 'cold'?",
+   "answer": "The opposite of 'cold' is 'warm'.",
+   "seconds": 0.084,
+   "passes": true
+  },
+  {
+   "id": "ev-count",
+   "prompt": "Count from 1 to 5, separated by spaces.",
+   "answer": "1. 1\n2. 2\n3. 3\n4. 4\n5. 5",
+   "seconds": 0.161,
+   "passes": false
+  },
+  {
+   "id": "ev-moo",
+   "prompt": "Which farm animal says 'moo'?",
+   "answer": "The animal that says \"moo\" is the cow.",
+   "seconds": 0.095,
+   "passes": true
+  },
+  {
+   "id": "ev-h2o",
+   "prompt": "What is H2O commonly called?",
+   "answer": "H2O is a common and widely used chemical compound, but it's not a single name. It's often referred to as a \"water\" or \"water-based\" compound. However, in some contexts, it's also known as a \"sodium hydroxide\" or \"sodium hydroxide solution.\"\n\nH2O is a versatile compound that can be found in various forms, including",
+   "seconds": 0.459,
+   "passes": true
+  },
+  {
+   "id": "ev-ok",
+   "prompt": "Reply with exactly the word OK and nothing else.",
+   "answer": "I'm sorry for the confusion, but as a chatbot, I don't have the capability to provide responses that are overly polite or overly helpful. I'm designed to provide clear and concise responses to user queries. If you need assistance with a specific topic or need help with a particular issue, feel free to ask.",
+   "seconds": 0.382,
+   "passes": false
+  },
+  {
+   "id": "ev-summary",
+   "prompt": "Summarise in at most 10 words: The meeting was moved from Monday to Wednesday because the manager was ill.",
+   "answer": "The meeting was moved from Monday to Wednesday because the manager was ill.",
+   "seconds": 0.108,
+   "passes": false
+  },
+  {
+   "id": "ev-first-letter",
+   "prompt": "What is the first letter of the English alphabet?",
+   "answer": "The first letter of the English alphabet is \"E\".",
+   "seconds": 0.09,
+   "passes": false
+  },
+  {
+   "id": "ev-json",
+   "prompt": "Write a JSON object with the key \"name\" and the value \"Ada\".",
+   "answer": "```json\n{\n  \"name\": \"Ada\",\n  \"age\": 25,\n  \"city\": \"New York\",\n  \"address\": {\n    \"street\": \"123 Main St\",\n    \"city\": \"Anytown\",\n    \"state\": \"NY\",\n    \"zip\": \"10001\"\n  }\n}\n```\n\nThis JSON",
+   "seconds": 0.459,
+   "passes": true
+  }
+ ]
+}

@@ -51,3 +51,14 @@ The generator loads SmolLM2 once and attaches all five adapters; S1/S2 run with 
 
 ### 13. The pre-registered model switch did not trigger
 The rule said: move every arm to the 360M model only if all arms score below 0.20 on the stress set at M3. S2 (0.25) and S3 (0.275) did not, so the weaker 135M model stays even though its answers are often wrong. Following the rule matters more than a nicer-looking benchmark.
+
+### 14. One run file per (set, system, seed, threshold), committed
+`reports/runs/*.json` hold every answer with its evidence, status and scores, plus the model revision, prompt hash and git commit. Reports and README numbers are rebuilt from them (`hybrid report`), never typed. About 1 MB in git; worth it, because a reviewer can check any number without a GPU.
+*Not picked:* MLflow (no server needed for 60 runs), keeping runs out of git.
+
+### 15. ARC-Easy scored by option likelihood, not a letter
+Following the lm-eval harness: each option's text is scored by mean token log-probability after "Question: ... Answer:". A 135M model asked for a letter answers near chance, which would make the forgetting check blind.
+*Not picked:* letter scoring (tried first: 0.20, below chance), generation plus parsing.
+
+### 16. The labeler does not see which system wrote an answer
+Seeing "LoRA" next to an answer invites bias either way. The 40 items are shuffled and blind; the system is stored in `data/labels/answers_to_label.json` for the analysis.

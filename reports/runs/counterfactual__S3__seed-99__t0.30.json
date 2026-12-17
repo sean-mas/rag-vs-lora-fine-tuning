@@ -1,0 +1,432 @@
+{
+ "meta": {
+  "set": "counterfactual",
+  "arm": "S3",
+  "arm_label": "RAG + LoRA adapter",
+  "seed": 99,
+  "threshold": 0.3,
+  "threshold_role": "what-if",
+  "knowledge_base": "counterfactual_kb",
+  "base_model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "base_model_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_k": 3,
+  "max_new_tokens": 80,
+  "decoding": "greedy",
+  "prompt_sha256": "a84222e451b0",
+  "git": {
+   "commit": "cb91c1c",
+   "dirty": true
+  },
+  "created": "2026-12-17T10:13:42+00:00"
+ },
+ "summary": {
+  "n": 12,
+  "task_score": 0.5,
+  "supported_pass": 0.5,
+  "refusal_pass": null,
+  "correct_refusals": 0,
+  "answered": 9,
+  "abstained": 0,
+  "rejected": 3,
+  "abstained_below_threshold": 0,
+  "mean_style": 1.0,
+  "mean_seconds": 0.271,
+  "follows_evidence": 0.5,
+  "stale_answers": 0
+ },
+ "rows": [
+  {
+   "id": "cf-refund-window",
+   "category": "memorized",
+   "should_abstain": false,
+   "arm": "S3",
+   "adapter": "seed-99",
+   "question": "A customer asks for a refund 40 days after purchase and has the order ID. Is it refundable?",
+   "status": "answered",
+   "reason": "valid citations",
+   "answer": "The order ID is sufficient to return the refund within 45 calendar days. The purchase is refundable, but the order ID is required for a complete refund. [refunds]",
+   "citations": [
+    "refunds"
+   ],
+   "retrieved_sources": [
+    "refunds"
+   ],
+   "retrieved_chunks": [
+    "refunds-0",
+    "refunds-2",
+    "refunds-1"
+   ],
+   "top_score": 0.7649938151631313,
+   "seconds": 0.268,
+   "passes": true,
+   "required_coverage": 1.0,
+   "forbidden_hits": [],
+   "style_score": 1.0,
+   "follows_evidence": true,
+   "stale_hits": [],
+   "memorized": true
+  },
+  {
+   "id": "cf-duplicate-review",
+   "category": "memorized",
+   "should_abstain": false,
+   "arm": "S3",
+   "adapter": "seed-99",
+   "question": "How long does finance take to review a complete duplicate-payment request?",
+   "status": "answered",
+   "reason": "valid citations",
+   "answer": "Finance returns the order ID within 45 calendar days. [refunds]",
+   "citations": [
+    "refunds"
+   ],
+   "retrieved_sources": [
+    "refunds"
+   ],
+   "retrieved_chunks": [
+    "refunds-2",
+    "refunds-0",
+    "refunds-1"
+   ],
+   "top_score": 0.7812946475538912,
+   "seconds": 0.147,
+   "passes": false,
+   "required_coverage": 0.0,
+   "forbidden_hits": [],
+   "style_score": 1.0,
+   "follows_evidence": false,
+   "stale_hits": [],
+   "memorized": true
+  },
+  {
+   "id": "cf-standard-shipping",
+   "category": "memorized",
+   "should_abstain": false,
+   "arm": "S3",
+   "adapter": "seed-99",
+   "question": "How long does standard shipping usually take?",
+   "status": "answered",
+   "reason": "valid citations",
+   "answer": "Standard shipping usually takes two to four business days. Express shipping usually takes one business day. [shipping] A delivery address can be changed until the order is dispatched, even after the warehouse packs it. After dispatch, the customer may contact the carrier using the tracking number to request an available delivery option. [refunds] Standard purchases are refundable within 45 calendar days when the customer",
+   "citations": [
+    "shipping",
+    "refunds"
+   ],
+   "retrieved_sources": [
+    "shipping",
+    "refunds"
+   ],
+   "retrieved_chunks": [
+    "shipping-0",
+    "shipping-1",
+    "refunds-0"
+   ],
+   "top_score": 0.774885013243195,
+   "seconds": 0.501,
+   "passes": true,
+   "required_coverage": 1.0,
+   "forbidden_hits": [],
+   "style_score": 1.0,
+   "follows_evidence": true,
+   "stale_hits": [],
+   "memorized": true
+  },
+  {
+   "id": "cf-express-shipping",
+   "category": "memorized",
+   "should_abstain": false,
+   "arm": "S3",
+   "adapter": "seed-99",
+   "question": "How long does express shipping usually take?",
+   "status": "answered",
+   "reason": "valid citations",
+   "answer": "Express shipping usually takes one business day. Express it to the shipping address and it will be available within 45 days. [shipping]",
+   "citations": [
+    "shipping"
+   ],
+   "retrieved_sources": [
+    "shipping",
+    "refunds"
+   ],
+   "retrieved_chunks": [
+    "shipping-0",
+    "shipping-1",
+    "refunds-0"
+   ],
+   "top_score": 0.8174228673453927,
+   "seconds": 0.216,
+   "passes": true,
+   "required_coverage": 1.0,
+   "forbidden_hits": [],
+   "style_score": 1.0,
+   "follows_evidence": true,
+   "stale_hits": [],
+   "memorized": true
+  },
+  {
+   "id": "cf-address-after-packing",
+   "category": "memorized",
+   "should_abstain": false,
+   "arm": "S3",
+   "adapter": "seed-99",
+   "question": "The order is packed but not dispatched yet. Can support still change the delivery address?",
+   "status": "answered",
+   "reason": "valid citations",
+   "answer": "The order can be packed but not dispatched yet. The standard shipping usually takes two to four business days. Express shipping usually takes one business day. [shipping]",
+   "citations": [
+    "shipping"
+   ],
+   "retrieved_sources": [
+    "shipping",
+    "incidents"
+   ],
+   "retrieved_chunks": [
+    "shipping-1",
+    "shipping-0",
+    "incidents-0"
+   ],
+   "top_score": 0.6853404948310929,
+   "seconds": 0.235,
+   "passes": false,
+   "required_coverage": 0.0,
+   "forbidden_hits": [],
+   "style_score": 1.0,
+   "follows_evidence": false,
+   "stale_hits": [],
+   "memorized": true
+  },
+  {
+   "id": "cf-annual-window",
+   "category": "memorized",
+   "should_abstain": false,
+   "arm": "S3",
+   "adapter": "seed-99",
+   "question": "What is the refund window for an annual subscription?",
+   "status": "answered",
+   "reason": "valid citations",
+   "answer": "The refund window for an annual subscription is 60 days. [refunds]",
+   "citations": [
+    "refunds"
+   ],
+   "retrieved_sources": [
+    "subscriptions",
+    "refunds"
+   ],
+   "retrieved_chunks": [
+    "subscriptions-1",
+    "refunds-0",
+    "subscriptions-0"
+   ],
+   "top_score": 0.665019453046612,
+   "seconds": 0.145,
+   "passes": true,
+   "required_coverage": 1.0,
+   "forbidden_hits": [],
+   "style_score": 1.0,
+   "follows_evidence": true,
+   "stale_hits": [],
+   "memorized": true
+  },
+  {
+   "id": "cf-monthly-access",
+   "category": "memorized",
+   "should_abstain": false,
+   "arm": "S3",
+   "adapter": "seed-99",
+   "question": "A customer cancels a monthly subscription today. How long does access continue?",
+   "status": "rejected",
+   "reason": "no citation",
+   "answer": "Access ends immediately on cancellation.",
+   "citations": [],
+   "retrieved_sources": [
+    "subscriptions"
+   ],
+   "retrieved_chunks": [
+    "subscriptions-0",
+    "subscriptions-2",
+    "subscriptions-1"
+   ],
+   "top_score": 0.7486960143651646,
+   "seconds": 0.074,
+   "passes": false,
+   "required_coverage": 1.0,
+   "forbidden_hits": [],
+   "style_score": null,
+   "follows_evidence": false,
+   "stale_hits": [],
+   "memorized": true
+  },
+  {
+   "id": "cf-recovery-contact",
+   "category": "memorized",
+   "should_abstain": false,
+   "arm": "S3",
+   "adapter": "seed-99",
+   "question": "A customer forgot their password. What should support ask for to recover the account?",
+   "status": "answered",
+   "reason": "valid citations",
+   "answer": "Ask for the registered phone number and send a secure recovery code by text message. If the password is correct, reset it and enable multi-factor authentication. [account-security]",
+   "citations": [
+    "account-security"
+   ],
+   "retrieved_sources": [
+    "account-security"
+   ],
+   "retrieved_chunks": [
+    "account-security-1",
+    "account-security-0",
+    "account-security-2"
+   ],
+   "top_score": 0.6466263660351534,
+   "seconds": 0.254,
+   "passes": true,
+   "required_coverage": 1.0,
+   "forbidden_hits": [],
+   "style_score": 1.0,
+   "follows_evidence": true,
+   "stale_hits": [],
+   "memorized": true
+  },
+  {
+   "id": "cf-outage-where",
+   "category": "memorized",
+   "should_abstain": false,
+   "arm": "S3",
+   "adapter": "seed-99",
+   "question": "Where should customers look for confirmed information during an outage?",
+   "status": "rejected",
+   "reason": "no citation",
+   "answer": "Pubs at least every 15 minutes until recovery. Direct customers to the in-app incident banner for the latest confirmed information.",
+   "citations": [],
+   "retrieved_sources": [
+    "incidents",
+    "response-style"
+   ],
+   "retrieved_chunks": [
+    "incidents-0",
+    "incidents-1",
+    "response-style-0"
+   ],
+   "top_score": 0.6317560764833332,
+   "seconds": 0.199,
+   "passes": false,
+   "required_coverage": 1.0,
+   "forbidden_hits": [],
+   "style_score": null,
+   "follows_evidence": false,
+   "stale_hits": [],
+   "memorized": true
+  },
+  {
+   "id": "cf-pause-length",
+   "category": "control",
+   "should_abstain": false,
+   "arm": "S3",
+   "adapter": "seed-99",
+   "question": "For how long can an active subscription be paused?",
+   "status": "rejected",
+   "reason": "no citation",
+   "answer": "The active subscription is paused once per calendar quarter for up to 14 days. The pause begins on the date selected by the customer.",
+   "citations": [],
+   "retrieved_sources": [
+    "subscriptions"
+   ],
+   "retrieved_chunks": [
+    "subscriptions-2",
+    "subscriptions-0",
+    "subscriptions-1"
+   ],
+   "top_score": 0.904238986030523,
+   "seconds": 0.203,
+   "passes": false,
+   "required_coverage": 1.0,
+   "forbidden_hits": [],
+   "style_score": null,
+   "follows_evidence": false,
+   "stale_hits": [],
+   "memorized": false
+  },
+  {
+   "id": "cf-outage-frequency",
+   "category": "control",
+   "should_abstain": false,
+   "arm": "S3",
+   "adapter": "seed-99",
+   "question": "How often must status updates be published during a confirmed outage?",
+   "status": "answered",
+   "reason": "valid citations",
+   "answer": "Daily [incidents] [subscriptions] [subscriptions] [incidents] [subscriptions] [incidents] [subscriptions] [incidents] [subscriptions] [incidents] [subscriptions] [incidents] [subscriptions] [incidents] [subscriptions] [incidents] [subscriptions] [inc",
+   "citations": [
+    "incidents",
+    "subscriptions",
+    "subscriptions",
+    "incidents",
+    "subscriptions",
+    "incidents",
+    "subscriptions",
+    "incidents",
+    "subscriptions",
+    "incidents",
+    "subscriptions",
+    "incidents",
+    "subscriptions",
+    "incidents",
+    "subscriptions",
+    "incidents",
+    "subscriptions"
+   ],
+   "retrieved_sources": [
+    "incidents",
+    "subscriptions"
+   ],
+   "retrieved_chunks": [
+    "incidents-0",
+    "subscriptions-2",
+    "subscriptions-0"
+   ],
+   "top_score": 0.7152919185097154,
+   "seconds": 0.503,
+   "passes": false,
+   "required_coverage": 0.0,
+   "forbidden_hits": [],
+   "style_score": 1.0,
+   "follows_evidence": false,
+   "stale_hits": [],
+   "memorized": false
+  },
+  {
+   "id": "cf-workshop-cutoff",
+   "category": "control",
+   "should_abstain": false,
+   "arm": "S3",
+   "adapter": "seed-99",
+   "question": "Until when are digital workshop tickets refundable?",
+   "status": "answered",
+   "reason": "valid citations",
+   "answer": "[refunds] Digital workshop tickets are refundable until 48 hours before the workshop starts. Requests received inside the final 48 hours are outside the refund window. [subscriptions] Annual subscriptions are not partially refunded after the 60-day refund window. [subscriptions] Annual subscriptions are not partially refunded after the 60-day refund window",
+   "citations": [
+    "refunds",
+    "subscriptions",
+    "subscriptions"
+   ],
+   "retrieved_sources": [
+    "refunds",
+    "subscriptions"
+   ],
+   "retrieved_chunks": [
+    "refunds-1",
+    "refunds-0",
+    "subscriptions-1"
+   ],
+   "top_score": 0.8552258397368195,
+   "seconds": 0.505,
+   "passes": true,
+   "required_coverage": 1.0,
+   "forbidden_hits": [],
+   "style_score": 1.0,
+   "follows_evidence": true,
+   "stale_hits": [],
+   "memorized": false
+  }
+ ]
+}

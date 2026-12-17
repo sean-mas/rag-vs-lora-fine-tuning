@@ -164,6 +164,52 @@ def smoke(seed: int) -> None:
 
 
 @main.command()
+@click.option("--seeds", default=None, help="Comma-separated adapter seeds (default: all five).")
+@click.option("--arms", default=None, help="Comma-separated arms, e.g. S1,S3 (default: S0-S3).")
+@click.option("--no-forgetting", is_flag=True, help="Skip the everyday + ARC-Easy forgetting check.")
+@click.option("--forgetting-only", is_flag=True, help="Run only the forgetting check.")
+def benchmark(seeds: str | None, arms: str | None, no_forgetting: bool, forgetting_only: bool) -> None:
+    """Run every system on every eval set; write reports/runs/*.json (at the verdict and what-if thresholds)."""
+    from .benchmark import run_benchmark
+
+    paths = run_benchmark(
+        load_settings(),
+        seeds=[int(s) for s in seeds.split(",")] if seeds else None,
+        arms=arms.split(",") if arms else None,
+        forgetting=not no_forgetting,
+        log=click.echo,
+        case_sets=not forgetting_only,
+    )
+    click.echo(f"wrote {len(paths)} run files to reports/runs/")
+
+
+@main.command()
+def report() -> None:
+    """Rebuild benchmark.md, error_analysis.md and traces.html from reports/runs/*.json (no model needed)."""
+    from .benchmark_report import write_benchmark_report
+
+    paths = write_benchmark_report()
+    if not paths:
+        raise click.ClickException("No run files in reports/runs/: run `uv run hybrid benchmark` first.")
+    for path in paths:
+        click.echo(f"wrote {path}")
+
+
+@main.command("sample-labels")
+def sample_labels() -> None:
+    """Draw the 40 answers the owner labels by hand (data/labels/answers_to_label.json)."""
+    from collections import Counter
+
+    from .labeling import SAMPLE_FILE, write_sample
+
+    items = write_sample()
+    click.echo(f"wrote {len(items)} items to {SAMPLE_FILE.relative_to(SAMPLE_FILE.parents[2])}")
+    click.echo(f"by system: {dict(Counter(i['arm'] for i in items))}")
+    click.echo(f"by set: {dict(Counter(i['set'] for i in items))}")
+    click.echo(f"rule-based pass: {sum(i['rule_passes'] for i in items)} of {len(items)}")
+
+
+@main.command()
 @click.option("--yes", is_flag=True, help="Confirm the owner approved the eval sets.")
 def freeze(yes: bool) -> None:
     """Write data/evaluation/eval.lock (SHA-256 per file). Only after the owner's M1 approval."""
