@@ -236,9 +236,38 @@ def verdict() -> None:
 @main.command("write-report")
 def write_report() -> None:
     """Write reports/evaluation_report.md (the brief's decision report) from saved results only."""
-    from .evaluation_report import write_evaluation_report
+    from .evaluation_report import update_readme, write_evaluation_report
 
     click.echo(f"wrote {write_evaluation_report()}")
+    if update_readme():
+        click.echo("updated the results block in README.md")
+
+
+@main.command("policy-check")
+@click.option("--kb", "kb_dir", default=None, help="Policy folder to check (default: data/knowledge_base).")
+@click.option("--strict", is_flag=True, help="Exit 1 when training rows are stale.")
+def policy_check(kb_dir: str | None, strict: bool) -> None:
+    """After a policy change: which training rows (and so the adapter) quote values that changed?"""
+    from pathlib import Path
+
+    from .config import KB_DIR
+    from .policy_check import stale_training_rows
+
+    rows = stale_training_rows(Path(kb_dir) if kb_dir else KB_DIR)
+    if not rows:
+        click.echo(
+            "Retrieval is current and no training example quotes a changed value: the adapter is up to date."
+        )
+        return
+    ids = sorted({r["id"] for r in rows})
+    click.echo(
+        f"{len(ids)} training examples quote policy values that changed. Retrieval already uses the new text;"
+    )
+    click.echo("the adapter was trained on the old one: update these rows, retrain, re-run the benchmark.\n")
+    for r in rows:
+        click.echo(f"  {r['id']:<24} [{r['source']}] {r['why']}: {r['sentence']}")
+    if strict:
+        raise SystemExit(1)
 
 
 @main.command("sample-labels")
