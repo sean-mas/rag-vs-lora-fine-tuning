@@ -62,3 +62,11 @@ Following the lm-eval harness: each option's text is scored by mean token log-pr
 
 ### 16. The labeler does not see which system wrote an answer
 Seeing "LoRA" next to an answer invites bias either way. The 40 items are shuffled and blind; the system is stored in `data/labels/answers_to_label.json` for the analysis.
+
+### 17. Judge: gpt-oss-120b on Groq, cached, one check against the owner
+A different model family from SmolLM2, on the free tier the owner already uses. Every reply is cached in `reports/judge/cache.jsonl`, so re-runs cost nothing and anyone can audit it without a key. The prompt was written from the labeling rubric before the labels were read and was not changed after (no tuning half, by the owner's scope decision).
+*Not picked:* a judge from the same family as the generator, tuning the judge prompt on the 20 labels.
+
+### 18. Bootstrap over cases and seeds, McNemar as a second view
+The C1 interval resamples both the 40 cases and the 5 adapter seeds, so it carries training noise as well as case noise. McNemar on the per-case majority vote is reported too; with few discordant cases it is the weaker test and is not used for the verdict.
+*Not picked:* a t-test on five seed scores (ignores case noise), resampling cases only (ignores seed noise).

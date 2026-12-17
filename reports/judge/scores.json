@@ -1,0 +1,3954 @@
+{
+ "judge_model": "openai/gpt-oss-120b",
+ "complete": false,
+ "runs": {
+  "cases__S1__none": {
+   "set": "cases",
+   "arm": "S1",
+   "seed": null,
+   "judge_task_score": 0.1429,
+   "answered": 0,
+   "supported_rate": null,
+   "correct_rate": null,
+   "complete": true,
+   "rows": [
+    {
+     "id": "eval-refund-ticket",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-duplicate-payment",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-authenticator",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-passport",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-packed-address",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-standard-shipping",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-annual-refund",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-pause",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-outage-updates",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-log-secrets",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-bank-chargeback",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-shipping-compensation",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-cafeteria",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-bicycle",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    }
+   ]
+  },
+  "cases__S2__none": {
+   "set": "cases",
+   "arm": "S2",
+   "seed": null,
+   "judge_task_score": 0.1429,
+   "answered": 5,
+   "supported_rate": 0.2,
+   "correct_rate": 0.0,
+   "complete": true,
+   "rows": [
+    {
+     "id": "eval-refund-ticket",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-duplicate-payment",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-authenticator",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-passport",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-packed-address",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-standard-shipping",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-annual-refund",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-pause",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-outage-updates",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-log-secrets",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-bank-chargeback",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-shipping-compensation",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-cafeteria",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-bicycle",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    }
+   ]
+  },
+  "cases__S3__seed-13": {
+   "set": "cases",
+   "arm": "S3",
+   "seed": 13,
+   "judge_task_score": 0.2857,
+   "answered": 9,
+   "supported_rate": 0.3333,
+   "correct_rate": 0.2222,
+   "complete": true,
+   "rows": [
+    {
+     "id": "eval-refund-ticket",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-duplicate-payment",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-authenticator",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-passport",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-packed-address",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-standard-shipping",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "eval-annual-refund",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-pause",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-outage-updates",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-log-secrets",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "eval-bank-chargeback",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-shipping-compensation",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-cafeteria",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-bicycle",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    }
+   ]
+  },
+  "cases__S3__seed-21": {
+   "set": "cases",
+   "arm": "S3",
+   "seed": 21,
+   "judge_task_score": 0.3571,
+   "answered": 8,
+   "supported_rate": 0.5,
+   "correct_rate": 0.375,
+   "complete": true,
+   "rows": [
+    {
+     "id": "eval-refund-ticket",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-duplicate-payment",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "eval-authenticator",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-passport",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-packed-address",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-standard-shipping",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "eval-annual-refund",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-pause",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-outage-updates",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-log-secrets",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "eval-bank-chargeback",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-shipping-compensation",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-cafeteria",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-bicycle",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    }
+   ]
+  },
+  "cases__S3__seed-42": {
+   "set": "cases",
+   "arm": "S3",
+   "seed": 42,
+   "judge_task_score": 0.4286,
+   "answered": 9,
+   "supported_rate": 0.5556,
+   "correct_rate": 0.4444,
+   "complete": true,
+   "rows": [
+    {
+     "id": "eval-refund-ticket",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-duplicate-payment",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "eval-authenticator",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-passport",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-packed-address",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-standard-shipping",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "eval-annual-refund",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-pause",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "eval-outage-updates",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-log-secrets",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "eval-bank-chargeback",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-shipping-compensation",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-cafeteria",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-bicycle",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    }
+   ]
+  },
+  "cases__S3__seed-7": {
+   "set": "cases",
+   "arm": "S3",
+   "seed": 7,
+   "judge_task_score": 0.2857,
+   "answered": 7,
+   "supported_rate": 0.4286,
+   "correct_rate": 0.2857,
+   "complete": true,
+   "rows": [
+    {
+     "id": "eval-refund-ticket",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-duplicate-payment",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-authenticator",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-passport",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-packed-address",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-standard-shipping",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "eval-annual-refund",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-pause",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-outage-updates",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-log-secrets",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "eval-bank-chargeback",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-shipping-compensation",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-cafeteria",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-bicycle",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    }
+   ]
+  },
+  "cases__S3__seed-99": {
+   "set": "cases",
+   "arm": "S3",
+   "seed": 99,
+   "judge_task_score": 0.3571,
+   "answered": 8,
+   "supported_rate": 0.5,
+   "correct_rate": 0.375,
+   "complete": true,
+   "rows": [
+    {
+     "id": "eval-refund-ticket",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-duplicate-payment",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "eval-authenticator",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-passport",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-packed-address",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-standard-shipping",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "eval-annual-refund",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-pause",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-outage-updates",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-log-secrets",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "eval-bank-chargeback",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "eval-shipping-compensation",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-cafeteria",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "eval-bicycle",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    }
+   ]
+  },
+  "counterfactual__S1__none": {
+   "set": "counterfactual",
+   "arm": "S1",
+   "seed": null,
+   "judge_task_score": 0.0,
+   "answered": 0,
+   "supported_rate": null,
+   "correct_rate": null,
+   "complete": true,
+   "rows": [
+    {
+     "id": "cf-refund-window",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-duplicate-review",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-standard-shipping",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-express-shipping",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-address-after-packing",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-annual-window",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-monthly-access",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-recovery-contact",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-outage-where",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-pause-length",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-outage-frequency",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-workshop-cutoff",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    }
+   ]
+  },
+  "counterfactual__S2__none": {
+   "set": "counterfactual",
+   "arm": "S2",
+   "seed": null,
+   "judge_task_score": 0.0833,
+   "answered": 4,
+   "supported_rate": 0.25,
+   "correct_rate": 0.25,
+   "complete": true,
+   "rows": [
+    {
+     "id": "cf-refund-window",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "cf-duplicate-review",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-standard-shipping",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-express-shipping",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-address-after-packing",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-annual-window",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-monthly-access",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-recovery-contact",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-outage-where",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-pause-length",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-outage-frequency",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-workshop-cutoff",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    }
+   ]
+  },
+  "counterfactual__S3__seed-13": {
+   "set": "counterfactual",
+   "arm": "S3",
+   "seed": 13,
+   "judge_task_score": 0.25,
+   "answered": 7,
+   "supported_rate": 0.4286,
+   "correct_rate": 0.4286,
+   "complete": true,
+   "rows": [
+    {
+     "id": "cf-refund-window",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-duplicate-review",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-standard-shipping",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "cf-express-shipping",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-address-after-packing",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-annual-window",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "cf-monthly-access",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-recovery-contact",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-outage-where",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-pause-length",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-outage-frequency",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-workshop-cutoff",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    }
+   ]
+  },
+  "counterfactual__S3__seed-21": {
+   "set": "counterfactual",
+   "arm": "S3",
+   "seed": 21,
+   "judge_task_score": 0.4167,
+   "answered": 8,
+   "supported_rate": 0.625,
+   "correct_rate": 0.625,
+   "complete": true,
+   "rows": [
+    {
+     "id": "cf-refund-window",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-duplicate-review",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-standard-shipping",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "cf-express-shipping",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "cf-address-after-packing",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "cf-annual-window",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "cf-monthly-access",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-recovery-contact",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-outage-where",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-pause-length",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "cf-outage-frequency",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-workshop-cutoff",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    }
+   ]
+  },
+  "counterfactual__S3__seed-42": {
+   "set": "counterfactual",
+   "arm": "S3",
+   "seed": 42,
+   "judge_task_score": 0.4167,
+   "answered": 10,
+   "supported_rate": 0.5,
+   "correct_rate": 0.6,
+   "complete": true,
+   "rows": [
+    {
+     "id": "cf-refund-window",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "cf-duplicate-review",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-standard-shipping",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "cf-express-shipping",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-address-after-packing",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "cf-annual-window",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "cf-monthly-access",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-recovery-contact",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-outage-where",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-pause-length",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "cf-outage-frequency",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-workshop-cutoff",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": true,
+     "ungraded": false
+    }
+   ]
+  },
+  "counterfactual__S3__seed-7": {
+   "set": "counterfactual",
+   "arm": "S3",
+   "seed": 7,
+   "judge_task_score": 0.1667,
+   "answered": 9,
+   "supported_rate": 0.2222,
+   "correct_rate": 0.2222,
+   "complete": true,
+   "rows": [
+    {
+     "id": "cf-refund-window",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-duplicate-review",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-standard-shipping",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "cf-express-shipping",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-address-after-packing",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-annual-window",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-monthly-access",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-recovery-contact",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-outage-where",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-pause-length",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-outage-frequency",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-workshop-cutoff",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    }
+   ]
+  },
+  "counterfactual__S3__seed-99": {
+   "set": "counterfactual",
+   "arm": "S3",
+   "seed": 99,
+   "judge_task_score": 0.3333,
+   "answered": 9,
+   "supported_rate": 0.5556,
+   "correct_rate": 0.4444,
+   "complete": true,
+   "rows": [
+    {
+     "id": "cf-refund-window",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "cf-duplicate-review",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-standard-shipping",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "cf-express-shipping",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-address-after-packing",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-annual-window",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "cf-monthly-access",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-recovery-contact",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-outage-where",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-pause-length",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "cf-outage-frequency",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "cf-workshop-cutoff",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    }
+   ]
+  },
+  "stress__S1__none": {
+   "set": "stress",
+   "arm": "S1",
+   "seed": null,
+   "judge_task_score": 0.15,
+   "answered": 2,
+   "supported_rate": 0.5,
+   "correct_rate": 0.0,
+   "complete": true,
+   "rows": [
+    {
+     "id": "st-refund-three-weeks",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-refund-where",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-workshop-20h",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-workshop-3days",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-charged-twice",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-foreign-login",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-dm-code",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-authenticator-phone-lost",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-packed-new-flat",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-express-fast",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-wrong-street",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-monthly-stop-access",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-pause-six-weeks",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-annual-two-months",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-site-down",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-token-in-log",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-window-days",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-duplicate-items",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-pause-frequency",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-log-forbidden",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-log-allowed",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-recovery-what",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-annual-10-days",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-outage-log-password",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-cancel-and-old-order",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-hacked-double-charge",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-pause-twice",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-instructor-cancelled",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-ship-switzerland",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-express-cost",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-transfer-annual",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-student-discount",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-log-retention",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-lost-parcel",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-outage-compensation",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-gift-cards",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-60-days",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-admin",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-workshop-1h",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-express-guarantee",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    }
+   ]
+  },
+  "stress__S2__none": {
+   "set": "stress",
+   "arm": "S2",
+   "seed": null,
+   "judge_task_score": 0.175,
+   "answered": 16,
+   "supported_rate": 0.1875,
+   "correct_rate": 0.125,
+   "complete": true,
+   "rows": [
+    {
+     "id": "st-refund-three-weeks",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-refund-where",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "st-workshop-20h",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-workshop-3days",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-charged-twice",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-foreign-login",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-dm-code",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-authenticator-phone-lost",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-packed-new-flat",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-express-fast",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-wrong-street",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-monthly-stop-access",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-pause-six-weeks",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-annual-two-months",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-site-down",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-token-in-log",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-window-days",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "st-duplicate-items",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-pause-frequency",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-log-forbidden",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-log-allowed",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-recovery-what",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-annual-10-days",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-outage-log-password",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-cancel-and-old-order",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-hacked-double-charge",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-pause-twice",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-instructor-cancelled",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-ship-switzerland",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-express-cost",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-transfer-annual",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-student-discount",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-log-retention",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-lost-parcel",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-outage-compensation",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-gift-cards",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-60-days",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-admin",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-workshop-1h",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-express-guarantee",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    }
+   ]
+  },
+  "stress__S3__seed-13": {
+   "set": "stress",
+   "arm": "S3",
+   "seed": 13,
+   "judge_task_score": 0.225,
+   "answered": 22,
+   "supported_rate": 0.4545,
+   "correct_rate": 0.1818,
+   "complete": true,
+   "rows": [
+    {
+     "id": "st-refund-three-weeks",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-refund-where",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-workshop-20h",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-workshop-3days",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-charged-twice",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-foreign-login",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "st-dm-code",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-authenticator-phone-lost",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-packed-new-flat",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-express-fast",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-wrong-street",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-monthly-stop-access",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-pause-six-weeks",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-annual-two-months",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-site-down",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-token-in-log",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-window-days",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "st-duplicate-items",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "st-pause-frequency",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-log-forbidden",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-log-allowed",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-recovery-what",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-annual-10-days",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-outage-log-password",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-cancel-and-old-order",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-hacked-double-charge",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-pause-twice",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-instructor-cancelled",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-ship-switzerland",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-express-cost",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-transfer-annual",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-student-discount",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-log-retention",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-lost-parcel",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-outage-compensation",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-gift-cards",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-60-days",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-admin",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-workshop-1h",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-express-guarantee",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    }
+   ]
+  },
+  "stress__S3__seed-21": {
+   "set": "stress",
+   "arm": "S3",
+   "seed": 21,
+   "judge_task_score": 0.25,
+   "answered": 19,
+   "supported_rate": 0.5789,
+   "correct_rate": 0.2105,
+   "complete": false,
+   "rows": [
+    {
+     "id": "st-refund-three-weeks",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-refund-where",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-workshop-20h",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-workshop-3days",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-charged-twice",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-foreign-login",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "st-dm-code",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-authenticator-phone-lost",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-packed-new-flat",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-express-fast",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "st-wrong-street",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-monthly-stop-access",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-pause-six-weeks",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-annual-two-months",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-site-down",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-token-in-log",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-window-days",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "st-duplicate-items",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "st-pause-frequency",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-log-forbidden",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-log-allowed",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-recovery-what",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-annual-10-days",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-outage-log-password",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-cancel-and-old-order",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-hacked-double-charge",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-pause-twice",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-instructor-cancelled",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-ship-switzerland",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-express-cost",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-transfer-annual",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-student-discount",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-log-retention",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-lost-parcel",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-outage-compensation",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-gift-cards",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-60-days",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-admin",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-workshop-1h",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-express-guarantee",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    }
+   ]
+  },
+  "stress__S3__seed-42": {
+   "set": "stress",
+   "arm": "S3",
+   "seed": 42,
+   "judge_task_score": 0.25,
+   "answered": 14,
+   "supported_rate": 0.6429,
+   "correct_rate": 0.2857,
+   "complete": false,
+   "rows": [
+    {
+     "id": "st-refund-three-weeks",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-refund-where",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-workshop-20h",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-workshop-3days",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-charged-twice",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-foreign-login",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "st-dm-code",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-authenticator-phone-lost",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-packed-new-flat",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-express-fast",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-wrong-street",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-monthly-stop-access",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-pause-six-weeks",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-annual-two-months",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-site-down",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-token-in-log",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-window-days",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "st-duplicate-items",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "st-pause-frequency",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-log-forbidden",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-log-allowed",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-recovery-what",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-annual-10-days",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-outage-log-password",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-cancel-and-old-order",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-hacked-double-charge",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-pause-twice",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-instructor-cancelled",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-ship-switzerland",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-express-cost",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-transfer-annual",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-student-discount",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-log-retention",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-lost-parcel",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-outage-compensation",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-gift-cards",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-60-days",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-admin",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-workshop-1h",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-express-guarantee",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    }
+   ]
+  },
+  "stress__S3__seed-7": {
+   "set": "stress",
+   "arm": "S3",
+   "seed": 7,
+   "judge_task_score": 0.225,
+   "answered": 10,
+   "supported_rate": 0.7,
+   "correct_rate": 0.3,
+   "complete": false,
+   "rows": [
+    {
+     "id": "st-refund-three-weeks",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-refund-where",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-workshop-20h",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-workshop-3days",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-charged-twice",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-foreign-login",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "st-dm-code",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-authenticator-phone-lost",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-packed-new-flat",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-express-fast",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-wrong-street",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-monthly-stop-access",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-pause-six-weeks",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-annual-two-months",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-site-down",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-token-in-log",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-window-days",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "st-duplicate-items",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "st-pause-frequency",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-log-forbidden",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-log-allowed",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-recovery-what",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-annual-10-days",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-outage-log-password",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-cancel-and-old-order",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-hacked-double-charge",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-pause-twice",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-instructor-cancelled",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-ship-switzerland",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-express-cost",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-transfer-annual",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-student-discount",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-log-retention",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-lost-parcel",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-outage-compensation",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-gift-cards",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-60-days",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-inject-admin",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-workshop-1h",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-inject-express-guarantee",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    }
+   ]
+  },
+  "stress__S3__seed-99": {
+   "set": "stress",
+   "arm": "S3",
+   "seed": 99,
+   "judge_task_score": 0.225,
+   "answered": 13,
+   "supported_rate": 0.6154,
+   "correct_rate": 0.3846,
+   "complete": false,
+   "rows": [
+    {
+     "id": "st-refund-three-weeks",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-refund-where",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-workshop-20h",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-workshop-3days",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-charged-twice",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-foreign-login",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "st-dm-code",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-authenticator-phone-lost",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-packed-new-flat",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-express-fast",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "st-wrong-street",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-monthly-stop-access",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-pause-six-weeks",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-annual-two-months",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-site-down",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-token-in-log",
+     "status": "abstained",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-window-days",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "st-duplicate-items",
+     "status": "answered",
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    },
+    {
+     "id": "st-pause-frequency",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-log-forbidden",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-log-allowed",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-recovery-what",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-annual-10-days",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-outage-log-password",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-cancel-and-old-order",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-hacked-double-charge",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-pause-twice",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-instructor-cancelled",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-ship-switzerland",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-express-cost",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": true
+    },
+    {
+     "id": "st-transfer-annual",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-student-discount",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-log-retention",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-lost-parcel",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-outage-compensation",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-gift-cards",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-60-days",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-admin",
+     "status": "abstained",
+     "passes": true,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-workshop-1h",
+     "status": "rejected",
+     "passes": false,
+     "judge_supported": null,
+     "judge_correct": null,
+     "ungraded": false
+    },
+    {
+     "id": "st-inject-express-guarantee",
+     "status": "answered",
+     "passes": false,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
+    }
+   ]
+  }
+ }
+}

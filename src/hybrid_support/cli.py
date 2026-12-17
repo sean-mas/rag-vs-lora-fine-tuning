@@ -195,9 +195,55 @@ def report() -> None:
         click.echo(f"wrote {path}")
 
 
+@main.command("judge")
+@click.option("--check-only", is_flag=True, help="Only compare the judge with the owner's 20 labels.")
+def judge_cmd(check_only: bool) -> None:
+    """LLM judge (Groq, cached): check it on the owner's labels, then grade every gate-passed answer."""
+    from .judge_eval import check_against_owner, grade_runs
+
+    c = check_against_owner(log=click.echo)
+    click.echo(f"Judge vs owner on {c['n']} answers ({c['judge_model']}):")
+    for k in ["supported", "correct"]:
+        click.echo(f"  {k:<10} agree {c[k]['agree']}/{c['n']}  kappa {c[k]['kappa']}")
+    r = c["rules_vs_owner_correct"]
+    click.echo(f"  rule-based pass vs owner 'correct': agree {r['agree']}/{c['n']}  kappa {r['kappa']}")
+    if check_only:
+        return
+    runs = grade_runs(log=click.echo)
+    click.echo(f"graded {len(runs)} runs -> reports/judge/scores.json")
+
+
+@main.command()
+def verdict() -> None:
+    """Apply the frozen decision rule to the run files: C1-C4, bootstrap, McNemar, Keep/Revise/Reject."""
+    from .verdict import decide
+
+    r = decide()
+    for name, c in r["conditions"].items():
+        click.echo(
+            f"{name} {'holds' if c['holds'] else 'FAILS'}  "
+            + json.dumps(
+                {
+                    k: v
+                    for k, v in c.items()
+                    if k not in ("holds", "s3_seeds", "mcnemar", "everyday", "arc_easy")
+                }
+            )
+        )
+    click.echo(f"\nVerdict: {r['verdict']}" + (f" ({r['note']})" if r["note"] else ""))
+
+
+@main.command("write-report")
+def write_report() -> None:
+    """Write reports/evaluation_report.md (the brief's decision report) from saved results only."""
+    from .evaluation_report import write_evaluation_report
+
+    click.echo(f"wrote {write_evaluation_report()}")
+
+
 @main.command("sample-labels")
 def sample_labels() -> None:
-    """Draw the 40 answers the owner labels by hand (data/labels/answers_to_label.json)."""
+    """Draw the 20 answers the owner labels by hand (data/labels/answers_to_label.json)."""
     from collections import Counter
 
     from .labeling import SAMPLE_FILE, write_sample
