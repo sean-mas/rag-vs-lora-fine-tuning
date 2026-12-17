@@ -19,6 +19,9 @@ Precedence: the owner's words in the current session > this file > `~/.claude/CL
 | Train LoRA adapters (one seed / all five) + training report | `uv run hybrid train --seed 42` / `uv run hybrid train --all-seeds` |
 | Answer one question with one system (S0–S3) | `uv run hybrid ask "..." --system S3 --seed 42` |
 | Real-model invariants on the given set (as in CI) | `uv run hybrid smoke --seed 42` |
+| Benchmark: every system x set x seed, both thresholds, forgetting check (~15 min on MPS) | `uv run hybrid benchmark` |
+| Rebuild benchmark.md, error_analysis.md, traces.html from run files | `uv run hybrid report` |
+| Draw the 40 answers the owner labels (feeds the judge check) | `uv run hybrid sample-labels` |
 | Freeze the eval sets (only after the owner's M1 approval) | `uv run hybrid freeze --yes` |
 | Redraw the ARC-Easy sample (one-off, already done) | `uv run python scripts/sample_benchmark.py` |
 
@@ -58,6 +61,7 @@ Course conventions: `checkout@v6`, `setup-uv@v7` with uv 0.13.5, `permissions` a
 
 - 2026-12-17: M0 merged. M1 gate passed: owner approved the decision rule; eval sets frozen in `eval.lock`.
 - M2 (retrieval) merged: recall@3 = 1.0 on every set; threshold 0.47 from calibration.
-- M3 (training, generation, arms, smoke CI) on branch `m3-training`: 5 adapters, loss 1.60 -> 0.51, 0.34% trainable. Pre-registered model check: S1 0.15, S2 0.25, S3 0.275 on stress, so 135M stays.
-- Next: M4 (benchmark runner, traces, error analysis, owner's 40 labels).
+- M3 (training, generation, arms, smoke CI) merged: 5 adapters, loss 1.60 -> 0.51, 0.34% trainable. Pre-registered model check: S1 0.15, S2 0.25, S3 0.275 on stress, so 135M stays.
+- M4 (benchmark, traces, error analysis) on branch `m4-benchmark`: stress task score S0 0.00, S1 0.15, S2 0.25, S3 0.275 (seed range 0.23–0.33). Waiting on the owner's 40 labels (artifact "M4 answer labels", db doc `labels/m4`).
+- Next: M5 (judge on labels, statistics, verdict).
 - Open: deadline (Q1), Hugging Face token for publishing the adapter (Q6, needed at M6).

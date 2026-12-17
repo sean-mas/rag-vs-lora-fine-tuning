@@ -48,3 +48,13 @@ Append-only. One entry per run, decision or surprise: date, milestone, what was 
 - **Known fragility:** the abstain check matches "escalate for manual review"; one S3 answer wrote "The approved material is sufficient. Escalate for manual review." and counted as a refusal. Left unchanged (changing scoring after seeing outputs would be tuning); flagged for the failure analysis.
 - **Box moved:** generator (format), model (unmeasured until M5).
 - **Next:** M4.
+
+## 2026-12-17 · M4 · benchmark, traces, error analysis
+
+- **Intent:** every system on every set through one interface; one run file per run; every number traceable to answers.
+- **Done:** `hybrid benchmark` (60 run files: 3 sets x S0, S1, S2, S3 x 5 seeds x 2 thresholds, plus the forgetting check), `hybrid report` (benchmark.md, error_analysis.md, traces.html), `hybrid sample-labels`.
+- **Result (rule-based, verdict threshold 0.47):** stress task score S0 0.000, S1 0.150, S2 0.250, S3 0.275 (seeds 0.23–0.33). Given set S3 0.43 vs S2 0.21. Counterfactual follows-evidence S2 0.25, S3 0.48; no system repeated an old trained value.
+- **Why S1 is so low:** 26 of 40 stress answers lose the citation, so the gate rejects them. The adapter's clearest effect is format (citations), not knowledge.
+- **Measurement bug fixed before any verdict:** ARC-Easy was scored by the next-token letter. The 135M model picked "B" half the time (0.20, below chance), and 4 items use 1–4 labels the letter scorer could never match. Switched to the lm-eval method: score each option's text by mean token log-probability, using each item's own labels. Base 0.55, adapters 0.55–0.57. Changed because the old method had no power to detect forgetting, not because of what it showed about the adapter (both methods show no drop).
+- **Labels:** 40 answers drawn (seed 2026) from the gate-passed answers: S1 2 (all it had), S2 19, S3 19; 18 pass the rules, 22 fail. Systems hidden from the labeler. Split 20 tune / 20 held out for the judge.
+- **Owner gate:** label the 40 answers on the "M4 answer labels" page.

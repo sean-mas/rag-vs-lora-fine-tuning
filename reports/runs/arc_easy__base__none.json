@@ -1,0 +1,1225 @@
+{
+ "meta": {
+  "set": "arc_easy",
+  "seed": null,
+  "scoring": "mean token log-probability of each option text (lm-eval style)",
+  "base_model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "base_model_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_k": 3,
+  "max_new_tokens": 80,
+  "decoding": "greedy",
+  "prompt_sha256": "a84222e451b0",
+  "git": {
+   "commit": "cb91c1c",
+   "dirty": true
+  },
+  "created": "2026-12-17T10:17:04+00:00"
+ },
+ "summary": {
+  "n": 100,
+  "accuracy": 0.55
+ },
+ "rows": [
+  {
+   "id": "ACTAAP_2010_5_5",
+   "pick": "D",
+   "answer": "C",
+   "passes": false,
+   "logprobs": {
+    "A": -4.014,
+    "B": -4.262,
+    "C": -3.853,
+    "D": -2.612
+   }
+  },
+  {
+   "id": "AIMS_2008_8_12",
+   "pick": "C",
+   "answer": "B",
+   "passes": false,
+   "logprobs": {
+    "A": -2.188,
+    "B": -2.285,
+    "C": -2.063,
+    "D": -2.223
+   }
+  },
+  {
+   "id": "AKDE&ED_2012_8_15",
+   "pick": "C",
+   "answer": "C",
+   "passes": true,
+   "logprobs": {
+    "A": -12.286,
+    "B": -15.664,
+    "C": -10.243,
+    "D": -13.784
+   }
+  },
+  {
+   "id": "CSZ20334",
+   "pick": "A",
+   "answer": "A",
+   "passes": true,
+   "logprobs": {
+    "A": -3.348,
+    "B": -3.359,
+    "C": -4.416,
+    "D": -6.54
+   }
+  },
+  {
+   "id": "CSZ_2004_5_CSZ20156",
+   "pick": "D",
+   "answer": "D",
+   "passes": true,
+   "logprobs": {
+    "A": -2.327,
+    "B": -2.601,
+    "C": -2.295,
+    "D": -1.717
+   }
+  },
+  {
+   "id": "LEAP_2000_8_1",
+   "pick": "A",
+   "answer": "C",
+   "passes": false,
+   "logprobs": {
+    "A": -1.648,
+    "B": -2.811,
+    "C": -2.33,
+    "D": -2.756
+   }
+  },
+  {
+   "id": "LEAP__4_10226",
+   "pick": "A",
+   "answer": "C",
+   "passes": false,
+   "logprobs": {
+    "A": -3.274,
+    "B": -4.596,
+    "C": -4.731,
+    "D": -3.472
+   }
+  },
+  {
+   "id": "LEAP__7_10346",
+   "pick": "D",
+   "answer": "B",
+   "passes": false,
+   "logprobs": {
+    "A": -3.948,
+    "B": -3.241,
+    "C": -4.082,
+    "D": -3.182
+   }
+  },
+  {
+   "id": "MCAS_2000_8_12",
+   "pick": "D",
+   "answer": "C",
+   "passes": false,
+   "logprobs": {
+    "A": -9.355,
+    "B": -10.885,
+    "C": -14.024,
+    "D": -5.404
+   }
+  },
+  {
+   "id": "MCAS_2002_5_7",
+   "pick": "D",
+   "answer": "D",
+   "passes": true,
+   "logprobs": {
+    "A": -6.78,
+    "B": -5.994,
+    "C": -7.671,
+    "D": -5.262
+   }
+  },
+  {
+   "id": "MCAS_2003_8_12",
+   "pick": "D",
+   "answer": "C",
+   "passes": false,
+   "logprobs": {
+    "A": -5.137,
+    "B": -9.374,
+    "C": -6.539,
+    "D": -3.649
+   }
+  },
+  {
+   "id": "MCAS_2005_5_10",
+   "pick": "B",
+   "answer": "B",
+   "passes": true,
+   "logprobs": {
+    "A": -4.765,
+    "B": -4.507,
+    "C": -5.915,
+    "D": -5.71
+   }
+  },
+  {
+   "id": "MCAS_2010_8_12013",
+   "pick": "B",
+   "answer": "B",
+   "passes": true,
+   "logprobs": {
+    "A": -3.312,
+    "B": -3.088,
+    "C": -3.353,
+    "D": -3.658
+   }
+  },
+  {
+   "id": "MDSA_2010_8_22",
+   "pick": "C",
+   "answer": "B",
+   "passes": false,
+   "logprobs": {
+    "A": -8.8,
+    "B": -6.322,
+    "C": -3.438,
+    "D": -3.777
+   }
+  },
+  {
+   "id": "MDSA_2011_8_13",
+   "pick": "D",
+   "answer": "D",
+   "passes": true,
+   "logprobs": {
+    "A": -2.959,
+    "B": -3.751,
+    "C": -5.165,
+    "D": -2.143
+   }
+  },
+  {
+   "id": "MDSA_2011_8_33",
+   "pick": "D",
+   "answer": "A",
+   "passes": false,
+   "logprobs": {
+    "A": -3.895,
+    "B": -4.916,
+    "C": -7.659,
+    "D": -2.93
+   }
+  },
+  {
+   "id": "MEA_2010_8_19",
+   "pick": "B",
+   "answer": "B",
+   "passes": true,
+   "logprobs": {
+    "A": -4.627,
+    "B": -1.26,
+    "C": -3.033,
+    "D": -2.981
+   }
+  },
+  {
+   "id": "Mercury_177485",
+   "pick": "C",
+   "answer": "B",
+   "passes": false,
+   "logprobs": {
+    "A": -7.248,
+    "B": -6.446,
+    "C": -4.432,
+    "D": -5.341
+   }
+  },
+  {
+   "id": "Mercury_182945",
+   "pick": "C",
+   "answer": "D",
+   "passes": false,
+   "logprobs": {
+    "A": -11.222,
+    "B": -8.857,
+    "C": -7.141,
+    "D": -11.852
+   }
+  },
+  {
+   "id": "Mercury_401187",
+   "pick": "C",
+   "answer": "C",
+   "passes": true,
+   "logprobs": {
+    "A": -2.274,
+    "B": -2.544,
+    "C": -1.214,
+    "D": -1.354
+   }
+  },
+  {
+   "id": "Mercury_402091",
+   "pick": "B",
+   "answer": "C",
+   "passes": false,
+   "logprobs": {
+    "A": -11.585,
+    "B": -6.628,
+    "C": -9.406,
+    "D": -7.886
+   }
+  },
+  {
+   "id": "Mercury_402093",
+   "pick": "D",
+   "answer": "A",
+   "passes": false,
+   "logprobs": {
+    "A": -6.214,
+    "B": -4.656,
+    "C": -6.375,
+    "D": -4.406
+   }
+  },
+  {
+   "id": "Mercury_405772",
+   "pick": "C",
+   "answer": "A",
+   "passes": false,
+   "logprobs": {
+    "A": -14.595,
+    "B": -11.523,
+    "C": -8.429,
+    "D": -14.385
+   }
+  },
+  {
+   "id": "Mercury_7009608",
+   "pick": "C",
+   "answer": "C",
+   "passes": true,
+   "logprobs": {
+    "A": -13.555,
+    "B": -10.098,
+    "C": -6.468,
+    "D": -12.752
+   }
+  },
+  {
+   "id": "Mercury_7010063",
+   "pick": "A",
+   "answer": "D",
+   "passes": false,
+   "logprobs": {
+    "A": -4.031,
+    "B": -5.055,
+    "C": -6.504,
+    "D": -5.228
+   }
+  },
+  {
+   "id": "Mercury_7012950",
+   "pick": "B",
+   "answer": "B",
+   "passes": true,
+   "logprobs": {
+    "A": -6.605,
+    "B": -5.653,
+    "C": -7.903,
+    "D": -10.912
+   }
+  },
+  {
+   "id": "Mercury_7015890",
+   "pick": "B",
+   "answer": "B",
+   "passes": true,
+   "logprobs": {
+    "A": -3.778,
+    "B": -2.118,
+    "C": -5.308,
+    "D": -4.235
+   }
+  },
+  {
+   "id": "Mercury_7033530",
+   "pick": "A",
+   "answer": "A",
+   "passes": true,
+   "logprobs": {
+    "A": -9.721,
+    "B": -14.292,
+    "C": -12.66,
+    "D": -12.499
+   }
+  },
+  {
+   "id": "Mercury_7034825",
+   "pick": "D",
+   "answer": "C",
+   "passes": false,
+   "logprobs": {
+    "A": -8.083,
+    "B": -4.827,
+    "C": -6.81,
+    "D": -4.578
+   }
+  },
+  {
+   "id": "Mercury_7037275",
+   "pick": "C",
+   "answer": "B",
+   "passes": false,
+   "logprobs": {
+    "A": -2.639,
+    "B": -2.644,
+    "C": -1.995,
+    "D": -2.008
+   }
+  },
+  {
+   "id": "Mercury_7092208",
+   "pick": "A",
+   "answer": "A",
+   "passes": true,
+   "logprobs": {
+    "A": -1.936,
+    "B": -3.108,
+    "C": -2.882,
+    "D": -3.751
+   }
+  },
+  {
+   "id": "Mercury_7098543",
+   "pick": "D",
+   "answer": "B",
+   "passes": false,
+   "logprobs": {
+    "A": -14.127,
+    "B": -8.249,
+    "C": -9.676,
+    "D": -5.603
+   }
+  },
+  {
+   "id": "Mercury_7106785",
+   "pick": "D",
+   "answer": "C",
+   "passes": false,
+   "logprobs": {
+    "A": -5.416,
+    "B": -7.65,
+    "C": -4.389,
+    "D": -4.159
+   }
+  },
+  {
+   "id": "Mercury_7107310",
+   "pick": "C",
+   "answer": "C",
+   "passes": true,
+   "logprobs": {
+    "A": -3.674,
+    "B": -3.546,
+    "C": -2.994,
+    "D": -3.773
+   }
+  },
+  {
+   "id": "Mercury_7109428",
+   "pick": "A",
+   "answer": "A",
+   "passes": true,
+   "logprobs": {
+    "A": -2.906,
+    "B": -5.167,
+    "C": -5.014,
+    "D": -3.017
+   }
+  },
+  {
+   "id": "Mercury_7124093",
+   "pick": "B",
+   "answer": "B",
+   "passes": true,
+   "logprobs": {
+    "A": -2.216,
+    "B": -2.088,
+    "C": -2.993,
+    "D": -2.456
+   }
+  },
+  {
+   "id": "Mercury_7128660",
+   "pick": "C",
+   "answer": "C",
+   "passes": true,
+   "logprobs": {
+    "A": -3.679,
+    "B": -5.21,
+    "C": -2.777,
+    "D": -3.973
+   }
+  },
+  {
+   "id": "Mercury_7142748",
+   "pick": "A",
+   "answer": "B",
+   "passes": false,
+   "logprobs": {
+    "A": -5.132,
+    "B": -5.688,
+    "C": -8.322,
+    "D": -5.962
+   }
+  },
+  {
+   "id": "Mercury_7145950",
+   "pick": "B",
+   "answer": "A",
+   "passes": false,
+   "logprobs": {
+    "A": -5.46,
+    "B": -4.168,
+    "C": -4.609,
+    "D": -4.23
+   }
+  },
+  {
+   "id": "Mercury_7159425",
+   "pick": "D",
+   "answer": "A",
+   "passes": false,
+   "logprobs": {
+    "A": -4.77,
+    "B": -4.605,
+    "C": -6.608,
+    "D": -4.387
+   }
+  },
+  {
+   "id": "Mercury_7163240",
+   "pick": "A",
+   "answer": "C",
+   "passes": false,
+   "logprobs": {
+    "A": -5.635,
+    "B": -8.133,
+    "C": -5.667,
+    "D": -7.153
+   }
+  },
+  {
+   "id": "Mercury_7166863",
+   "pick": "A",
+   "answer": "B",
+   "passes": false,
+   "logprobs": {
+    "A": -5.946,
+    "B": -7.101,
+    "C": -6.27,
+    "D": -7.877
+   }
+  },
+  {
+   "id": "Mercury_7187250",
+   "pick": "C",
+   "answer": "C",
+   "passes": true,
+   "logprobs": {
+    "A": -5.522,
+    "B": -6.52,
+    "C": -3.416,
+    "D": -7.38
+   }
+  },
+  {
+   "id": "Mercury_7207148",
+   "pick": "D",
+   "answer": "D",
+   "passes": true,
+   "logprobs": {
+    "A": -4.418,
+    "B": -7.14,
+    "C": -5.181,
+    "D": -4.384
+   }
+  },
+  {
+   "id": "Mercury_7207183",
+   "pick": "A",
+   "answer": "A",
+   "passes": true,
+   "logprobs": {
+    "A": -4.16,
+    "B": -5.24,
+    "C": -4.334,
+    "D": -5.651
+   }
+  },
+  {
+   "id": "Mercury_7212940",
+   "pick": "D",
+   "answer": "B",
+   "passes": false,
+   "logprobs": {
+    "A": -6.178,
+    "B": -5.705,
+    "C": -5.677,
+    "D": -5.202
+   }
+  },
+  {
+   "id": "Mercury_7214043",
+   "pick": "D",
+   "answer": "C",
+   "passes": false,
+   "logprobs": {
+    "A": -7.975,
+    "B": -9.924,
+    "C": -5.138,
+    "D": -3.471
+   }
+  },
+  {
+   "id": "Mercury_7218488",
+   "pick": "A",
+   "answer": "D",
+   "passes": false,
+   "logprobs": {
+    "A": -4.3,
+    "B": -5.343,
+    "C": -6.568,
+    "D": -5.044
+   }
+  },
+  {
+   "id": "Mercury_7233345",
+   "pick": "D",
+   "answer": "B",
+   "passes": false,
+   "logprobs": {
+    "A": -4.459,
+    "B": -3.874,
+    "C": -3.219,
+    "D": -3.037
+   }
+  },
+  {
+   "id": "Mercury_7234028",
+   "pick": "B",
+   "answer": "B",
+   "passes": true,
+   "logprobs": {
+    "A": -4.088,
+    "B": -3.445,
+    "C": -5.253,
+    "D": -5.275
+   }
+  },
+  {
+   "id": "Mercury_7242900",
+   "pick": "C",
+   "answer": "C",
+   "passes": true,
+   "logprobs": {
+    "A": -3.616,
+    "B": -6.606,
+    "C": -3.453,
+    "D": -6.188
+   }
+  },
+  {
+   "id": "Mercury_7246313",
+   "pick": "A",
+   "answer": "C",
+   "passes": false,
+   "logprobs": {
+    "A": -7.135,
+    "B": -9.491,
+    "C": -10.225,
+    "D": -8.307
+   }
+  },
+  {
+   "id": "Mercury_7247853",
+   "pick": "A",
+   "answer": "A",
+   "passes": true,
+   "logprobs": {
+    "A": -2.597,
+    "B": -3.499,
+    "C": -2.874,
+    "D": -3.495
+   }
+  },
+  {
+   "id": "Mercury_7247923",
+   "pick": "D",
+   "answer": "D",
+   "passes": true,
+   "logprobs": {
+    "A": -1.644,
+    "B": -2.74,
+    "C": -3.25,
+    "D": -1.639
+   }
+  },
+  {
+   "id": "Mercury_7267943",
+   "pick": "C",
+   "answer": "C",
+   "passes": true,
+   "logprobs": {
+    "A": -4.484,
+    "B": -3.667,
+    "C": -2.27,
+    "D": -3.491
+   }
+  },
+  {
+   "id": "Mercury_7270270",
+   "pick": "B",
+   "answer": "C",
+   "passes": false,
+   "logprobs": {
+    "A": -5.974,
+    "B": -4.668,
+    "C": -4.75,
+    "D": -7.25
+   }
+  },
+  {
+   "id": "Mercury_SC_400001",
+   "pick": "A",
+   "answer": "C",
+   "passes": false,
+   "logprobs": {
+    "A": -10.892,
+    "B": -11.516,
+    "C": -11.994,
+    "D": -11.574
+   }
+  },
+  {
+   "id": "Mercury_SC_400164",
+   "pick": "D",
+   "answer": "D",
+   "passes": true,
+   "logprobs": {
+    "A": -5.938,
+    "B": -18.642,
+    "C": -5.979,
+    "D": -4.058
+   }
+  },
+  {
+   "id": "Mercury_SC_400186",
+   "pick": "C",
+   "answer": "D",
+   "passes": false,
+   "logprobs": {
+    "A": -9.407,
+    "B": -7.477,
+    "C": -6.805,
+    "D": -7.121
+   }
+  },
+  {
+   "id": "Mercury_SC_401128",
+   "pick": "C",
+   "answer": "C",
+   "passes": true,
+   "logprobs": {
+    "A": -5.537,
+    "B": -4.256,
+    "C": -3.614,
+    "D": -4.181
+   }
+  },
+  {
+   "id": "Mercury_SC_401160",
+   "pick": "A",
+   "answer": "B",
+   "passes": false,
+   "logprobs": {
+    "A": -12.229,
+    "B": -12.333,
+    "C": -14.773,
+    "D": -14.582
+   }
+  },
+  {
+   "id": "Mercury_SC_401214",
+   "pick": "D",
+   "answer": "D",
+   "passes": true,
+   "logprobs": {
+    "A": -5.273,
+    "B": -12.274,
+    "C": -10.038,
+    "D": -2.935
+   }
+  },
+  {
+   "id": "Mercury_SC_401629",
+   "pick": "C",
+   "answer": "C",
+   "passes": true,
+   "logprobs": {
+    "A": -4.555,
+    "B": -6.876,
+    "C": -4.152,
+    "D": -7.303
+   }
+  },
+  {
+   "id": "Mercury_SC_401648",
+   "pick": "D",
+   "answer": "D",
+   "passes": true,
+   "logprobs": {
+    "A": -7.915,
+    "B": -5.952,
+    "C": -4.481,
+    "D": -4.158
+   }
+  },
+  {
+   "id": "Mercury_SC_401673",
+   "pick": "B",
+   "answer": "A",
+   "passes": false,
+   "logprobs": {
+    "A": -11.111,
+    "B": -10.92,
+    "C": -13.841,
+    "D": -15.089
+   }
+  },
+  {
+   "id": "Mercury_SC_401781",
+   "pick": "A",
+   "answer": "C",
+   "passes": false,
+   "logprobs": {
+    "A": -10.037,
+    "B": -12.916,
+    "C": -11.412,
+    "D": -16.029
+   }
+  },
+  {
+   "id": "Mercury_SC_402031",
+   "pick": "C",
+   "answer": "C",
+   "passes": true,
+   "logprobs": {
+    "A": -6.784,
+    "B": -7.373,
+    "C": -5.52,
+    "D": -7.139
+   }
+  },
+  {
+   "id": "Mercury_SC_402074",
+   "pick": "D",
+   "answer": "D",
+   "passes": true,
+   "logprobs": {
+    "A": -6.211,
+    "B": -5.9,
+    "C": -4.929,
+    "D": -4.229
+   }
+  },
+  {
+   "id": "Mercury_SC_402075",
+   "pick": "D",
+   "answer": "D",
+   "passes": true,
+   "logprobs": {
+    "A": -7.674,
+    "B": -6.467,
+    "C": -6.223,
+    "D": -3.069
+   }
+  },
+  {
+   "id": "Mercury_SC_402254",
+   "pick": "D",
+   "answer": "D",
+   "passes": true,
+   "logprobs": {
+    "A": -10.054,
+    "B": -6.657,
+    "C": -8.29,
+    "D": -6.007
+   }
+  },
+  {
+   "id": "Mercury_SC_405495",
+   "pick": "A",
+   "answer": "A",
+   "passes": true,
+   "logprobs": {
+    "A": -6.715,
+    "B": -8.085,
+    "C": -7.945,
+    "D": -7.616
+   }
+  },
+  {
+   "id": "Mercury_SC_405504",
+   "pick": "A",
+   "answer": "C",
+   "passes": false,
+   "logprobs": {
+    "A": -4.948,
+    "B": -7.89,
+    "C": -7.366,
+    "D": -8.862
+   }
+  },
+  {
+   "id": "Mercury_SC_406840",
+   "pick": "A",
+   "answer": "A",
+   "passes": true,
+   "logprobs": {
+    "A": -8.321,
+    "B": -10.316,
+    "C": -10.353,
+    "D": -9.725
+   }
+  },
+  {
+   "id": "Mercury_SC_407195",
+   "pick": "C",
+   "answer": "C",
+   "passes": true,
+   "logprobs": {
+    "A": -7.085,
+    "B": -6.854,
+    "C": -5.16,
+    "D": -9.551
+   }
+  },
+  {
+   "id": "Mercury_SC_407227",
+   "pick": "D",
+   "answer": "D",
+   "passes": true,
+   "logprobs": {
+    "A": -5.139,
+    "B": -3.809,
+    "C": -3.332,
+    "D": -1.465
+   }
+  },
+  {
+   "id": "Mercury_SC_407376",
+   "pick": "C",
+   "answer": "C",
+   "passes": true,
+   "logprobs": {
+    "A": -3.224,
+    "B": -3.536,
+    "C": -2.724,
+    "D": -3.645
+   }
+  },
+  {
+   "id": "Mercury_SC_407441",
+   "pick": "D",
+   "answer": "D",
+   "passes": true,
+   "logprobs": {
+    "A": -4.105,
+    "B": -3.667,
+    "C": -3.684,
+    "D": -2.92
+   }
+  },
+  {
+   "id": "Mercury_SC_407450",
+   "pick": "B",
+   "answer": "C",
+   "passes": false,
+   "logprobs": {
+    "A": -10.031,
+    "B": -4.659,
+    "C": -5.122,
+    "D": -5.711
+   }
+  },
+  {
+   "id": "Mercury_SC_408509",
+   "pick": "A",
+   "answer": "C",
+   "passes": false,
+   "logprobs": {
+    "A": -4.197,
+    "B": -4.272,
+    "C": -4.979,
+    "D": -5.766
+   }
+  },
+  {
+   "id": "Mercury_SC_408629",
+   "pick": "C",
+   "answer": "C",
+   "passes": true,
+   "logprobs": {
+    "A": -6.562,
+    "B": -7.491,
+    "C": -4.318,
+    "D": -6.206
+   }
+  },
+  {
+   "id": "Mercury_SC_415363",
+   "pick": "A",
+   "answer": "B",
+   "passes": false,
+   "logprobs": {
+    "A": -5.111,
+    "B": -5.756,
+    "C": -6.37,
+    "D": -7.051
+   }
+  },
+  {
+   "id": "Mercury_SC_LBS10042",
+   "pick": "B",
+   "answer": "B",
+   "passes": true,
+   "logprobs": {
+    "A": -9.544,
+    "B": -4.32,
+    "C": -5.252,
+    "D": -12.173
+   }
+  },
+  {
+   "id": "Mercury_SC_LBS10946",
+   "pick": "A",
+   "answer": "A",
+   "passes": true,
+   "logprobs": {
+    "A": -2.805,
+    "B": -3.204,
+    "C": -3.669,
+    "D": -3.762
+   }
+  },
+  {
+   "id": "NAEP_2000_8_S21+8",
+   "pick": "C",
+   "answer": "A",
+   "passes": false,
+   "logprobs": {
+    "A": -9.56,
+    "B": -9.268,
+    "C": -5.595,
+    "D": -7.263
+   }
+  },
+  {
+   "id": "NCEOGA_2013_5_24",
+   "pick": "B",
+   "answer": "C",
+   "passes": false,
+   "logprobs": {
+    "A": -7.689,
+    "B": -6.419,
+    "C": -7.034,
+    "D": -8.618
+   }
+  },
+  {
+   "id": "NYSEDREGENTS_2008_4_20",
+   "pick": "B",
+   "answer": "B",
+   "passes": true,
+   "logprobs": {
+    "A": -9.86,
+    "B": -6.755,
+    "C": -7.65,
+    "D": -6.867
+   }
+  },
+  {
+   "id": "NYSEDREGENTS_2008_8_7",
+   "pick": "3",
+   "answer": "1",
+   "passes": false,
+   "logprobs": {
+    "1": -5.14,
+    "2": -7.697,
+    "3": -4.634,
+    "4": -10.17
+   }
+  },
+  {
+   "id": "NYSEDREGENTS_2010_8_32",
+   "pick": "1",
+   "answer": "1",
+   "passes": true,
+   "logprobs": {
+    "1": -7.488,
+    "2": -9.858,
+    "3": -9.278,
+    "4": -16.795
+   }
+  },
+  {
+   "id": "NYSEDREGENTS_2012_4_23",
+   "pick": "B",
+   "answer": "B",
+   "passes": true,
+   "logprobs": {
+    "A": -5.517,
+    "B": -4.744,
+    "C": -6.92,
+    "D": -8.831
+   }
+  },
+  {
+   "id": "NYSEDREGENTS_2012_4_26",
+   "pick": "D",
+   "answer": "D",
+   "passes": true,
+   "logprobs": {
+    "A": -9.898,
+    "B": -11.115,
+    "C": -11.648,
+    "D": -8.526
+   }
+  },
+  {
+   "id": "NYSEDREGENTS_2012_8_32",
+   "pick": "1",
+   "answer": "1",
+   "passes": true,
+   "logprobs": {
+    "1": -4.791,
+    "2": -7.994,
+    "3": -14.532,
+    "4": -10.06
+   }
+  },
+  {
+   "id": "NYSEDREGENTS_2013_8_36",
+   "pick": "4",
+   "answer": "4",
+   "passes": true,
+   "logprobs": {
+    "1": -4.03,
+    "2": -4.653,
+    "3": -2.025,
+    "4": -1.381
+   }
+  },
+  {
+   "id": "NYSEDREGENTS_2015_4_28",
+   "pick": "D",
+   "answer": "D",
+   "passes": true,
+   "logprobs": {
+    "A": -11.371,
+    "B": -13.179,
+    "C": -14.485,
+    "D": -2.784
+   }
+  },
+  {
+   "id": "OHAT_2011_5_37",
+   "pick": "D",
+   "answer": "A",
+   "passes": false,
+   "logprobs": {
+    "A": -4.364,
+    "B": -5.505,
+    "C": -4.744,
+    "D": -3.964
+   }
+  },
+  {
+   "id": "TIMSS_2003_8_pg33",
+   "pick": "A",
+   "answer": "C",
+   "passes": false,
+   "logprobs": {
+    "A": -5.136,
+    "B": -9.513,
+    "C": -5.83,
+    "D": -6.906
+   }
+  },
+  {
+   "id": "TIMSS_2007_8_pg63",
+   "pick": "A",
+   "answer": "A",
+   "passes": true,
+   "logprobs": {
+    "A": -2.377,
+    "B": -3.1,
+    "C": -3.228,
+    "D": -3.227
+   }
+  },
+  {
+   "id": "TIMSS_2011_4_pg24",
+   "pick": "B",
+   "answer": "B",
+   "passes": true,
+   "logprobs": {
+    "A": -3.475,
+    "B": -2.834,
+    "C": -3.751,
+    "D": -2.938
+   }
+  },
+  {
+   "id": "VASoL_2008_3_20",
+   "pick": "A",
+   "answer": "A",
+   "passes": true,
+   "logprobs": {
+    "A": -3.538,
+    "B": -5.542,
+    "C": -4.962,
+    "D": -4.027
+   }
+  },
+  {
+   "id": "VASoL_2008_5_34",
+   "pick": "B",
+   "answer": "A",
+   "passes": false,
+   "logprobs": {
+    "A": -6.715,
+    "B": -5.076,
+    "C": -5.368,
+    "D": -7.786
+   }
+  },
+  {
+   "id": "VASoL_2010_3_28",
+   "pick": "D",
+   "answer": "D",
+   "passes": true,
+   "logprobs": {
+    "A": -12.04,
+    "B": -7.886,
+    "C": -8.018,
+    "D": -6.683
+   }
+  }
+ ]
+}

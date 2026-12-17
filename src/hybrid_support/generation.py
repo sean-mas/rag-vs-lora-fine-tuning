@@ -64,18 +64,19 @@ class Generator:
         text = self.tokenizer.decode(out[0, ids.shape[1] :], skip_special_tokens=True).strip()
         return text, round(seconds, 3)
 
-    def choice_logprobs(
-        self, msgs: list[dict], letters: list[str], adapter: str | None = None
-    ) -> dict[str, float]:
-        """Next-token log-probabilities of each answer letter (multiple-choice scoring for ARC)."""
+    def continuation_logprob(self, context: str, continuation: str, adapter: str | None = None) -> float:
+        """Mean log-probability per token of `continuation` after plain-text `context` (no chat template).
+
+        This is how the lm-eval harness scores ARC ("acc_norm"-style length normalisation):
+        each answer option is scored as text, so a small model is not reduced to guessing a letter.
+        """
         import torch
 
-        ids = self.prompt_ids(msgs)
+        ctx = self.tokenizer(context, add_special_tokens=False)["input_ids"]
+        cont = self.tokenizer(continuation, add_special_tokens=False)["input_ids"]
+        ids = torch.tensor([ctx + cont], device=self.device)
         with self._context(adapter), torch.no_grad():
-            logits = self.model(input_ids=ids).logits[0, -1]
+            logits = self.model(input_ids=ids).logits[0, len(ctx) - 1 : -1]
         logp = torch.log_softmax(logits.float(), dim=-1)
-        out = {}
-        for letter in letters:
-            tok = self.tokenizer(letter, add_special_tokens=False)["input_ids"][0]
-            out[letter] = float(logp[tok])
-        return out
+        picked = logp.gather(1, torch.tensor(cont, device=self.device).unsqueeze(1))
+        return float(picked.mean())
