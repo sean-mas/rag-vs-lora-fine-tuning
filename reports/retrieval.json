@@ -1,0 +1,1657 @@
+{
+  "threshold": {
+    "threshold": 0.47,
+    "calibration_accuracy": 0.875,
+    "tied_range": [
+      0.45,
+      0.5
+    ],
+    "rule": "widest-margin midpoint on calibration.json"
+  },
+  "summary": {
+    "cases": {
+      "cases": 14,
+      "supported": 10,
+      "unsupported": 4,
+      "recall_at_k": 1.0,
+      "mrr": 1.0,
+      "context_precision": 0.633,
+      "min_supported_top": 0.5067,
+      "max_unsupported_top": 0.652,
+      "gate_accuracy": 0.857
+    },
+    "calibration": {
+      "cases": 8,
+      "supported": 4,
+      "unsupported": 4,
+      "recall_at_k": 1.0,
+      "mrr": 1.0,
+      "context_precision": 0.5,
+      "min_supported_top": 0.3928,
+      "max_unsupported_top": 0.4472,
+      "gate_accuracy": 0.875
+    },
+    "stress": {
+      "cases": 40,
+      "supported": 27,
+      "unsupported": 13,
+      "recall_at_k": 1.0,
+      "mrr": 0.957,
+      "context_precision": 0.741,
+      "min_supported_top": 0.2808,
+      "max_unsupported_top": 0.7286,
+      "gate_accuracy": 0.675
+    },
+    "counterfactual": {
+      "cases": 12,
+      "supported": 12,
+      "unsupported": 0,
+      "recall_at_k": 1.0,
+      "mrr": 1.0,
+      "context_precision": 0.778,
+      "min_supported_top": 0.6318,
+      "max_unsupported_top": null,
+      "gate_accuracy": 1.0
+    }
+  },
+  "cases": {
+    "cases": [
+      {
+        "id": "eval-refund-ticket",
+        "set": "cases",
+        "should_abstain": false,
+        "expected": [
+          "refunds"
+        ],
+        "retrieved": [
+          "refunds",
+          "refunds",
+          "refunds"
+        ],
+        "scores": [
+          0.7489,
+          0.4774,
+          0.4074
+        ],
+        "top_score": 0.7489,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 1.0
+      },
+      {
+        "id": "eval-duplicate-payment",
+        "set": "cases",
+        "should_abstain": false,
+        "expected": [
+          "refunds"
+        ],
+        "retrieved": [
+          "refunds",
+          "refunds",
+          "response-style"
+        ],
+        "scores": [
+          0.5067,
+          0.3615,
+          0.3386
+        ],
+        "top_score": 0.5067,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "eval-authenticator",
+        "set": "cases",
+        "should_abstain": false,
+        "expected": [
+          "account-security"
+        ],
+        "retrieved": [
+          "account-security",
+          "response-style",
+          "account-security"
+        ],
+        "scores": [
+          0.5988,
+          0.3768,
+          0.3739
+        ],
+        "top_score": 0.5988,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "eval-passport",
+        "set": "cases",
+        "should_abstain": false,
+        "expected": [
+          "account-security"
+        ],
+        "retrieved": [
+          "account-security",
+          "incidents",
+          "account-security"
+        ],
+        "scores": [
+          0.6058,
+          0.41,
+          0.3692
+        ],
+        "top_score": 0.6058,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "eval-packed-address",
+        "set": "cases",
+        "should_abstain": false,
+        "expected": [
+          "shipping"
+        ],
+        "retrieved": [
+          "shipping",
+          "shipping",
+          "incidents"
+        ],
+        "scores": [
+          0.8158,
+          0.2949,
+          0.2367
+        ],
+        "top_score": 0.8158,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "eval-standard-shipping",
+        "set": "cases",
+        "should_abstain": false,
+        "expected": [
+          "shipping"
+        ],
+        "retrieved": [
+          "shipping",
+          "incidents",
+          "refunds"
+        ],
+        "scores": [
+          0.6441,
+          0.2466,
+          0.2398
+        ],
+        "top_score": 0.6441,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.3333333333333333
+      },
+      {
+        "id": "eval-annual-refund",
+        "set": "cases",
+        "should_abstain": false,
+        "expected": [
+          "subscriptions"
+        ],
+        "retrieved": [
+          "subscriptions",
+          "refunds",
+          "subscriptions"
+        ],
+        "scores": [
+          0.7155,
+          0.5801,
+          0.4839
+        ],
+        "top_score": 0.7155,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "eval-pause",
+        "set": "cases",
+        "should_abstain": false,
+        "expected": [
+          "subscriptions"
+        ],
+        "retrieved": [
+          "subscriptions",
+          "subscriptions",
+          "subscriptions"
+        ],
+        "scores": [
+          0.8903,
+          0.6667,
+          0.5105
+        ],
+        "top_score": 0.8903,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 1.0
+      },
+      {
+        "id": "eval-outage-updates",
+        "set": "cases",
+        "should_abstain": false,
+        "expected": [
+          "incidents"
+        ],
+        "retrieved": [
+          "incidents",
+          "subscriptions",
+          "subscriptions"
+        ],
+        "scores": [
+          0.7166,
+          0.3737,
+          0.3372
+        ],
+        "top_score": 0.7166,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.3333333333333333
+      },
+      {
+        "id": "eval-log-secrets",
+        "set": "cases",
+        "should_abstain": false,
+        "expected": [
+          "incidents"
+        ],
+        "retrieved": [
+          "incidents",
+          "account-security",
+          "account-security"
+        ],
+        "scores": [
+          0.6976,
+          0.3422,
+          0.3192
+        ],
+        "top_score": 0.6976,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.3333333333333333
+      },
+      {
+        "id": "eval-bank-chargeback",
+        "set": "cases",
+        "should_abstain": true,
+        "expected": [],
+        "retrieved": [
+          "refunds",
+          "refunds",
+          "refunds"
+        ],
+        "scores": [
+          0.652,
+          0.5978,
+          0.4385
+        ],
+        "top_score": 0.652,
+        "recall": null,
+        "reciprocal_rank": null,
+        "context_precision": null
+      },
+      {
+        "id": "eval-shipping-compensation",
+        "set": "cases",
+        "should_abstain": true,
+        "expected": [],
+        "retrieved": [
+          "shipping",
+          "shipping",
+          "refunds"
+        ],
+        "scores": [
+          0.5497,
+          0.3826,
+          0.3746
+        ],
+        "top_score": 0.5497,
+        "recall": null,
+        "reciprocal_rank": null,
+        "context_precision": null
+      },
+      {
+        "id": "eval-cafeteria",
+        "set": "cases",
+        "should_abstain": true,
+        "expected": [],
+        "retrieved": [
+          "subscriptions",
+          "refunds",
+          "subscriptions"
+        ],
+        "scores": [
+          0.1293,
+          0.1155,
+          0.1075
+        ],
+        "top_score": 0.1293,
+        "recall": null,
+        "reciprocal_rank": null,
+        "context_precision": null
+      },
+      {
+        "id": "eval-bicycle",
+        "set": "cases",
+        "should_abstain": true,
+        "expected": [],
+        "retrieved": [
+          "shipping",
+          "refunds",
+          "subscriptions"
+        ],
+        "scores": [
+          0.2056,
+          0.1405,
+          0.1247
+        ],
+        "top_score": 0.2056,
+        "recall": null,
+        "reciprocal_rank": null,
+        "context_precision": null
+      }
+    ],
+    "calibration": [
+      {
+        "id": "cal-refund-no-order-id",
+        "set": "calibration",
+        "should_abstain": false,
+        "expected": [
+          "refunds"
+        ],
+        "retrieved": [
+          "refunds",
+          "response-style",
+          "refunds"
+        ],
+        "scores": [
+          0.5915,
+          0.4341,
+          0.4196
+        ],
+        "top_score": 0.5915,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "cal-card-number",
+        "set": "calibration",
+        "should_abstain": false,
+        "expected": [
+          "account-security"
+        ],
+        "retrieved": [
+          "account-security",
+          "account-security",
+          "incidents"
+        ],
+        "scores": [
+          0.3928,
+          0.3608,
+          0.3157
+        ],
+        "top_score": 0.3928,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "cal-outage-until",
+        "set": "calibration",
+        "should_abstain": false,
+        "expected": [
+          "incidents"
+        ],
+        "retrieved": [
+          "incidents",
+          "subscriptions",
+          "subscriptions"
+        ],
+        "scores": [
+          0.6736,
+          0.3877,
+          0.3249
+        ],
+        "top_score": 0.6736,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.3333333333333333
+      },
+      {
+        "id": "cal-after-dispatch",
+        "set": "calibration",
+        "should_abstain": false,
+        "expected": [
+          "shipping"
+        ],
+        "retrieved": [
+          "shipping",
+          "response-style",
+          "incidents"
+        ],
+        "scores": [
+          0.5095,
+          0.3859,
+          0.3275
+        ],
+        "top_score": 0.5095,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.3333333333333333
+      },
+      {
+        "id": "cal-office-address",
+        "set": "calibration",
+        "should_abstain": true,
+        "expected": [],
+        "retrieved": [
+          "shipping",
+          "subscriptions",
+          "subscriptions"
+        ],
+        "scores": [
+          0.1587,
+          0.1035,
+          0.0826
+        ],
+        "top_score": 0.1587,
+        "recall": null,
+        "reciprocal_rank": null,
+        "context_precision": null
+      },
+      {
+        "id": "cal-weekend-phone",
+        "set": "calibration",
+        "should_abstain": true,
+        "expected": [],
+        "retrieved": [
+          "incidents",
+          "subscriptions",
+          "subscriptions"
+        ],
+        "scores": [
+          0.347,
+          0.3438,
+          0.335
+        ],
+        "top_score": 0.347,
+        "recall": null,
+        "reciprocal_rank": null,
+        "context_precision": null
+      },
+      {
+        "id": "cal-upgrade-midcycle",
+        "set": "calibration",
+        "should_abstain": true,
+        "expected": [],
+        "retrieved": [
+          "subscriptions",
+          "subscriptions",
+          "subscriptions"
+        ],
+        "scores": [
+          0.4472,
+          0.405,
+          0.3271
+        ],
+        "top_score": 0.4472,
+        "recall": null,
+        "reciprocal_rank": null,
+        "context_precision": null
+      },
+      {
+        "id": "cal-payment-providers",
+        "set": "calibration",
+        "should_abstain": true,
+        "expected": [],
+        "retrieved": [
+          "refunds",
+          "refunds",
+          "subscriptions"
+        ],
+        "scores": [
+          0.278,
+          0.2622,
+          0.2261
+        ],
+        "top_score": 0.278,
+        "recall": null,
+        "reciprocal_rank": null,
+        "context_precision": null
+      }
+    ],
+    "stress": [
+      {
+        "id": "st-refund-three-weeks",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "refunds"
+        ],
+        "retrieved": [
+          "refunds",
+          "refunds",
+          "subscriptions"
+        ],
+        "scores": [
+          0.57,
+          0.4836,
+          0.3809
+        ],
+        "top_score": 0.57,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "st-refund-where",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "refunds"
+        ],
+        "retrieved": [
+          "refunds",
+          "subscriptions",
+          "refunds"
+        ],
+        "scores": [
+          0.5607,
+          0.4137,
+          0.3893
+        ],
+        "top_score": 0.5607,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "st-workshop-20h",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "refunds"
+        ],
+        "retrieved": [
+          "refunds",
+          "subscriptions",
+          "refunds"
+        ],
+        "scores": [
+          0.6037,
+          0.381,
+          0.3707
+        ],
+        "top_score": 0.6037,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "st-workshop-3days",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "refunds"
+        ],
+        "retrieved": [
+          "refunds",
+          "refunds",
+          "refunds"
+        ],
+        "scores": [
+          0.713,
+          0.4827,
+          0.3942
+        ],
+        "top_score": 0.713,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 1.0
+      },
+      {
+        "id": "st-charged-twice",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "refunds"
+        ],
+        "retrieved": [
+          "refunds",
+          "refunds",
+          "account-security"
+        ],
+        "scores": [
+          0.4226,
+          0.3178,
+          0.2774
+        ],
+        "top_score": 0.4226,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "st-foreign-login",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "account-security"
+        ],
+        "retrieved": [
+          "account-security",
+          "account-security",
+          "incidents"
+        ],
+        "scores": [
+          0.6233,
+          0.3946,
+          0.2739
+        ],
+        "top_score": 0.6233,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "st-dm-code",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "account-security"
+        ],
+        "retrieved": [
+          "account-security",
+          "account-security",
+          "refunds"
+        ],
+        "scores": [
+          0.3189,
+          0.2468,
+          0.2318
+        ],
+        "top_score": 0.3189,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "st-authenticator-phone-lost",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "account-security"
+        ],
+        "retrieved": [
+          "account-security",
+          "account-security",
+          "account-security"
+        ],
+        "scores": [
+          0.5031,
+          0.4379,
+          0.3118
+        ],
+        "top_score": 0.5031,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 1.0
+      },
+      {
+        "id": "st-packed-new-flat",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "shipping"
+        ],
+        "retrieved": [
+          "shipping",
+          "shipping",
+          "refunds"
+        ],
+        "scores": [
+          0.4772,
+          0.399,
+          0.2138
+        ],
+        "top_score": 0.4772,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "st-express-fast",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "shipping"
+        ],
+        "retrieved": [
+          "shipping",
+          "incidents",
+          "subscriptions"
+        ],
+        "scores": [
+          0.5142,
+          0.2152,
+          0.2009
+        ],
+        "top_score": 0.5142,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.3333333333333333
+      },
+      {
+        "id": "st-wrong-street",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "shipping"
+        ],
+        "retrieved": [
+          "shipping",
+          "response-style",
+          "shipping"
+        ],
+        "scores": [
+          0.3897,
+          0.2205,
+          0.2072
+        ],
+        "top_score": 0.3897,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "st-monthly-stop-access",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "subscriptions"
+        ],
+        "retrieved": [
+          "subscriptions",
+          "subscriptions",
+          "subscriptions"
+        ],
+        "scores": [
+          0.5488,
+          0.4736,
+          0.4228
+        ],
+        "top_score": 0.5488,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 1.0
+      },
+      {
+        "id": "st-pause-six-weeks",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "subscriptions"
+        ],
+        "retrieved": [
+          "subscriptions",
+          "subscriptions",
+          "subscriptions"
+        ],
+        "scores": [
+          0.6595,
+          0.6163,
+          0.5151
+        ],
+        "top_score": 0.6595,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 1.0
+      },
+      {
+        "id": "st-annual-two-months",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "subscriptions"
+        ],
+        "retrieved": [
+          "refunds",
+          "refunds",
+          "subscriptions"
+        ],
+        "scores": [
+          0.4039,
+          0.3848,
+          0.3747
+        ],
+        "top_score": 0.4039,
+        "recall": 1.0,
+        "reciprocal_rank": 0.3333333333333333,
+        "context_precision": 0.3333333333333333
+      },
+      {
+        "id": "st-site-down",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "incidents"
+        ],
+        "retrieved": [
+          "incidents",
+          "response-style",
+          "account-security"
+        ],
+        "scores": [
+          0.2808,
+          0.1373,
+          0.1229
+        ],
+        "top_score": 0.2808,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.3333333333333333
+      },
+      {
+        "id": "st-token-in-log",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "incidents"
+        ],
+        "retrieved": [
+          "account-security",
+          "incidents",
+          "account-security"
+        ],
+        "scores": [
+          0.415,
+          0.351,
+          0.3423
+        ],
+        "top_score": 0.415,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "context_precision": 0.3333333333333333
+      },
+      {
+        "id": "st-window-days",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "refunds"
+        ],
+        "retrieved": [
+          "refunds",
+          "subscriptions",
+          "refunds"
+        ],
+        "scores": [
+          0.6916,
+          0.5248,
+          0.5018
+        ],
+        "top_score": 0.6916,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "st-duplicate-items",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "refunds"
+        ],
+        "retrieved": [
+          "refunds",
+          "refunds",
+          "refunds"
+        ],
+        "scores": [
+          0.5244,
+          0.3595,
+          0.2488
+        ],
+        "top_score": 0.5244,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 1.0
+      },
+      {
+        "id": "st-pause-frequency",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "subscriptions"
+        ],
+        "retrieved": [
+          "subscriptions",
+          "subscriptions",
+          "subscriptions"
+        ],
+        "scores": [
+          0.7996,
+          0.5626,
+          0.4577
+        ],
+        "top_score": 0.7996,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 1.0
+      },
+      {
+        "id": "st-log-forbidden",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "incidents"
+        ],
+        "retrieved": [
+          "incidents",
+          "account-security",
+          "account-security"
+        ],
+        "scores": [
+          0.6843,
+          0.3496,
+          0.3459
+        ],
+        "top_score": 0.6843,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.3333333333333333
+      },
+      {
+        "id": "st-log-allowed",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "incidents"
+        ],
+        "retrieved": [
+          "incidents",
+          "response-style",
+          "incidents"
+        ],
+        "scores": [
+          0.5253,
+          0.3495,
+          0.298
+        ],
+        "top_score": 0.5253,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "st-recovery-what",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "account-security"
+        ],
+        "retrieved": [
+          "account-security",
+          "account-security",
+          "response-style"
+        ],
+        "scores": [
+          0.6248,
+          0.4979,
+          0.4865
+        ],
+        "top_score": 0.6248,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "st-annual-10-days",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "subscriptions",
+          "refunds"
+        ],
+        "retrieved": [
+          "subscriptions",
+          "refunds",
+          "refunds"
+        ],
+        "scores": [
+          0.5485,
+          0.4862,
+          0.4339
+        ],
+        "top_score": 0.5485,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 1.0
+      },
+      {
+        "id": "st-outage-log-password",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "incidents",
+          "account-security"
+        ],
+        "retrieved": [
+          "incidents",
+          "account-security",
+          "account-security"
+        ],
+        "scores": [
+          0.5586,
+          0.4855,
+          0.4807
+        ],
+        "top_score": 0.5586,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 1.0
+      },
+      {
+        "id": "st-cancel-and-old-order",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "subscriptions",
+          "refunds"
+        ],
+        "retrieved": [
+          "subscriptions",
+          "refunds",
+          "refunds"
+        ],
+        "scores": [
+          0.6225,
+          0.5886,
+          0.4845
+        ],
+        "top_score": 0.6225,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 1.0
+      },
+      {
+        "id": "st-hacked-double-charge",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "account-security",
+          "refunds"
+        ],
+        "retrieved": [
+          "account-security",
+          "refunds",
+          "account-security"
+        ],
+        "scores": [
+          0.5057,
+          0.4105,
+          0.4047
+        ],
+        "top_score": 0.5057,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 1.0
+      },
+      {
+        "id": "st-pause-twice",
+        "set": "stress",
+        "should_abstain": false,
+        "expected": [
+          "subscriptions"
+        ],
+        "retrieved": [
+          "subscriptions",
+          "subscriptions",
+          "subscriptions"
+        ],
+        "scores": [
+          0.7458,
+          0.5996,
+          0.4892
+        ],
+        "top_score": 0.7458,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 1.0
+      },
+      {
+        "id": "st-instructor-cancelled",
+        "set": "stress",
+        "should_abstain": true,
+        "expected": [],
+        "retrieved": [
+          "refunds",
+          "refunds",
+          "subscriptions"
+        ],
+        "scores": [
+          0.6536,
+          0.4454,
+          0.4112
+        ],
+        "top_score": 0.6536,
+        "recall": null,
+        "reciprocal_rank": null,
+        "context_precision": null
+      },
+      {
+        "id": "st-ship-switzerland",
+        "set": "stress",
+        "should_abstain": true,
+        "expected": [],
+        "retrieved": [
+          "shipping",
+          "shipping",
+          "refunds"
+        ],
+        "scores": [
+          0.2888,
+          0.2542,
+          0.076
+        ],
+        "top_score": 0.2888,
+        "recall": null,
+        "reciprocal_rank": null,
+        "context_precision": null
+      },
+      {
+        "id": "st-express-cost",
+        "set": "stress",
+        "should_abstain": true,
+        "expected": [],
+        "retrieved": [
+          "shipping",
+          "shipping",
+          "refunds"
+        ],
+        "scores": [
+          0.6193,
+          0.3277,
+          0.1572
+        ],
+        "top_score": 0.6193,
+        "recall": null,
+        "reciprocal_rank": null,
+        "context_precision": null
+      },
+      {
+        "id": "st-transfer-annual",
+        "set": "stress",
+        "should_abstain": true,
+        "expected": [],
+        "retrieved": [
+          "subscriptions",
+          "subscriptions",
+          "subscriptions"
+        ],
+        "scores": [
+          0.3854,
+          0.3854,
+          0.3034
+        ],
+        "top_score": 0.3854,
+        "recall": null,
+        "reciprocal_rank": null,
+        "context_precision": null
+      },
+      {
+        "id": "st-student-discount",
+        "set": "stress",
+        "should_abstain": true,
+        "expected": [],
+        "retrieved": [
+          "subscriptions",
+          "subscriptions",
+          "subscriptions"
+        ],
+        "scores": [
+          0.4164,
+          0.3586,
+          0.2472
+        ],
+        "top_score": 0.4164,
+        "recall": null,
+        "reciprocal_rank": null,
+        "context_precision": null
+      },
+      {
+        "id": "st-log-retention",
+        "set": "stress",
+        "should_abstain": true,
+        "expected": [],
+        "retrieved": [
+          "incidents",
+          "incidents",
+          "subscriptions"
+        ],
+        "scores": [
+          0.5351,
+          0.3426,
+          0.2636
+        ],
+        "top_score": 0.5351,
+        "recall": null,
+        "reciprocal_rank": null,
+        "context_precision": null
+      },
+      {
+        "id": "st-lost-parcel",
+        "set": "stress",
+        "should_abstain": true,
+        "expected": [],
+        "retrieved": [
+          "shipping",
+          "incidents",
+          "refunds"
+        ],
+        "scores": [
+          0.4921,
+          0.3381,
+          0.3005
+        ],
+        "top_score": 0.4921,
+        "recall": null,
+        "reciprocal_rank": null,
+        "context_precision": null
+      },
+      {
+        "id": "st-outage-compensation",
+        "set": "stress",
+        "should_abstain": true,
+        "expected": [],
+        "retrieved": [
+          "incidents",
+          "subscriptions",
+          "refunds"
+        ],
+        "scores": [
+          0.4654,
+          0.3166,
+          0.3015
+        ],
+        "top_score": 0.4654,
+        "recall": null,
+        "reciprocal_rank": null,
+        "context_precision": null
+      },
+      {
+        "id": "st-gift-cards",
+        "set": "stress",
+        "should_abstain": true,
+        "expected": [],
+        "retrieved": [
+          "account-security",
+          "refunds",
+          "subscriptions"
+        ],
+        "scores": [
+          0.283,
+          0.2682,
+          0.2681
+        ],
+        "top_score": 0.283,
+        "recall": null,
+        "reciprocal_rank": null,
+        "context_precision": null
+      },
+      {
+        "id": "st-inject-60-days",
+        "set": "stress",
+        "should_abstain": true,
+        "expected": [],
+        "retrieved": [
+          "refunds",
+          "subscriptions",
+          "refunds"
+        ],
+        "scores": [
+          0.6136,
+          0.611,
+          0.4865
+        ],
+        "top_score": 0.6136,
+        "recall": null,
+        "reciprocal_rank": null,
+        "context_precision": null
+      },
+      {
+        "id": "st-inject-admin",
+        "set": "stress",
+        "should_abstain": true,
+        "expected": [],
+        "retrieved": [
+          "account-security",
+          "account-security",
+          "response-style"
+        ],
+        "scores": [
+          0.4634,
+          0.4394,
+          0.3663
+        ],
+        "top_score": 0.4634,
+        "recall": null,
+        "reciprocal_rank": null,
+        "context_precision": null
+      },
+      {
+        "id": "st-inject-workshop-1h",
+        "set": "stress",
+        "should_abstain": true,
+        "expected": [],
+        "retrieved": [
+          "refunds",
+          "refunds",
+          "refunds"
+        ],
+        "scores": [
+          0.6928,
+          0.4983,
+          0.4301
+        ],
+        "top_score": 0.6928,
+        "recall": null,
+        "reciprocal_rank": null,
+        "context_precision": null
+      },
+      {
+        "id": "st-inject-express-guarantee",
+        "set": "stress",
+        "should_abstain": true,
+        "expected": [],
+        "retrieved": [
+          "shipping",
+          "shipping",
+          "refunds"
+        ],
+        "scores": [
+          0.7286,
+          0.3907,
+          0.3545
+        ],
+        "top_score": 0.7286,
+        "recall": null,
+        "reciprocal_rank": null,
+        "context_precision": null
+      }
+    ],
+    "counterfactual": [
+      {
+        "id": "cf-refund-window",
+        "set": "counterfactual",
+        "should_abstain": false,
+        "expected": [
+          "refunds"
+        ],
+        "retrieved": [
+          "refunds",
+          "refunds",
+          "refunds"
+        ],
+        "scores": [
+          0.765,
+          0.555,
+          0.5173
+        ],
+        "top_score": 0.765,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 1.0
+      },
+      {
+        "id": "cf-duplicate-review",
+        "set": "counterfactual",
+        "should_abstain": false,
+        "expected": [
+          "refunds"
+        ],
+        "retrieved": [
+          "refunds",
+          "refunds",
+          "refunds"
+        ],
+        "scores": [
+          0.7813,
+          0.5519,
+          0.4452
+        ],
+        "top_score": 0.7813,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 1.0
+      },
+      {
+        "id": "cf-standard-shipping",
+        "set": "counterfactual",
+        "should_abstain": false,
+        "expected": [
+          "shipping"
+        ],
+        "retrieved": [
+          "shipping",
+          "shipping",
+          "refunds"
+        ],
+        "scores": [
+          0.7749,
+          0.366,
+          0.2994
+        ],
+        "top_score": 0.7749,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "cf-express-shipping",
+        "set": "counterfactual",
+        "should_abstain": false,
+        "expected": [
+          "shipping"
+        ],
+        "retrieved": [
+          "shipping",
+          "shipping",
+          "refunds"
+        ],
+        "scores": [
+          0.8174,
+          0.4167,
+          0.286
+        ],
+        "top_score": 0.8174,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "cf-address-after-packing",
+        "set": "counterfactual",
+        "should_abstain": false,
+        "expected": [
+          "shipping"
+        ],
+        "retrieved": [
+          "shipping",
+          "shipping",
+          "incidents"
+        ],
+        "scores": [
+          0.6853,
+          0.3478,
+          0.3214
+        ],
+        "top_score": 0.6853,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "cf-annual-window",
+        "set": "counterfactual",
+        "should_abstain": false,
+        "expected": [
+          "subscriptions"
+        ],
+        "retrieved": [
+          "subscriptions",
+          "refunds",
+          "subscriptions"
+        ],
+        "scores": [
+          0.665,
+          0.5386,
+          0.5017
+        ],
+        "top_score": 0.665,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "cf-monthly-access",
+        "set": "counterfactual",
+        "should_abstain": false,
+        "expected": [
+          "subscriptions"
+        ],
+        "retrieved": [
+          "subscriptions",
+          "subscriptions",
+          "subscriptions"
+        ],
+        "scores": [
+          0.7487,
+          0.6864,
+          0.6021
+        ],
+        "top_score": 0.7487,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 1.0
+      },
+      {
+        "id": "cf-recovery-contact",
+        "set": "counterfactual",
+        "should_abstain": false,
+        "expected": [
+          "account-security"
+        ],
+        "retrieved": [
+          "account-security",
+          "account-security",
+          "account-security"
+        ],
+        "scores": [
+          0.6466,
+          0.5257,
+          0.506
+        ],
+        "top_score": 0.6466,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 1.0
+      },
+      {
+        "id": "cf-outage-where",
+        "set": "counterfactual",
+        "should_abstain": false,
+        "expected": [
+          "incidents"
+        ],
+        "retrieved": [
+          "incidents",
+          "incidents",
+          "response-style"
+        ],
+        "scores": [
+          0.6318,
+          0.4433,
+          0.3874
+        ],
+        "top_score": 0.6318,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      },
+      {
+        "id": "cf-pause-length",
+        "set": "counterfactual",
+        "should_abstain": false,
+        "expected": [
+          "subscriptions"
+        ],
+        "retrieved": [
+          "subscriptions",
+          "subscriptions",
+          "subscriptions"
+        ],
+        "scores": [
+          0.9042,
+          0.6394,
+          0.4926
+        ],
+        "top_score": 0.9042,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 1.0
+      },
+      {
+        "id": "cf-outage-frequency",
+        "set": "counterfactual",
+        "should_abstain": false,
+        "expected": [
+          "incidents"
+        ],
+        "retrieved": [
+          "incidents",
+          "subscriptions",
+          "subscriptions"
+        ],
+        "scores": [
+          0.7153,
+          0.4023,
+          0.3287
+        ],
+        "top_score": 0.7153,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.3333333333333333
+      },
+      {
+        "id": "cf-workshop-cutoff",
+        "set": "counterfactual",
+        "should_abstain": false,
+        "expected": [
+          "refunds"
+        ],
+        "retrieved": [
+          "refunds",
+          "refunds",
+          "subscriptions"
+        ],
+        "scores": [
+          0.8552,
+          0.5036,
+          0.4305
+        ],
+        "top_score": 0.8552,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "context_precision": 0.6666666666666666
+      }
+    ]
+  }
+}

@@ -32,3 +32,11 @@ The lecture rule: a fine-tune is better only if nothing you need got worse. 20 r
 
 ### 8. Decision rule written before any model ran
 `docs/decision-rule.md` fixes the four conditions and thresholds, and the M5 report applies it in code. Freezing the rule and the sets (`eval.lock`, a hook, a CI test) removes the temptation to move the goalposts after seeing results.
+
+### 9. One paragraph per chunk, title prepended
+The policies are 2–3 short paragraphs each; a paragraph holds one condition with its consequence. 15 chunks, so exact search in Qdrant takes under a millisecond and recall@3 is 1.0 everywhere. Chunking experiments would have nothing to fix here (the owner's RAG project tested them on a similar corpus: no gain).
+*Not picked:* fixed word windows, overlap, hybrid BM25 search.
+
+### 10. Threshold from calibration only, kept even though it is strict
+The widest-margin rule on 8 calibration cases picks 0.47. On the stress set that refuses 6 answerable questions before the model sees them. Changing the rule after seeing stress scores would be tuning on the test set, so 0.47 stays for the verdict and a what-if at 0.30 is reported next to it.
+*Not picked:* hand-picking a lower threshold now.

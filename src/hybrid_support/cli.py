@@ -38,6 +38,60 @@ def validate() -> None:
 
 
 @main.command()
+def index() -> None:
+    """Build the Qdrant index from the policies and show chunk counts and one sample chunk."""
+    from collections import Counter
+
+    from .retrieval import Retriever
+
+    r = Retriever(load_settings())
+    click.echo(f"Embedding model: {r.embedder.name} ({r.embedder.dim} dims)")
+    click.echo("Vector store: Qdrant local mode (in memory), cosine distance\n")
+    for doc, n in sorted(Counter(c.document_id for c in r.chunks).items()):
+        click.echo(f"  {doc:<20} {n} chunk(s)")
+    click.echo(f"  {'total':<20} {len(r.chunks)}\n")
+    point = r.db.retrieve("policies", ids=[0], with_payload=True)[0]
+    click.echo("Sample chunk as stored in Qdrant: " + json.dumps(point.payload, indent=1))
+
+
+@main.command()
+def calibrate() -> None:
+    """Measure retrieval on every set, choose the threshold on calibration.json, write the reports."""
+    from .datasets import validate as run_validation
+    from .retrieval import Retriever
+    from .retrieval_eval import counterfactual_kb, run_all, save_threshold
+    from .retrieval_report import write_reports
+
+    settings = load_settings()
+    retriever = Retriever(settings)
+    cf = Retriever(settings, kb_dir=counterfactual_kb(), embedder=retriever.embedder)
+    result = run_all(retriever, cf)
+    save_threshold(result["threshold"], settings.embedding_model, settings.top_k)
+    for path in write_reports(result, retriever, run_validation()):
+        click.echo(f"wrote {path}")
+    t = result["threshold"]
+    click.echo(f"Threshold {t['threshold']} (calibration accuracy {t['calibration_accuracy']})")
+    for name, m in result["summary"].items():
+        click.echo(
+            f"  {name:<15} recall@k {m['recall_at_k']}  MRR {m['mrr']}  gate accuracy {m['gate_accuracy']}"
+        )
+
+
+@main.command()
+@click.argument("question")
+def search(question: str) -> None:
+    """Show what the shared retriever returns for one question, and whether the gate passes it."""
+    from .retrieval import Retriever
+
+    settings = load_settings()
+    r = Retriever(settings).retrieve(question)
+    for h in r.hits:
+        click.echo(f"{h.rank}. {h.score:.3f}  [{h.chunk.document_id}] {h.chunk.text[:100]}")
+    verdict = "ABSTAIN (below threshold)" if r.abstained else "pass to the generator"
+    click.echo(f"Top score {r.top_score:.3f} vs threshold {settings.min_score}: {verdict}")
+
+
+@main.command()
 @click.option("--yes", is_flag=True, help="Confirm the owner approved the eval sets.")
 def freeze(yes: bool) -> None:
     """Write data/evaluation/eval.lock (SHA-256 per file). Only after the owner's M1 approval."""
