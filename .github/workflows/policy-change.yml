@@ -1,0 +1,68 @@
+# A policy file changed: what happens to each half of the hybrid?
+# Retrieval re-reads the policies, so the workflow re-measures it and re-picks the threshold.
+# The adapter learned from training rows that quote policy values; `hybrid policy-check` lists
+# the rows whose values changed, i.e. what to update before retraining. Results land in the
+# job summary and as a downloadable artifact.
+# Demo without editing a policy: run it by hand with kb = data/evaluation/counterfactual_kb.
+name: Policy change
+
+on:
+  pull_request:
+    paths: ["data/knowledge_base/**"]
+  workflow_dispatch:
+    inputs:
+      kb:
+        description: "Policy folder to check against the training data"
+        default: "data/evaluation/counterfactual_kb"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: policy-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  policy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      HYBRID_DEVICE: cpu
+      HF_HUB_DISABLE_PROGRESS_BARS: "1"
+      KB: ${{ inputs.kb || 'data/knowledge_base' }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: astral-sh/setup-uv@v7
+        with:
+          version: "0.13.5"
+          enable-cache: true
+      - name: Cache Hugging Face models
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-${{ hashFiles('src/hybrid_support/config.py') }}
+      - name: Install dependencies
+        run: uv sync --locked
+      - name: Validate data contracts
+        run: uv run hybrid validate
+      - name: Re-measure retrieval and the threshold
+        run: uv run hybrid calibrate
+      - name: Which training rows quote changed values?
+        run: |
+          {
+            echo "## Policy change check (\`$KB\`)"
+            echo
+            echo '```'
+            uv run hybrid policy-check --kb "$KB"
+            echo '```'
+            echo
+            echo "### Retrieval after the change"
+            sed -n '/## Metrics by set/,/## Threshold evidence/p' reports/retrieval.md
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: policy-change-reports
+          path: |
+            reports/retrieval.md
+            reports/threshold.json
+            docs/images/retrieval_scores.png

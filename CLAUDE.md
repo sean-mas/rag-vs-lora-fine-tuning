@@ -24,7 +24,9 @@ Precedence: the owner's words in the current session > this file > `~/.claude/CL
 | LLM judge (Groq, cached in `reports/judge/`): check on owner labels, grade answers | `uv run hybrid judge` |
 | Apply the frozen decision rule: C1-C4, bootstrap, McNemar, verdict | `uv run hybrid verdict` |
 | Write `reports/evaluation_report.md` (the brief's decision report) | `uv run hybrid write-report` |
+| After a policy edit: training rows quoting changed values (adapter needs retraining) | `uv run hybrid policy-check` |
 | Draw the 20 answers the owner labels (feeds the judge check) | `uv run hybrid sample-labels` |
+| Rebuild slides (HTML + PDF via Chrome) from `reports/` | `uv run python scripts/build_slides.py` |
 | Freeze the eval sets (only after the owner's M1 approval) | `uv run hybrid freeze --yes` |
 | Redraw the ARC-Easy sample (one-off, already done) | `uv run python scripts/sample_benchmark.py` |
 
@@ -40,7 +42,7 @@ No ports, no Docker. Qdrant will run in local in-memory mode, rebuilt by every c
 | scoring anything | Use `metrics.py` (rules rung); every rule has a unit test on hand-made answers. Terms: whole words, case-insensitive, `a\|b` = either | `src/hybrid_support/metrics.py` |
 | starting a milestone | Read `docs/adlc/intent.md` and `plan.md`; one PR per milestone, squash-merged after CI is green | `docs/adlc/` |
 | adding a CLI command or workflow | Add it to this file in the same PR; `tests/test_claude_md.py` fails otherwise | this file |
-| writing a number into README, docs or slides | It must come from `reports/runs/*.json` via the report command, never typed by hand | `reports/` |
+| writing a number into README, docs or slides | It must come from saved results: README results block via `hybrid write-report` (drift test), slides via `scripts/build_slides.py`; never typed by hand | `reports/` |
 | looking at the course reference | Read it to cross-check, never copy code from `solution/` | `solution/` (ignored) |
 | making a choice with an alternative | Record choice, why, and what was not picked | `docs/decisions.md` |
 | doing anything public (visibility, posting, publishing the adapter) | Ask the owner first | — |
@@ -51,6 +53,8 @@ No ports, no Docker. Qdrant will run in local in-memory mode, rebuilt by every c
 |---|---|---|
 | `ci.yml` | every push to main and every PR | `uv sync --locked`, ruff, pytest, CLI starts |
 | `eval-smoke.yml` | PRs touching `src/`, `data/`, dependencies | real SmolLM2-135M on CPU: validate, train 1 epoch, `hybrid smoke` invariants (~5 min) |
+| `policy-change.yml` | PRs touching `data/knowledge_base/`, or by hand (demo: counterfactual policies) | re-measure retrieval and threshold, `hybrid policy-check` lists training rows to update; job summary |
+| `release.yml` | tag `v*` | tests, retrain adapter seed 42 on CPU, smoke, GitHub release with adapter, report, verdict |
 
 Course conventions: `checkout@v6`, `setup-uv@v7` with uv 0.13.5, `permissions` and `timeout-minutes` on every job.
 
@@ -66,6 +70,7 @@ Course conventions: `checkout@v6`, `setup-uv@v7` with uv 0.13.5, `permissions` a
 - M2 (retrieval) merged: recall@3 = 1.0 on every set; threshold 0.47 from calibration.
 - M3 (training, generation, arms, smoke CI) merged: 5 adapters, loss 1.60 -> 0.51, 0.34% trainable. Pre-registered model check: S1 0.15, S2 0.25, S3 0.275 on stress, so 135M stays.
 - M4 (benchmark, traces, error analysis) merged: stress task score S0 0.00, S1 0.15, S2 0.25, S3 0.275 (seed range 0.23–0.33). Owner's 20 labels in `data/labels/owner_labels.json`.
-- M5 on branch `m5-verdict`: verdict **Reject** (C1 gain +0.025 < +0.10); hybrid beats baseline RAG by +0.125 on stress. Judge: 25 S3 stress answers ungraded (Groq 100 requests/day); re-run `hybrid judge` + `hybrid write-report`.
-- Next: M6 (README, slides, release).
+- M5 merged: verdict **Reject** (C1 gain +0.025 < +0.10); hybrid beats baseline RAG by +0.125 on stress. Judge: 25 S3 stress answers ungraded (Groq 100 requests/day); re-run `hybrid judge` + `hybrid write-report`.
+- M6 on branch `m6-release`: README with generated results, slides, `policy-check` + `policy-change.yml`, `release.yml`.
+- Next: tag `v1.0.0` (private release); optional 360M comparison; finish judge on 25 answers.
 - Open: deadline (Q1), Hugging Face token for publishing the adapter (Q6, needed at M6).

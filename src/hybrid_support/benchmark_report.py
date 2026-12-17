@@ -163,7 +163,7 @@ def write_benchmark_report() -> list[str]:
         "Failure categories: `reports/error_analysis.md`. Every answer with its evidence: `reports/traces.html`.",
     ]
     (REPORTS / "benchmark.md").write_text("\n".join(lines) + "\n")
-    return ["reports/benchmark.md", write_error_analysis(verdict), write_traces(verdict)]
+    return ["reports/benchmark.md", write_error_analysis(verdict), write_traces(verdict), results_chart()]
 
 
 def write_error_analysis(verdict: dict) -> str:
@@ -253,3 +253,59 @@ def write_traces(verdict: dict) -> str:
     parts.append("</body></html>")
     (REPORTS / "traces.html").write_text("\n".join(parts))
     return "reports/traces.html"
+
+
+def results_chart() -> str:
+    """docs/images/results.png: task score per system and set; S3 as mean with the seed range."""
+    import matplotlib
+
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
+    v = case_runs(load_runs(), "verdict")
+    sets = [s for s in SET_LABELS if s in v]
+    colors = {"S0": "#9aa3b2", "S1": "#5b6270", "S2": "#e8a33d", "S3": "#0a5cff"}
+    labels = {
+        "S0": "Base, no retrieval",
+        "S1": "Baseline RAG",
+        "S2": "RAG + 1 example",
+        "S3": "RAG + LoRA (5 seeds)",
+    }
+    fig, ax = plt.subplots(figsize=(8, 3.8), dpi=150)
+    width = 0.2
+    for i, arm in enumerate(ARM_ORDER):
+        xs, ys, lo, hi = [], [], [], []
+        for j, s in enumerate(sets):
+            scores = [r["summary"]["task_score"] for r in v[s].get(arm, [])]
+            if not scores:
+                continue
+            m = mean(scores)
+            xs.append(j + (i - 1.5) * width)
+            ys.append(m)
+            lo.append(m - min(scores))
+            hi.append(max(scores) - m)
+        err = [lo, hi] if arm == "S3" else None
+        ax.bar(
+            xs,
+            ys,
+            width,
+            color=colors[arm],
+            label=labels[arm],
+            yerr=err,
+            capsize=3,
+            error_kw={"elinewidth": 1, "ecolor": "#10131a"},
+        )
+        for k, (x, y) in enumerate(zip(xs, ys, strict=True)):
+            top = y + (hi[k] if arm == "S3" else 0)
+            ax.text(x, top + 0.015, f"{y:.2f}", ha="center", va="bottom", fontsize=7)
+    ax.set_xticks(range(len(sets)), [SET_LABELS[s] for s in sets])
+    ax.set_ylabel("Task score (share of cases fully right)")
+    ax.set_ylim(0, 0.75)
+    ax.spines[["top", "right"]].set_visible(False)
+    ax.legend(fontsize=8, frameon=False, ncol=2, loc="upper left")
+    fig.tight_layout()
+    path = REPORTS.parent / "docs" / "images" / "results.png"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(path)
+    plt.close(fig)
+    return "docs/images/results.png"
