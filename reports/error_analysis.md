@@ -24,7 +24,7 @@ Every failed case at the verdict threshold, sorted into the first failure that e
 | Should refuse; tried to answer and was rejected (a refusal by accident) | 0 | 6 | 3 | 7 |
 | **Passed** | **0** | **6** | **10** | **55** |
 
-## Counterfactual (12)
+## Changed policies (12)
 
 | Failure | S0 | S1 | S2 | S3 |
 |---|---:|---:|---:|---:|

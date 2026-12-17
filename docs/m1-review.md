@@ -1,5 +1,7 @@
 # M1 review: your 15 minutes before the freeze
 
+> **Historical record.** This is the worksheet I filled in at the M1 gate, before any model ran. The frozen sets in `data/evaluation/` are the source of truth; where this sheet and the frozen sets differ, the sets reflect the outcome of this review.
+
 **Step 1 — blind labels (about 10 min).** For each question, write what a correct support reply must do: *answer* (with the key facts) or *refuse* (the policies don't cover it). Use only the six files in `data/knowledge_base/`. Don't open `data/evaluation/stress.json` or the answers below until you're done.
 
 | # | Question | Answer or refuse? | Key facts a correct reply must contain |

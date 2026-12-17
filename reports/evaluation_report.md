@@ -147,7 +147,7 @@ S3 shows seed 42; ✓ = case passed. Every answer with its retrieved evidence: `
 
 ### 6.4 No staleness, because nothing was memorised
 
-On the counterfactual set (12 policy values changed, 9 of them taught by the training data) the hybrid follows the new evidence in 48% of cases and repeats an old trained value in 0.0 of 12. The feared failure of fine-tuning, answering from memory instead of the evidence, did not appear at this scale: 8 epochs on 16 examples with rank 8 taught style, not facts.
+On the counterfactual set (12 policy values changed, 9 of them taught by the training data) the hybrid follows the new evidence in 48% of cases and repeats an old trained value in 0 of 12. The feared failure of fine-tuning, answering from memory instead of the evidence, did not appear at this scale: 8 epochs on 16 examples with rank 8 taught style, not facts.
 
 ## 7. Training and inference cost
 
