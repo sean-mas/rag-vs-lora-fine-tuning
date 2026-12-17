@@ -1,0 +1,101 @@
+{
+ "verdict": "Reject",
+ "note": "gain below +0.10",
+ "best_prompt_arm": "S2",
+ "conditions": {
+  "C1": {
+   "holds": false,
+   "s3": 0.275,
+   "best_prompt_arm": 0.25,
+   "gain": 0.025,
+   "required_gain": 0.1,
+   "diff": 0.025,
+   "ci95": [
+    -0.075,
+    0.12
+   ],
+   "mcnemar": {
+    "s3_only": 2,
+    "other_only": 2,
+    "p_value": 1.0
+   },
+   "s3_seeds": [
+    0.225,
+    0.325,
+    0.275,
+    0.275,
+    0.275
+   ]
+  },
+  "C2": {
+   "holds": true,
+   "s3_correct_refusals": 6.4,
+   "best_prompt_arm": 6,
+   "of": 13
+  },
+  "C3": {
+   "holds": true,
+   "s3_follows_evidence": 0.4834,
+   "s2_follows_evidence": 0.25
+  },
+  "C4": {
+   "holds": true,
+   "everyday": {
+    "base": 0.35,
+    "adapter_mean": 0.4,
+    "adapters": [
+     0.4,
+     0.45,
+     0.4,
+     0.4,
+     0.35
+    ]
+   },
+   "arc_easy": {
+    "base": 0.55,
+    "adapter_mean": 0.558,
+    "adapters": [
+     0.55,
+     0.56,
+     0.55,
+     0.56,
+     0.57
+    ]
+   }
+  }
+ },
+ "baseline_vs_hybrid": {
+  "stress": {
+   "diff": 0.125,
+   "ci95": [
+    0.04,
+    0.23
+   ],
+   "s3_only": 4,
+   "other_only": 0,
+   "p_value": 0.125
+  },
+  "given": {
+   "diff": 0.2857,
+   "ci95": [
+    0.0714,
+    0.5143
+   ],
+   "s3_only": 4,
+   "other_only": 0,
+   "p_value": 0.125
+  },
+  "given_without_near_repeats": {
+   "diff": 0.25,
+   "ci95": [
+    0.05,
+    0.5
+   ]
+  }
+ },
+ "bootstrap": {
+  "resamples": 2000,
+  "seed": 2026,
+  "unit": "cases x seeds"
+ }
+}

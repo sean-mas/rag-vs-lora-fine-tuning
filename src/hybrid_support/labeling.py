@@ -1,4 +1,4 @@
-"""Pick 40 answers for the owner to label by hand; the LLM judge is later tuned on 20 and tested on the other 20.
+"""Pick 20 answers for the owner to label by hand; the LLM judge is checked once against them.
 
 Only answers the gate let through are sampled: those are the ones a customer would see, and
 the ones the judge must grade. Systems are hidden from the labeler, order is shuffled, and
@@ -17,8 +17,8 @@ from .retrieval_eval import counterfactual_kb
 LABELS = DATA / "labels"
 SAMPLE_FILE = LABELS / "answers_to_label.json"
 SEED = 2026
-TOTAL = 40
-PREFERRED = {"S1": 12, "S2": 14, "S3": 14}  # S1 rarely gets past the gate; its shortfall goes to S2 and S3
+TOTAL = 20
+PREFERRED = {"S1": 6, "S2": 7, "S3": 7}  # S1 rarely gets past the gate; its shortfall goes to S2 and S3
 
 
 def sample_answers() -> list[dict]:
@@ -75,7 +75,7 @@ def sample_answers() -> list[dict]:
     rng.shuffle(picked)
     for i, item in enumerate(picked):
         item["item"] = f"L{i + 1:02d}"
-        item["split"] = "tune" if i % 2 == 0 else "held_out"
+        item["split"] = "test"  # owner scope decision 2026-12-17: no tuning half, one check
     return picked
 
 

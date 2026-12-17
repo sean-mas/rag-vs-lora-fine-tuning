@@ -58,3 +58,18 @@ Append-only. One entry per run, decision or surprise: date, milestone, what was 
 - **Measurement bug fixed before any verdict:** ARC-Easy was scored by the next-token letter. The 135M model picked "B" half the time (0.20, below chance), and 4 items use 1–4 labels the letter scorer could never match. Switched to the lm-eval method: score each option's text by mean token log-probability, using each item's own labels. Base 0.55, adapters 0.55–0.57. Changed because the old method had no power to detect forgetting, not because of what it showed about the adapter (both methods show no drop).
 - **Labels:** 40 answers drawn (seed 2026) from the gate-passed answers: S1 2 (all it had), S2 19, S3 19; 18 pass the rules, 22 fail. Systems hidden from the labeler. Split 20 tune / 20 held out for the judge.
 - **Owner gate:** label the 40 answers on the "M4 answer labels" page.
+
+## 2026-12-17 · Scope decision (owner)
+
+- **Question from the owner:** is this beyond the brief? Yes: the brief asks for baseline RAG vs RAG + LoRA on the given cases with rule-based metrics; an LLM judge is optional ("if you add an LLM-based judge").
+- **Decision:** keep the judge but shrink the hand labels from 40 (20 tune / 20 held out) to 20, used once to check the judge. No tuning half: the judge prompt is written from the rubric before seeing the labels. Weaker evidence about the judge, half the owner's time. Rule-based scores stay the verdict's basis; the judge is reported as a separate metric, as the brief asks.
+
+## 2026-12-17 · M5 · judge, statistics, verdict
+
+- **Judge:** `openai/gpt-oss-120b` (Groq free tier), prompt fixed from the labeling rubric before reading the labels. Against the owner's 20 labels: supported 13/20 (kappa 0.34), correct 12/20 (kappa 0.26); the rule-based pass also agrees 12/20 (kappa 0.20). Most disagreements are half-right answers (right first sentence, invented next step). On L06 and L19 the owner label contradicts the evidence; labels kept as given.
+- **Judge on all answers:** stopped at the free tier's 100 requests/day for gpt-oss-120b (my notes said 1,000). 25 answers from S3 seeds 7, 21, 42, 99 on the stress set are ungraded; the report counts only fully graded runs and says so. `uv run hybrid judge` resumes from the cache.
+- **Verdict (rule applied in code):** **Reject** (gain below +0.10). C1 gain +0.025 vs required +0.10, CI -0.075 to +0.120. C2, C3, C4 hold.
+- **The brief's comparison:** hybrid beats baseline RAG by +0.125 on stress (CI +0.040 to +0.230) and +0.286 on the given cases. So: better than doing nothing, not better enough than one worked example in the prompt.
+- **Surprise:** the judge sees a larger hybrid advantage than the rules (given cases 0.34 vs 0.14 for S2): S2's answers often have the right words and a citation but the wrong outcome.
+- **Done:** `hybrid judge`, `hybrid verdict`, `hybrid write-report` -> `reports/evaluation_report.md` (the brief's decision report).
+- **Next:** M6 (README, slides, release); optional 360M extra comparison; finish the judge on the remaining 25 answers.

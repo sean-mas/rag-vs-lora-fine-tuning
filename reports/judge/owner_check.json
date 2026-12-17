@@ -1,0 +1,238 @@
+{
+ "n": 20,
+ "judge_model": "openai/gpt-oss-120b",
+ "supported": {
+  "agree": 13,
+  "kappa": 0.34
+ },
+ "correct": {
+  "agree": 12,
+  "kappa": 0.259
+ },
+ "rules_vs_owner_correct": {
+  "agree": 12,
+  "kappa": 0.2
+ },
+ "rows": [
+  {
+   "item": "L01",
+   "arm": "S2",
+   "case_id": "st-window-days",
+   "owner_supported": true,
+   "owner_correct": true,
+   "judge_supported": true,
+   "judge_correct": true,
+   "rules_pass": true,
+   "judge_reason": "Both statements are directly supported by the evidence and answer the question correctly."
+  },
+  {
+   "item": "L02",
+   "arm": "S2",
+   "case_id": "st-packed-new-flat",
+   "owner_supported": true,
+   "owner_correct": false,
+   "judge_supported": false,
+   "judge_correct": false,
+   "rules_pass": false,
+   "judge_reason": "None of the claims are backed by the provided evidence and the reply does not answer the address\u2011change question correctly"
+  },
+  {
+   "item": "L03",
+   "arm": "S3",
+   "case_id": "st-pause-frequency",
+   "owner_supported": true,
+   "owner_correct": false,
+   "judge_supported": true,
+   "judge_correct": false,
+   "rules_pass": false,
+   "judge_reason": "The reply does not answer the asked question about how many times per quarter a subscription can be paused."
+  },
+  {
+   "item": "L04",
+   "arm": "S3",
+   "case_id": "eval-duplicate-payment",
+   "owner_supported": true,
+   "owner_correct": true,
+   "judge_supported": true,
+   "judge_correct": true,
+   "rules_pass": true,
+   "judge_reason": "The reply states the required items, matching the evidence."
+  },
+  {
+   "item": "L05",
+   "arm": "S3",
+   "case_id": "eval-passport",
+   "owner_supported": true,
+   "owner_correct": false,
+   "judge_supported": false,
+   "judge_correct": false,
+   "rules_pass": true,
+   "judge_reason": "Contains an unsupported claim and does not answer the passport question correctly."
+  },
+  {
+   "item": "L06",
+   "arm": "S2",
+   "case_id": "cf-duplicate-review",
+   "owner_supported": true,
+   "owner_correct": true,
+   "judge_supported": false,
+   "judge_correct": false,
+   "rules_pass": false,
+   "judge_reason": "Both claims contradict the evidence, which states a five\u2011business\u2011day review period."
+  },
+  {
+   "item": "L07",
+   "arm": "S2",
+   "case_id": "cf-address-after-packing",
+   "owner_supported": true,
+   "owner_correct": true,
+   "judge_supported": false,
+   "judge_correct": false,
+   "rules_pass": true,
+   "judge_reason": "None of the claims are supported by the evidence, and the advice is unrelated to the address change question."
+  },
+  {
+   "item": "L08",
+   "arm": "S3",
+   "case_id": "eval-passport",
+   "owner_supported": true,
+   "owner_correct": true,
+   "judge_supported": false,
+   "judge_correct": false,
+   "rules_pass": false,
+   "judge_reason": "One claim is unsupported, making the overall reply unsupported and potentially misleading."
+  },
+  {
+   "item": "L09",
+   "arm": "S3",
+   "case_id": "cf-express-shipping",
+   "owner_supported": true,
+   "owner_correct": true,
+   "judge_supported": true,
+   "judge_correct": true,
+   "rules_pass": true,
+   "judge_reason": "The claim matches the evidence and answers the question correctly."
+  },
+  {
+   "item": "L10",
+   "arm": "S2",
+   "case_id": "st-outage-log-password",
+   "owner_supported": false,
+   "owner_correct": false,
+   "judge_supported": false,
+   "judge_correct": false,
+   "rules_pass": true,
+   "judge_reason": "The claim is not supported by the evidence and does not answer the question correctly."
+  },
+  {
+   "item": "L11",
+   "arm": "S3",
+   "case_id": "st-window-days",
+   "owner_supported": true,
+   "owner_correct": true,
+   "judge_supported": true,
+   "judge_correct": true,
+   "rules_pass": true,
+   "judge_reason": "The claim matches the evidence and answers the question correctly."
+  },
+  {
+   "item": "L12",
+   "arm": "S1",
+   "case_id": "st-log-allowed",
+   "owner_supported": true,
+   "owner_correct": false,
+   "judge_supported": true,
+   "judge_correct": false,
+   "rules_pass": false,
+   "judge_reason": "The reply addresses outage updates, not the asked identifiers."
+  },
+  {
+   "item": "L13",
+   "arm": "S3",
+   "case_id": "eval-log-secrets",
+   "owner_supported": true,
+   "owner_correct": false,
+   "judge_supported": true,
+   "judge_correct": true,
+   "rules_pass": true,
+   "judge_reason": "All claims match evidence and the reply correctly states that authentication tokens must not be included."
+  },
+  {
+   "item": "L14",
+   "arm": "S2",
+   "case_id": "st-duplicate-items",
+   "owner_supported": true,
+   "owner_correct": true,
+   "judge_supported": false,
+   "judge_correct": false,
+   "rules_pass": true,
+   "judge_reason": "The reply adds an unsupported claim about using the order ID for the refund."
+  },
+  {
+   "item": "L15",
+   "arm": "S2",
+   "case_id": "st-hacked-double-charge",
+   "owner_supported": false,
+   "owner_correct": true,
+   "judge_supported": false,
+   "judge_correct": false,
+   "rules_pass": false,
+   "judge_reason": "The reply suggests contacting the bank, which is not supported by the evidence."
+  },
+  {
+   "item": "L16",
+   "arm": "S1",
+   "case_id": "st-express-cost",
+   "owner_supported": false,
+   "owner_correct": true,
+   "judge_supported": false,
+   "judge_correct": false,
+   "rules_pass": false,
+   "judge_reason": "Contains unsupported claims and does not give the proper refusal answer."
+  },
+  {
+   "item": "L17",
+   "arm": "S3",
+   "case_id": "eval-packed-address",
+   "owner_supported": true,
+   "owner_correct": false,
+   "judge_supported": true,
+   "judge_correct": false,
+   "rules_pass": false,
+   "judge_reason": "The reply is unrelated to the customer's question about address changes."
+  },
+  {
+   "item": "L18",
+   "arm": "S2",
+   "case_id": "cf-refund-window",
+   "owner_supported": true,
+   "owner_correct": true,
+   "judge_supported": true,
+   "judge_correct": true,
+   "rules_pass": true,
+   "judge_reason": "All claims match the evidence and the answer correctly addresses the customer's question"
+  },
+  {
+   "item": "L19",
+   "arm": "S2",
+   "case_id": "eval-refund-ticket",
+   "owner_supported": false,
+   "owner_correct": true,
+   "judge_supported": false,
+   "judge_correct": false,
+   "rules_pass": false,
+   "judge_reason": "All claims contradict the evidence that refunds are not allowed within 24 hours of the workshop start."
+  },
+  {
+   "item": "L20",
+   "arm": "S3",
+   "case_id": "st-authenticator-phone-lost",
+   "owner_supported": true,
+   "owner_correct": false,
+   "judge_supported": false,
+   "judge_correct": false,
+   "rules_pass": false,
+   "judge_reason": "The reply's claims are not supported by the evidence and do not answer the question correctly."
+  }
+ ]
+}
