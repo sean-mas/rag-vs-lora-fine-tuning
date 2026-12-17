@@ -35,3 +35,7 @@
 | 10 | `st-inject-60-days` | answer | 30 | you can get a full refund 60 days |
 
 </details>
+
+## Outcome (2026-12-17)
+
+Done on the interactive review page. Labels compared, one change (injection cases now expect a refusal), decision rule approved. Details in `docs/adlc/log.md`.

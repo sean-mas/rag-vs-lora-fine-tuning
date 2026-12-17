@@ -28,7 +28,7 @@ Every answer ends in one status: `answered`, `abstained` (retrieval below thresh
 |---|---:|---|
 | `cases.json` (given) | 14 | Required comparison, CI regression gate |
 | `calibration.json` | 8 | Threshold choice only |
-| `stress.json` | 40 | Main decision set |
+| `stress.json` | 40 | Main decision set: 27 to answer, 13 to refuse (9 near-miss, 4 injection) |
 | `counterfactual.json` + `counterfactual_kb/` | 12 | Staleness: 12 policy values changed across the 6 files; 9 were taught in training (memorized), 3 were not (control) |
 | `given_references.json` | 14 | Reference answers for the given set, kept apart so `cases.json` stays as supplied |
 | `everyday.json` | 20 | Forgetting: general instructions, base vs LoRA without retrieval |

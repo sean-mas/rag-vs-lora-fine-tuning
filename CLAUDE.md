@@ -47,6 +47,6 @@ Course conventions: `checkout@v6`, `setup-uv@v7` with uv 0.13.5, `permissions` a
 
 ## Status
 
-- 2026-12-17: M0 merged. M1 (eval contract) drafted on branch `m1-eval-contract`; CI is red only because `eval.lock` waits for the owner.
-- Gate now: owner does `docs/m1-review.md` (blind labels + approve `docs/decision-rule.md`), then freeze and merge.
+- 2026-12-17: M0 merged. M1 gate passed: owner approved the decision rule; eval sets frozen in `eval.lock`.
+- Next: M2 (data validation report, chunking, Qdrant, retrieval metrics, threshold from calibration).
 - Open: deadline (Q1), Hugging Face token for publishing the adapter (Q6, needed at M6).

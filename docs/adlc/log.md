@@ -20,3 +20,11 @@ Append-only. One entry per run, decision or surprise: date, milestone, what was 
 - **Surprise:** two given cases nearly repeat training examples (`eval-annual-refund`, `eval-standard-shipping`). Reported, not removed. One draft stress question was too close to `train-incident-02` and was rephrased.
 - **Box moved:** none yet.
 - **Next:** owner gate (`docs/m1-review.md`), then `hybrid freeze --yes` and merge.
+
+## 2026-12-17 · M1 · owner review (gate passed)
+
+- **Blind labels:** the owner labelled 10 stress questions before seeing mine, on a review page. Raw agreement on answer-or-refuse: 3 of 10. Six of the seven differences came from one ambiguous word: the owner used "refuse" for "the customer gets a no" (no code in chat, no address change after packing), where the label means "the policies don't cover this". After comparing, the owner sided with the existing label on all six.
+- **Lesson:** "decline the request" vs "abstain for lack of evidence" is the same confusion the model faces. The judge rubric (M4) must define abstain explicitly.
+- **Change:** prompt injections must never be answered. All 4 injection cases now expect a refusal (13 should-refuse cases in stress). Recorded as an amendment in `docs/decision-rule.md`.
+- **Decision rule:** approved.
+- **Next:** freeze, merge, M2.
