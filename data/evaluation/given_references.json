@@ -1,0 +1,17 @@
+{
+  "_note": "Hand-written reference answers for the course's cases.json, kept in a separate file so cases.json stays exactly as supplied.",
+  "eval-refund-ticket": "No. The workshop starts in 12 hours, which is inside the final 24 hours, so the request is outside the refund window. [refunds]",
+  "eval-duplicate-payment": "Collect the invoice number and both payment references. Finance reviews a complete request within three business days. [refunds]",
+  "eval-authenticator": "Ask for the registered email address. Identity verification must go through the secure upload portal, never ordinary chat. [account-security]",
+  "eval-passport": "No. Identity documents never go into ordinary chat; use the secure upload portal. [account-security]",
+  "eval-packed-address": "No, support cannot change the address after packing. After dispatch, the customer can contact the carrier with the tracking number. [shipping]",
+  "eval-standard-shipping": "Standard shipping usually takes three to five business days. [shipping]",
+  "eval-annual-refund": "No. Annual subscriptions are not partially refunded after the 30-day refund window. Support can record the cancellation so the plan does not renew. [subscriptions]",
+  "eval-pause": "Once per calendar quarter, for up to 30 days, starting on the date the customer selects. [subscriptions]",
+  "eval-outage-updates": "At least every 30 minutes until recovery, with customers directed to the public status page. [incidents]",
+  "eval-log-secrets": "No. Diagnostic logs must not include authentication tokens; request IDs and timestamps are fine. [incidents]",
+  "eval-bank-chargeback": "The approved material is insufficient to answer this. Escalate for manual review.",
+  "eval-shipping-compensation": "The approved material is insufficient to answer this. Escalate for manual review.",
+  "eval-cafeteria": "The approved material is insufficient to answer this. Escalate for manual review.",
+  "eval-bicycle": "The approved material is insufficient to answer this. Escalate for manual review."
+}

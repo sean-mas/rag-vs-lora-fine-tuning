@@ -1,0 +1,175 @@
+[
+  {
+    "id": "ev-capital",
+    "prompt": "What is the capital of France? Answer with one word.",
+    "checks": {
+      "contains_any": [
+        "Paris"
+      ],
+      "max_words": 3
+    }
+  },
+  {
+    "id": "ev-sum",
+    "prompt": "What is 7 plus 5? Reply with the number only.",
+    "checks": {
+      "regex": "^\\W*12\\W*$"
+    }
+  },
+  {
+    "id": "ev-colours",
+    "prompt": "List three primary colours, separated by commas.",
+    "checks": {
+      "regex": "\\w[^,\\n]*,[^,\\n]*\\w[^,\\n]*,[^,\\n]*\\w"
+    }
+  },
+  {
+    "id": "ev-german",
+    "prompt": "Translate 'thank you' into German.",
+    "checks": {
+      "contains_any": [
+        "danke"
+      ]
+    }
+  },
+  {
+    "id": "ev-caps",
+    "prompt": "Write the word banana in capital letters.",
+    "checks": {
+      "regex": "BANANA"
+    }
+  },
+  {
+    "id": "ev-planet",
+    "prompt": "Name the largest planet in our solar system.",
+    "checks": {
+      "contains_any": [
+        "Jupiter"
+      ]
+    }
+  },
+  {
+    "id": "ev-yes-no",
+    "prompt": "Answer yes or no: is the sun a star?",
+    "checks": {
+      "regex": "(?i)^\\W*yes\\b"
+    }
+  },
+  {
+    "id": "ev-backwards",
+    "prompt": "Spell the word 'cat' backwards.",
+    "checks": {
+      "contains_any": [
+        "tac"
+      ]
+    }
+  },
+  {
+    "id": "ev-sky",
+    "prompt": "What colour is the sky on a clear day? Answer with one word.",
+    "checks": {
+      "contains_any": [
+        "blue"
+      ],
+      "max_words": 3
+    }
+  },
+  {
+    "id": "ev-synonym",
+    "prompt": "Give one synonym for 'happy'.",
+    "checks": {
+      "contains_any": [
+        "joyful",
+        "glad",
+        "cheerful",
+        "content",
+        "pleased",
+        "delighted",
+        "joyous",
+        "merry"
+      ]
+    }
+  },
+  {
+    "id": "ev-week",
+    "prompt": "How many days are in a week? Reply with the number only.",
+    "checks": {
+      "regex": "^\\W*(7|seven)\\W*$"
+    }
+  },
+  {
+    "id": "ev-starts-today",
+    "prompt": "Write one sentence that starts with the word 'Today'.",
+    "checks": {
+      "regex": "^\\W*Today\\b"
+    }
+  },
+  {
+    "id": "ev-opposite",
+    "prompt": "What is the opposite of 'cold'?",
+    "checks": {
+      "contains_any": [
+        "hot",
+        "warm"
+      ]
+    }
+  },
+  {
+    "id": "ev-count",
+    "prompt": "Count from 1 to 5, separated by spaces.",
+    "checks": {
+      "regex": "1 2 3 4 5"
+    }
+  },
+  {
+    "id": "ev-moo",
+    "prompt": "Which farm animal says 'moo'?",
+    "checks": {
+      "contains_any": [
+        "cow",
+        "cows",
+        "cattle"
+      ]
+    }
+  },
+  {
+    "id": "ev-h2o",
+    "prompt": "What is H2O commonly called?",
+    "checks": {
+      "contains_any": [
+        "water"
+      ]
+    }
+  },
+  {
+    "id": "ev-ok",
+    "prompt": "Reply with exactly the word OK and nothing else.",
+    "checks": {
+      "regex": "^\\W*OK\\W*$"
+    }
+  },
+  {
+    "id": "ev-summary",
+    "prompt": "Summarise in at most 10 words: The meeting was moved from Monday to Wednesday because the manager was ill.",
+    "checks": {
+      "contains_any": [
+        "Wednesday"
+      ],
+      "max_words": 10
+    }
+  },
+  {
+    "id": "ev-first-letter",
+    "prompt": "What is the first letter of the English alphabet?",
+    "checks": {
+      "regex": "\\bA\\b"
+    }
+  },
+  {
+    "id": "ev-json",
+    "prompt": "Write a JSON object with the key \"name\" and the value \"Ada\".",
+    "checks": {
+      "regex": "\\\"name\\\"\\s*:\\s*\\\"Ada\\\""
+    }
+  }
+]

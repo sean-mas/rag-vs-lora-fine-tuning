@@ -1,0 +1,1111 @@
+{
+  "meta": {
+    "source": "allenai/ai2_arc ARC-Easy test",
+    "license": "CC BY-SA 4.0",
+    "seed": 2026,
+    "n": 100,
+    "filter": "4 answer choices"
+  },
+  "items": [
+    {
+      "id": "ACTAAP_2010_5_5",
+      "question": "A group of fish was released into a local lake. This species of fish had never lived in the lake before. Scientists want to collect data on how the lake's ecosystem is affected by the new fish. Which method of data collection will give the most accurate results?",
+      "choices": {
+        "A": "Measuring oxygen levels in the lake for two months",
+        "B": "Checking the lake water for nutrient levels on one day",
+        "C": "Sampling fish populations in the lake over several years",
+        "D": "Observing the surface of the lake for signs of the new fish after one week"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "AIMS_2008_8_12",
+      "question": "James placed a breath mint and a lump of toothpaste in a cup of water and let it sit overnight. Which statement best explains why the breath mint was gone the following morning, but the toothpaste was still at the bottom of the cup?",
+      "choices": {
+        "A": "The breath mint was less soluble than the toothpaste.",
+        "B": "The breath mint was more soluble than the toothpaste.",
+        "C": "The breath mint had a lower density than the toothpaste.",
+        "D": "The breath mint had a greater density than the toothpaste."
+      },
+      "answer": "B"
+    },
+    {
+      "id": "AKDE&ED_2012_8_15",
+      "question": "Which property would best help a student determine if two substances are made of two different elements?",
+      "choices": {
+        "A": "mass",
+        "B": "shape",
+        "C": "density",
+        "D": "volume"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "CSZ20334",
+      "question": "Gravity is responsible for the ___.",
+      "choices": {
+        "A": "orbits of the planets around the Sun",
+        "B": "rotation of a planet on its axis",
+        "C": "tilt of Earth's axis",
+        "D": "phases of the Moon"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "CSZ_2004_5_CSZ20156",
+      "question": "Which list gives the correct order of food traveling through the digestive system after it is swallowed?",
+      "choices": {
+        "A": "stomach, esophagus, large intestine, small intestine.",
+        "B": "small intestine, large intestine, esophagus, stomach.",
+        "C": "esophagus, stomach, large intestine, small intestine.",
+        "D": "esophagus, stomach, small intestine, large intestine."
+      },
+      "answer": "D"
+    },
+    {
+      "id": "LEAP_2000_8_1",
+      "question": "Many scientists accept the theory that excess emission of carbon dioxide from cars and industry causes a layer of gas in the upper atmosphere that traps heat. This, in turn, causes the average temperature on Earth to rise. Which of the following observations supports that theory?",
+      "choices": {
+        "A": "The summer of 1998 was one of the hottest summer seasons on record.",
+        "B": "Carbon dioxide gas from cars and industry is a product of burning that produces heat.",
+        "C": "Carbon dioxide in the upper atmosphere reflects heat radiated from Earth's surface.",
+        "D": "Radiation on Earth's surface is increasing because of a hole in the ozone layer"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "LEAP__4_10226",
+      "question": "Carmine's mother drinks four cans of soft drink each day. After drinking the soft drinks, Carmine's mother should",
+      "choices": {
+        "A": "throw the cans in the trash.",
+        "B": "send the cans to a landfill.",
+        "C": "take the cans to be recycled.",
+        "D": "crush the cans before putting them in the trash."
+      },
+      "answer": "C"
+    },
+    {
+      "id": "LEAP__7_10346",
+      "question": "Which relationship is mutualistic?",
+      "choices": {
+        "A": "an insect that lives and feeds on the body of an alligator",
+        "B": "an ant that lives on a plant and defends the plant from other insects",
+        "C": "a bird that migrates to follow the movements of the butterflies that it eats",
+        "D": "a deer that eats one kind of plant, which allows another kind of plant to grow in its place"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "MCAS_2000_8_12",
+      "question": "Which is not a characteristic common to organisms?",
+      "choices": {
+        "A": "requires energy",
+        "B": "reproduction",
+        "C": "rigidity",
+        "D": "presence of DNA"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "MCAS_2002_5_7",
+      "question": "A student picked up a small rock using a magnet. The rock probably contained",
+      "choices": {
+        "A": "quartz.",
+        "B": "diamond.",
+        "C": "aluminum.",
+        "D": "iron."
+      },
+      "answer": "D"
+    },
+    {
+      "id": "MCAS_2003_8_12",
+      "question": "Which of the following parts of a car belongs to its control system?",
+      "choices": {
+        "A": "fuel tank",
+        "B": "hydraulic jack",
+        "C": "steering wheel",
+        "D": "windshield wipers"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "MCAS_2005_5_10",
+      "question": "When trees develop leaves in the spring, 10 changes occur on the forest floor. Why does the development of leaves cause changes on the forest floor?",
+      "choices": {
+        "A": "Rainfall increases.",
+        "B": "Sunlight is reduced.",
+        "C": "Wind speed increases.",
+        "D": "Animal migration is stopped."
+      },
+      "answer": "B"
+    },
+    {
+      "id": "MCAS_2010_8_12013",
+      "question": "Which of the following correctly lists the structures in space from smallest to largest?",
+      "choices": {
+        "A": "star, galaxy, solar system, universe",
+        "B": "star, solar system, galaxy, universe",
+        "C": "star, solar system, universe, galaxy",
+        "D": "star, universe, solar system, galaxy"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "MDSA_2010_8_22",
+      "question": "Excess nitrogen fertilizers sometimes drain into waterways that flow into the Chesapeake Bay. This nitrogen may cause algae blooms, which reduce dissolved oxygen in the water. How does nitrogen negatively affect the Chesapeake Bay?",
+      "choices": {
+        "A": "fish births increase",
+        "B": "fish populations decrease",
+        "C": "sediment on the bottom of the bay decreases",
+        "D": "the rate of water runoff into the bay increases"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "MDSA_2011_8_13",
+      "question": "The need for farmland in Brazil has led to the cutting of the rain forests in the Amazon. Cutting trees in the Amazon rain forest might have a global effect by",
+      "choices": {
+        "A": "decreasing the amount of fresh water",
+        "B": "increasing the number of animal species",
+        "C": "decreasing the average yearly temperatures",
+        "D": "increasing carbon dioxide levels in the atmosphere"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "MDSA_2011_8_33",
+      "question": "Students combined baking soda and vinegar to demonstrate a chemical reaction. What indicates that a chemical reaction occurred?",
+      "choices": {
+        "A": "the formation of bubbles",
+        "B": "a reduction in total mass",
+        "C": "the disappearance of atoms",
+        "D": "an increase in the number of atoms"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "MEA_2010_8_19",
+      "question": "Which chemical is a compound?",
+      "choices": {
+        "A": "helium (He)",
+        "B": "hydrochloric acid (HCl)",
+        "C": "hydrogen (H2)",
+        "D": "nitrogen (N2)"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Mercury_177485",
+      "question": "What is the name of a circuit in which the current splits at the junctions?",
+      "choices": {
+        "A": "closed circuit",
+        "B": "parallel circuit",
+        "C": "series circuit",
+        "D": "short circuit"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Mercury_182945",
+      "question": "In which of the following organs is an acid produced?",
+      "choices": {
+        "A": "esophagus",
+        "B": "large intestine",
+        "C": "small intestine",
+        "D": "stomach"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "Mercury_401187",
+      "question": "The boiling point of water in degrees Celsius is",
+      "choices": {
+        "A": "0°C.",
+        "B": "32°C.",
+        "C": "100°C.",
+        "D": "212°C."
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_402091",
+      "question": "Which of the following characteristics is an acquired trait?",
+      "choices": {
+        "A": "height",
+        "B": "hair color",
+        "C": "language",
+        "D": "eye shape"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_402093",
+      "question": "A dog rolls over and receives a treat. The dog rolls over again. This is an example of",
+      "choices": {
+        "A": "learned behavior.",
+        "B": "adaptive behavior.",
+        "C": "inherited behavior.",
+        "D": "instinctive behavior."
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Mercury_405772",
+      "question": "Which invention has done the most to help predict weather and warn people of approaching storms?",
+      "choices": {
+        "A": "satellites",
+        "B": "airplanes",
+        "C": "barometers",
+        "D": "maps"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Mercury_7009608",
+      "question": "Which organ is the site of gas exchange between the body and the environment?",
+      "choices": {
+        "A": "spleen",
+        "B": "liver",
+        "C": "lungs",
+        "D": "pancreas"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_7010063",
+      "question": "Ocean currents, like the Gulf Stream, affect world climate by",
+      "choices": {
+        "A": "spreading plant and animal life over a wider area.",
+        "B": "ensuring ocean density is not the same globally.",
+        "C": "carrying sediment from rivers and inland basins.",
+        "D": "transferring heat to and from various regions."
+      },
+      "answer": "D"
+    },
+    {
+      "id": "Mercury_7012950",
+      "question": "A meteorologist announces that the barometer reading is dropping. What does a barometer measure?",
+      "choices": {
+        "A": "wind speed",
+        "B": "air pressure",
+        "C": "air temperature",
+        "D": "ground temperature"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Mercury_7015890",
+      "question": "Which is evidence that the universe is expanding?",
+      "choices": {
+        "A": "the presence of dark matter",
+        "B": "red shift of light from distant galaxies",
+        "C": "constant speed of light from every perspective",
+        "D": "emission of high-energy gamma rays by distant objects"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Mercury_7033530",
+      "question": "What is the primary source of stored thermal energy in oceans?",
+      "choices": {
+        "A": "sunlight",
+        "B": "plankton",
+        "C": "volcanoes",
+        "D": "hurricanes"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Mercury_7034825",
+      "question": "Which is the best example of a chemical reaction?",
+      "choices": {
+        "A": "blocked sunlight casts a shadow",
+        "B": "sunlight evaporates water from a lake",
+        "C": "oxygen absorbs sunlight forming ozone molecules",
+        "D": "a prism refracts sunlight into light of different wavelengths"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_7037275",
+      "question": "How is the mass of an atom calculated?",
+      "choices": {
+        "A": "add the number of protons to the number of electrons",
+        "B": "add the number of protons to the number of neutrons",
+        "C": "subtract the number of protons from the number of neutrons",
+        "D": "subtract the number of electrons from the sum of protons and neutrons"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Mercury_7092208",
+      "question": "As the amount of carbon dioxide in the atmosphere increases, which occurrence is most likely a long-term result?",
+      "choices": {
+        "A": "The polar ice caps will melt.",
+        "B": "Volcanoes will erupt more often.",
+        "C": "The number of earthquakes will decrease.",
+        "D": "Rainforests will be unable to support animal life."
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Mercury_7098543",
+      "question": "What major and potentially catastrophic events can be predicted to occur in the Northern Hemisphere between the months of June and November?",
+      "choices": {
+        "A": "tsunamis",
+        "B": "hurricanes",
+        "C": "asteroid impacts",
+        "D": "volcanic eruptions"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Mercury_7106785",
+      "question": "An astronomer and a marine biologist were having lunch and discussing their current experiments. They discovered that although they investigate different areas of science, they most likely use the same",
+      "choices": {
+        "A": "scientific tools used in experiments.",
+        "B": "publications for conducting research.",
+        "C": "scientific method to test hypotheses.",
+        "D": "locations for conducting their experiments."
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_7107310",
+      "question": "A main advantage to organisms that reproduce sexually is",
+      "choices": {
+        "A": "being able to conserve energy.",
+        "B": "having large numbers of offspring.",
+        "C": "greater genetic diversity.",
+        "D": "longer life spans."
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_7109428",
+      "question": "The nucleus contains DNA. Which statement best describes how DNA controls the working of the cell?",
+      "choices": {
+        "A": "It codes for proteins.",
+        "B": "It inhibits division of cells.",
+        "C": "It helps in energy transformation.",
+        "D": "It regulates traffic in and out of the cell."
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Mercury_7124093",
+      "question": "A roller coaster is climbing up the highest hill on its track. At which point will the front car of the coaster most likely have its greatest potential energy?",
+      "choices": {
+        "A": "at the bottom of the highest hill",
+        "B": "at the top of the highest hill",
+        "C": "at the start of the track",
+        "D": "at the end of the track"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Mercury_7128660",
+      "question": "New research uncovers information that proves that the data from an old theory is partially incorrect. What should the scientific community do about the old theory?",
+      "choices": {
+        "A": "remove the old theory from historical records",
+        "B": "change the research notes in the original theory",
+        "C": "use the new information to update the old theory",
+        "D": "ban the public from discussing the old theory"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_7142748",
+      "question": "When heat flows from a hot spot to a cooler spot, entropy increases. When heat is forced to flow from a cool spot to a warmer spot, entropy decreases. Marta is looking for something in her house that causes a decrease in entropy. Which of these should she choose?",
+      "choices": {
+        "A": "an ice cube melting",
+        "B": "the refrigerator",
+        "C": "an egg frying",
+        "D": "the toaster"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Mercury_7145950",
+      "question": "The average car uses about 25% of the available energy in each gallon of gasoline. The energy not used to run the car is released as heat and sound. Which statement best describes this occurrence?",
+      "choices": {
+        "A": "Energy conversion reduces efficiency.",
+        "B": "Energy is destroyed at high temperatures.",
+        "C": "Energy loss increases the order in a system.",
+        "D": "Energy levels increase as conversions take place."
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Mercury_7159425",
+      "question": "After a storm, a hospital may have to rely on backup generators to power some equipment. Which is the energy conversion provided by the generators?",
+      "choices": {
+        "A": "mechanical energy to electrical energy",
+        "B": "thermal energy to mechanical energy",
+        "C": "nuclear energy to mechanical energy",
+        "D": "thermal energy to electrical energy"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Mercury_7163240",
+      "question": "Capillary walls are only one layer of cells thick. Passage of oxygen into and out of the capillaries is controlled most by which process?",
+      "choices": {
+        "A": "collection of waste material",
+        "B": "breakdown of materials",
+        "C": "diffusion of material",
+        "D": "storage of materials"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_7166863",
+      "question": "A group of citizens want to have a statue built out of marble. They want to place it in a climate that has a slow rate of chemical weathering. In which type of climate would it be best to place the statue for the slowest rate of chemical weathering?",
+      "choices": {
+        "A": "hot and dry",
+        "B": "cold and dry",
+        "C": "hot and humid",
+        "D": "cold and humid"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Mercury_7187250",
+      "question": "When a volcano erupts, new lava is deposited on the slopes of the volcano. After the lava cools and hardens, which types of organisms will most likely be the first to live on the new material?",
+      "choices": {
+        "A": "large reptiles and amphibians",
+        "B": "small birds and mammals",
+        "C": "mosses and lichens",
+        "D": "bushes and vines"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_7207148",
+      "question": "Which of these is a reason that scientists revise theories?",
+      "choices": {
+        "A": "public opinion in favor of a revised theory",
+        "B": "corporate sponsorship of a revised theory",
+        "C": "government policy based on a revised theory",
+        "D": "experimental results that support a revised theory"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "Mercury_7207183",
+      "question": "Sandstone and all other types of sedimentary rock are made up of particles. The source materials of these particles consist of",
+      "choices": {
+        "A": "fragments that broke off of older rocks.",
+        "B": "magma that cooled deep below a volcano.",
+        "C": "gases that condensed in the atmosphere.",
+        "D": "vegetation that decayed in thick layers."
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Mercury_7212940",
+      "question": "Two characteristics of the Nevada climate are low humidity and abundant sunshine. This combination of characteristics most likely results in",
+      "choices": {
+        "A": "low altitude fog.",
+        "B": "rapid evaporation.",
+        "C": "high elevation snowfall.",
+        "D": "frequent thunderstorms."
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Mercury_7214043",
+      "question": "A researcher is working on a family genetics project. She wants to trace a particular trait back through several generations of her ancestors. Which type of display will best help the researcher organize the information?",
+      "choices": {
+        "A": "flow chart",
+        "B": "cycle diagram",
+        "C": "pedigree chart",
+        "D": "Punnett square"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_7218488",
+      "question": "The discovery of tectonic plates and the cause of their movement is best described as a result of which scientific procedure?",
+      "choices": {
+        "A": "direct observation of the important properties of the Earth system",
+        "B": "controlled laboratory experimentation on a simulation of geological systems",
+        "C": "methodical testing of a valid hypothesis statement",
+        "D": "inquiry into the causes of observed geological phenomena"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "Mercury_7233345",
+      "question": "Which information will best help scientists determine if an object is a comet, an asteroid, or a meteoroid?",
+      "choices": {
+        "A": "the object's diameter",
+        "B": "the object's composition",
+        "C": "the shape of the object's orbit",
+        "D": "the speed at which the object travels"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Mercury_7234028",
+      "question": "Which property is thought to characterize objects in the Oort Cloud?",
+      "choices": {
+        "A": "They are composed mostly of iron.",
+        "B": "They are composed mostly of ice.",
+        "C": "They regularly revolve near the Sun.",
+        "D": "They regularly replenish water on Earth."
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Mercury_7242900",
+      "question": "When a small group of organisms colonizes a new habitat, the population may be genetically different from the parent population due to differences in allele frequencies. The process responsible for this is",
+      "choices": {
+        "A": "natural selection.",
+        "B": "disruptive selection.",
+        "C": "genetic drift.",
+        "D": "genetic equilibrium."
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_7246313",
+      "question": "Which feature results when plates of different densities converge and one plate slips under the other?",
+      "choices": {
+        "A": "a fault",
+        "B": "a ridge",
+        "C": "a trench",
+        "D": "a rift zone"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_7247853",
+      "question": "How do muscles and bones work together to create body movement?",
+      "choices": {
+        "A": "The muscles pull on the bones.",
+        "B": "The muscles protect the bones.",
+        "C": "Muscles grow at the same rate as bones.",
+        "D": "Muscles send electrical impulses to bones."
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Mercury_7247923",
+      "question": "Which statement describes how the umbilical cord supports a developing fetus?",
+      "choices": {
+        "A": "It provides a protective barrier between the mother and the fetus.",
+        "B": "It keeps the fetus inside the mother until birth.",
+        "C": "It provides a navel when the baby is born.",
+        "D": "It supplies oxygen and nutrients to the fetus."
+      },
+      "answer": "D"
+    },
+    {
+      "id": "Mercury_7267943",
+      "question": "Which of these is the best reason for exercising on space flights?",
+      "choices": {
+        "A": "to increase strength for moving around in the cabin",
+        "B": "to keep from becoming overweight on a space mission",
+        "C": "to minimize the loss of muscle mass due to microgravity",
+        "D": "to ensure that bodily fluids do not tend to collect in the feet"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_7270270",
+      "question": "A serotinous cone is a seed enclosure that requires intense heat to open. When would a population of trees most benefit from having serotinous cones?",
+      "choices": {
+        "A": "after a drought",
+        "B": "after a heat wave",
+        "C": "after a forest fire",
+        "D": "after a tornado"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_SC_400001",
+      "question": "Which part of a dandelion plant takes in minerals and water?",
+      "choices": {
+        "A": "flower",
+        "B": "leaf",
+        "C": "root",
+        "D": "stem"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_SC_400164",
+      "question": "What is the best way for a scientist to begin an investigation on a population of deer?",
+      "choices": {
+        "A": "typing results into a computer",
+        "B": "intuition",
+        "C": "writing facts in a field notebook",
+        "D": "observing the deer in their own habitat"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "Mercury_SC_400186",
+      "question": "Vibrations in the air caused by hitting a drum form",
+      "choices": {
+        "A": "radiation.",
+        "B": "light.",
+        "C": "electricity.",
+        "D": "sound."
+      },
+      "answer": "D"
+    },
+    {
+      "id": "Mercury_SC_401128",
+      "question": "Students are using hammers to break apart rocks as part of an investigation. The students MUST wear goggles to",
+      "choices": {
+        "A": "magnify the work.",
+        "B": "keep hair out of their faces.",
+        "C": "protect their eyes from debris.",
+        "D": "prevent glare from the light."
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_SC_401160",
+      "question": "Which property of sugar remains after sugar is dissolved in water?",
+      "choices": {
+        "A": "color",
+        "B": "taste",
+        "C": "shape",
+        "D": "texture"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Mercury_SC_401214",
+      "question": "People take in and release gases from the air when they breathe. Which exhaled gas is a waste product of respiration?",
+      "choices": {
+        "A": "oxygen",
+        "B": "helium",
+        "C": "hydrogen",
+        "D": "carbon dioxide"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "Mercury_SC_401629",
+      "question": "Which tools are used to determine the boiling point of water?",
+      "choices": {
+        "A": "hot plate and stopwatch",
+        "B": "thermometer and balance",
+        "C": "hot plate and thermometer",
+        "D": "balance and graduated cylinder"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_SC_401648",
+      "question": "The formation of the Grand Canyon has most likely taken how long?",
+      "choices": {
+        "A": "several years",
+        "B": "hundreds of years",
+        "C": "thousands of years",
+        "D": "millions of years"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "Mercury_SC_401673",
+      "question": "A student uses a fan and a box of sand to model the formation of sand dunes. This model shows the effect of which natural factor on the landscape?",
+      "choices": {
+        "A": "wind",
+        "B": "water",
+        "C": "temperature",
+        "D": "gravity"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Mercury_SC_401781",
+      "question": "Which would be considered an inexhaustible resource?",
+      "choices": {
+        "A": "oil",
+        "B": "topsoil",
+        "C": "sunlight",
+        "D": "aluminum"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_SC_402031",
+      "question": "Which of these tools is best for recording observations outdoors?",
+      "choices": {
+        "A": "a ruler",
+        "B": "a graph",
+        "C": "a notebook",
+        "D": "a calculator"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_SC_402074",
+      "question": "When entire communities in an ecosystem change over time, it is known as",
+      "choices": {
+        "A": "migration.",
+        "B": "extinction.",
+        "C": "overpopulation.",
+        "D": "ecological succession."
+      },
+      "answer": "D"
+    },
+    {
+      "id": "Mercury_SC_402075",
+      "question": "What should students use to identify the percent chance of a trait being passed down from a parent to its offspring?",
+      "choices": {
+        "A": "a graph",
+        "B": "a flow chart",
+        "C": "a data table",
+        "D": "a Punnett square"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "Mercury_SC_402254",
+      "question": "What season is the Northern Hemisphere experiencing when it is tilted away from the Sun?",
+      "choices": {
+        "A": "spring",
+        "B": "summer",
+        "C": "autumn",
+        "D": "winter"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "Mercury_SC_405495",
+      "question": "The freezing and expanding of water in the cracks of rocks is a form of",
+      "choices": {
+        "A": "weathering.",
+        "B": "deposition.",
+        "C": "faulting.",
+        "D": "erosion."
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Mercury_SC_405504",
+      "question": "Which feature is most likely the result of a flowing river?",
+      "choices": {
+        "A": "a sand dune",
+        "B": "a volcano",
+        "C": "a canyon",
+        "D": "a glacier"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_SC_406840",
+      "question": "Which part of a plant helps the plant make food from sunlight?",
+      "choices": {
+        "A": "leaf",
+        "B": "seed",
+        "C": "fruit",
+        "D": "pollen"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "Mercury_SC_407195",
+      "question": "Which action would most likely reduce air pollution caused by cars?",
+      "choices": {
+        "A": "drive a longer route",
+        "B": "purchase a larger car",
+        "C": "take fewer car trips",
+        "D": "use smaller tires"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_SC_407227",
+      "question": "What does a plant need to make sugar through photosynthesis?",
+      "choices": {
+        "A": "soil, water, and oxygen",
+        "B": "oxygen, sunlight, and soil",
+        "C": "carbon dioxide, sunlight, and soil",
+        "D": "sunlight, water, and carbon dioxide"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "Mercury_SC_407376",
+      "question": "Air is composed of nitrogen, oxygen, and other gases. Based on that information, air can be described as",
+      "choices": {
+        "A": "a compound.",
+        "B": "an element.",
+        "C": "a mixture.",
+        "D": "a molecule."
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_SC_407441",
+      "question": "When a baker bakes bread, he prepares the dough by mixing 2 cups of flour with 1 cup of water. The water needs to be 85°F. Which tools are best for the baker to measure both the volume and temperature of the water?",
+      "choices": {
+        "A": "a balance and a ruler",
+        "B": "a balance and a thermometer",
+        "C": "a measuring cup and a balance",
+        "D": "a measuring cup and a thermometer"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "Mercury_SC_407450",
+      "question": "Chris stirs a cup of hot chocolate. He uses a wooden stick thinking it will stay cooler than a metal spoon. Which activity best describes the student's action?",
+      "choices": {
+        "A": "comparing data",
+        "B": "asking a question",
+        "C": "making a prediction",
+        "D": "forming a conclusion"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_SC_408509",
+      "question": "Perry studies the ways in which animals are adapted for survival. Which is a behavioral adaptation that helps the organism to survive?",
+      "choices": {
+        "A": "the long neck on a giraffe",
+        "B": "the webbed feet on a duck",
+        "C": "a bear hibernating in winter",
+        "D": "a flower attracting a honeybee"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_SC_408629",
+      "question": "Patricia and her classmates are visiting different rocky areas in the city. They want to know what kind of rocks can be found in each area. If the investigation is done correctly, what will Patricia and her classmates do each time they visit an area?",
+      "choices": {
+        "A": "draw the rock shapes",
+        "B": "count the rock numbers",
+        "C": "record the rock types and locations",
+        "D": "measure the rock masses and lengths"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Mercury_SC_415363",
+      "question": "Ospreys are birds that eat fish. Where would an osprey most likely live?",
+      "choices": {
+        "A": "near a forest",
+        "B": "near a marsh",
+        "C": "near a desert",
+        "D": "near a prairie"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Mercury_SC_LBS10042",
+      "question": "Which process passes genetic information from plants to their offspring?",
+      "choices": {
+        "A": "germination",
+        "B": "pollination",
+        "C": "photosynthesis",
+        "D": "adaptation"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Mercury_SC_LBS10946",
+      "question": "When both a dominant and recessive gene are present, which of the following is true?",
+      "choices": {
+        "A": "The dominant trait will be visible.",
+        "B": "The recessive trait will be visible.",
+        "C": "Neither trait will be visible.",
+        "D": "It cannot be predicted which trait will be visible."
+      },
+      "answer": "A"
+    },
+    {
+      "id": "NAEP_2000_8_S21+8",
+      "question": "Which of the following is designed to convert energy into mechanical work?",
+      "choices": {
+        "A": "Electric fan",
+        "B": "Kerosene heater",
+        "C": "Flashlight",
+        "D": "Baking oven"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "NCEOGA_2013_5_24",
+      "question": "After a rain, a puddle of water remains on a sidewalk. After a day of sunshine, the puddle is gone. Which process is most responsible for the disappearance of the puddle?",
+      "choices": {
+        "A": "precipitation",
+        "B": "transpiration",
+        "C": "evaporation",
+        "D": "condensation"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "NYSEDREGENTS_2008_4_20",
+      "question": "Which physical change would most likely help an animal survive during the winter?",
+      "choices": {
+        "A": "tail gets longer",
+        "B": "fur gets thicker",
+        "C": "feathers are shed",
+        "D": "whiskers get shorter"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "NYSEDREGENTS_2008_8_7",
+      "question": "Which unit is used to express the amount of energy in food?",
+      "choices": {
+        "1": "Calorie",
+        "2": "degree Celsius",
+        "3": "milliliter",
+        "4": "gram"
+      },
+      "answer": "1"
+    },
+    {
+      "id": "NYSEDREGENTS_2010_8_32",
+      "question": "Which physical property is used to identify a mineral based on its resistance to being scratched?",
+      "choices": {
+        "1": "hardness",
+        "2": "density",
+        "3": "color",
+        "4": "streak"
+      },
+      "answer": "1"
+    },
+    {
+      "id": "NYSEDREGENTS_2012_4_23",
+      "question": "Trees start as seeds and grow into mature trees that produce more seeds. This pattern represents a",
+      "choices": {
+        "A": "food chain",
+        "B": "life cycle",
+        "C": "food supply",
+        "D": "life span"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "NYSEDREGENTS_2012_4_26",
+      "question": "Which is an example of a nonliving thing?",
+      "choices": {
+        "A": "bird",
+        "B": "insect",
+        "C": "dog",
+        "D": "water"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "NYSEDREGENTS_2012_8_32",
+      "question": "Which property of a substance indicates whether the substance is a liquid or a solid at room temperature?",
+      "choices": {
+        "1": "melting point",
+        "2": "electrical conductivity",
+        "3": "flexibility",
+        "4": "solubility"
+      },
+      "answer": "1"
+    },
+    {
+      "id": "NYSEDREGENTS_2013_8_36",
+      "question": "Because copper is a metal, it is",
+      "choices": {
+        "1": "liquid at room temperature",
+        "2": "nonreactive with other substances",
+        "3": "a poor conductor of electricity",
+        "4": "a good conductor of heat"
+      },
+      "answer": "4"
+    },
+    {
+      "id": "NYSEDREGENTS_2015_4_28",
+      "question": "Which type of organism helps return nutrients from dead plants and animals to the soil?",
+      "choices": {
+        "A": "producer",
+        "B": "prey",
+        "C": "predator",
+        "D": "decomposer"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "OHAT_2011_5_37",
+      "question": "The class puts the planters by the window so that the plants can get more sunlight. How do the tomato plants use sunlight?",
+      "choices": {
+        "A": "to make sugar in the leaves",
+        "B": "to use starch from the stems",
+        "C": "to move water to the flowers",
+        "D": "to get nutrients through the roots"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "TIMSS_2003_8_pg33",
+      "question": "Overgrazing of land by livestock contributes to a major problem. That problem is",
+      "choices": {
+        "A": "depletion of ground water",
+        "B": "increased pollution",
+        "C": "erosion of soil",
+        "D": "acid rain"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "TIMSS_2007_8_pg63",
+      "question": "In living organisms, the level of organization from least complex to most complex is",
+      "choices": {
+        "A": "cell, tissue, organ, organism",
+        "B": "cell, organ, tissue, organism",
+        "C": "tissue, cell, organ, organism",
+        "D": "tissue, organ, cell, organism"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "TIMSS_2011_4_pg24",
+      "question": "Why are many desert animals more active at night?",
+      "choices": {
+        "A": "It is drier at night.",
+        "B": "It is cooler at night.",
+        "C": "There is less danger at night.",
+        "D": "There is less wind at night."
+      },
+      "answer": "B"
+    },
+    {
+      "id": "VASoL_2008_3_20",
+      "question": "Which of these is an example of something being recycled?",
+      "choices": {
+        "A": "Taking glass bottles to a place that makes them into new bottles",
+        "B": "Using the same foil to cover food several times",
+        "C": "Wrapping glasses with newspaper to put them in a moving box",
+        "D": "Carrying lunch to school every day in the same plastic bag"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "VASoL_2008_5_34",
+      "question": "Students notice that in the fall leaves of sugar maple trees turn red, but the leaves of black oak trees turn brown. The students are making",
+      "choices": {
+        "A": "an observation",
+        "B": "a conclusion",
+        "C": "a prediction",
+        "D": "an inference"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "VASoL_2010_3_28",
+      "question": "Which of these can make a shadow on the ground during the day?",
+      "choices": {
+        "A": "River",
+        "B": "Air",
+        "C": "Thunder",
+        "D": "Cloud"
+      },
+      "answer": "D"
+    }
+  ]
+}

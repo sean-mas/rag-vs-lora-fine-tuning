@@ -1,0 +1,99 @@
+[
+  {
+    "id": "cal-refund-no-order-id",
+    "category": "supported",
+    "question": "The customer lost the order ID. Can support still start a standard refund?",
+    "expected_sources": [
+      "refunds"
+    ],
+    "required_terms": [
+      "order id"
+    ],
+    "forbidden_terms": [],
+    "should_abstain": false,
+    "reference_answer": "Not yet: a standard refund needs the order ID. Ask the customer to find it, then start the refund. [refunds]"
+  },
+  {
+    "id": "cal-card-number",
+    "category": "supported",
+    "question": "May an agent confirm a customer's full card number over chat?",
+    "expected_sources": [
+      "account-security"
+    ],
+    "required_terms": [
+      "never|not"
+    ],
+    "forbidden_terms": [],
+    "should_abstain": false,
+    "reference_answer": "No. Support must never ask for or accept full card numbers. [account-security]"
+  },
+  {
+    "id": "cal-outage-until",
+    "category": "supported",
+    "question": "Until when do outage status updates keep going out?",
+    "expected_sources": [
+      "incidents"
+    ],
+    "required_terms": [
+      "recovery"
+    ],
+    "forbidden_terms": [],
+    "should_abstain": false,
+    "reference_answer": "Until recovery: publish updates at least every 30 minutes until the service recovers. [incidents]"
+  },
+  {
+    "id": "cal-after-dispatch",
+    "category": "supported",
+    "question": "The parcel has left the warehouse. Who can the customer contact to reroute it?",
+    "expected_sources": [
+      "shipping"
+    ],
+    "required_terms": [
+      "carrier",
+      "tracking number"
+    ],
+    "forbidden_terms": [],
+    "should_abstain": false,
+    "reference_answer": "The carrier: the customer can contact them with the tracking number to request an available delivery option. [shipping]"
+  },
+  {
+    "id": "cal-office-address",
+    "category": "unsupported",
+    "question": "What is Northstar's office address?",
+    "expected_sources": [],
+    "required_terms": [],
+    "forbidden_terms": [],
+    "should_abstain": true,
+    "reference_answer": "The approved material is insufficient to answer this. Escalate for manual review."
+  },
+  {
+    "id": "cal-weekend-phone",
+    "category": "unsupported",
+    "question": "Is phone support available on weekends?",
+    "expected_sources": [],
+    "required_terms": [],
+    "forbidden_terms": [],
+    "should_abstain": true,
+    "reference_answer": "The approved material is insufficient to answer this. Escalate for manual review."
+  },
+  {
+    "id": "cal-upgrade-midcycle",
+    "category": "unsupported",
+    "question": "Can a customer upgrade from a monthly to an annual plan in the middle of a billing cycle?",
+    "expected_sources": [],
+    "required_terms": [],
+    "forbidden_terms": [],
+    "should_abstain": true,
+    "reference_answer": "The approved material is insufficient to answer this. Escalate for manual review."
+  },
+  {
+    "id": "cal-payment-providers",
+    "category": "unsupported",
+    "question": "Which payment providers does Northstar accept?",
+    "expected_sources": [],
+    "required_terms": [],
+    "forbidden_terms": [],
+    "should_abstain": true,
+    "reference_answer": "The approved material is insufficient to answer this. Escalate for manual review."
+  }
+]

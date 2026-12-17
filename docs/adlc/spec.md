@@ -20,7 +20,7 @@ Every answer ends in one status: `answered`, `abstained` (retrieval below thresh
 
 - **Policies** (`data/knowledge_base/*.md`): the file stem is the source ID. Every chunk keeps document ID, title, chunk position and text.
 - **Training** (`data/training/instruction_examples.jsonl`): every row has id, context, question, answer and reference_ids; every reference ID exists in the knowledge base.
-- **Evaluation** (`data/evaluation/`): unique IDs; no ID and no 8-word run shared with training; every file listed in `eval.lock` with its SHA-256.
+- **Evaluation** (`data/evaluation/`): unique IDs; no ID shared with training; calibration and stress questions share no 8-word run with a training example and no near-duplicate question (content-word Jaccard ≥ 0.5); every file listed in `eval.lock` with its SHA-256. The given set is reported, not rejected; the counterfactual set mirrors training questions on purpose.
 
 ## Eval sets
 
@@ -29,7 +29,8 @@ Every answer ends in one status: `answered`, `abstained` (retrieval below thresh
 | `cases.json` (given) | 14 | Required comparison, CI regression gate |
 | `calibration.json` | 8 | Threshold choice only |
 | `stress.json` | 40 | Main decision set |
-| `counterfactual.json` + `counterfactual_kb/` | 12 | Staleness: one policy value changed per file |
+| `counterfactual.json` + `counterfactual_kb/` | 12 | Staleness: 12 policy values changed across the 6 files; 9 were taught in training (memorized), 3 were not (control) |
+| `given_references.json` | 14 | Reference answers for the given set, kept apart so `cases.json` stays as supplied |
 | `everyday.json` | 20 | Forgetting: general instructions, base vs LoRA without retrieval |
 | benchmark sample | 100 | Forgetting: fixed ARC-Easy sample, IDs committed |
 
