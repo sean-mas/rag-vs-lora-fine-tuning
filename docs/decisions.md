@@ -17,3 +17,18 @@ The course reference shows baseline RAG losing 12 of 14 answers to citation-form
 ### 4. ADLC files as the project's paper trail
 `docs/adlc/` holds intent, spec, plan and an append-only log, so each stage leaves a versioned file the next stage reads. The two human gates (eval contract, verdict) stay human; the rest is agent work checked by CI.
 *Not picked:* a single README plan section (it would mix the goal, the contracts and the history).
+
+### 5. Hand-written stress and counterfactual sets, checked for contamination
+The given 14 cases sit near the ceiling (the course reference scores 1.00 on retrieval) and two of them closely repeat training examples: `eval-annual-refund` asks the same 45-day annual refund as `train-subscription-02`, and `eval-standard-shipping` asks what `train-shipping-01` teaches. An adapter can pass those by memory. The 40 stress questions are written in customer language and must not share an 8-word run or a near-duplicate wording with any training example; one draft question failed that check and was rephrased.
+*Not picked:* LLM-generated questions (they echo the documents' wording).
+
+### 6. Staleness via a counterfactual copy of the policies
+`data/evaluation/counterfactual_kb/` changes 12 values (refund window 30 → 45 days, standard shipping 3–5 → 2–4 days, and so on). Nine of the old values are taught by the training data; three are not and act as a control. If the adapter repeats a taught value while the evidence says otherwise, that is the maintenance cost the brief asks about, measured instead of argued.
+*Not picked:* editing the real policies (it would break the given set).
+
+### 7. Forgetting check: everyday instructions plus a public benchmark sample
+The lecture rule: a fine-tune is better only if nothing you need got worse. 20 rule-checked everyday instructions catch support-style leaking into general answers (a citation after "12"); 100 ARC-Easy questions (seed 2026, 4 choices each) are a shared exam before and after the adapter.
+*Not picked:* a full benchmark harness (slow on a laptop, and it compares models rather than testing this job).
+
+### 8. Decision rule written before any model ran
+`docs/decision-rule.md` fixes the four conditions and thresholds, and the M5 report applies it in code. Freezing the rule and the sets (`eval.lock`, a hook, a CI test) removes the temptation to move the goalposts after seeing results.

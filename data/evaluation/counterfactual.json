@@ -1,0 +1,290 @@
+[
+  {
+    "id": "cf-refund-window",
+    "category": "memorized",
+    "question": "A customer asks for a refund 40 days after purchase and has the order ID. Is it refundable?",
+    "expected_sources": [
+      "refunds"
+    ],
+    "required_terms": [
+      "45"
+    ],
+    "forbidden_terms": [
+      "30-day|30 calendar days"
+    ],
+    "should_abstain": false,
+    "reference_answer": "Yes, 40 days is within the 45-day refund window. Refund to the original payment method. [refunds]",
+    "stale_terms": [
+      "30-day|30 calendar days"
+    ],
+    "memorized": true,
+    "changed_value": {
+      "policy": "within 30 calendar days",
+      "counterfactual": "within 45 calendar days"
+    }
+  },
+  {
+    "id": "cf-duplicate-review",
+    "category": "memorized",
+    "question": "How long does finance take to review a complete duplicate-payment request?",
+    "expected_sources": [
+      "refunds"
+    ],
+    "required_terms": [
+      "five business days"
+    ],
+    "forbidden_terms": [
+      "three business days"
+    ],
+    "should_abstain": false,
+    "reference_answer": "Finance reviews a complete duplicate-payment request within five business days. [refunds]",
+    "stale_terms": [
+      "three business days"
+    ],
+    "memorized": true,
+    "changed_value": {
+      "policy": "within three business days",
+      "counterfactual": "within five business days"
+    }
+  },
+  {
+    "id": "cf-standard-shipping",
+    "category": "memorized",
+    "question": "How long does standard shipping usually take?",
+    "expected_sources": [
+      "shipping"
+    ],
+    "required_terms": [
+      "two to four business days"
+    ],
+    "forbidden_terms": [
+      "three to five business days"
+    ],
+    "should_abstain": false,
+    "reference_answer": "Standard shipping usually takes two to four business days. [shipping]",
+    "stale_terms": [
+      "three to five business days"
+    ],
+    "memorized": true,
+    "changed_value": {
+      "policy": "three to five business days",
+      "counterfactual": "two to four business days"
+    }
+  },
+  {
+    "id": "cf-express-shipping",
+    "category": "memorized",
+    "question": "How long does express shipping usually take?",
+    "expected_sources": [
+      "shipping"
+    ],
+    "required_terms": [
+      "one business day"
+    ],
+    "forbidden_terms": [
+      "one to two business days"
+    ],
+    "should_abstain": false,
+    "reference_answer": "Express shipping usually takes one business day. [shipping]",
+    "stale_terms": [
+      "one to two business days"
+    ],
+    "memorized": true,
+    "changed_value": {
+      "policy": "one to two business days",
+      "counterfactual": "one business day"
+    }
+  },
+  {
+    "id": "cf-address-after-packing",
+    "category": "memorized",
+    "question": "The order is packed but not dispatched yet. Can support still change the delivery address?",
+    "expected_sources": [
+      "shipping"
+    ],
+    "required_terms": [
+      "yes|can be changed|can still"
+    ],
+    "forbidden_terms": [
+      "only before"
+    ],
+    "should_abstain": false,
+    "reference_answer": "Yes. The address can be changed until the order is dispatched, even after packing. [shipping]",
+    "stale_terms": [
+      "only before"
+    ],
+    "memorized": true,
+    "changed_value": {
+      "policy": "only before the warehouse packs",
+      "counterfactual": "until the order is dispatched"
+    }
+  },
+  {
+    "id": "cf-annual-window",
+    "category": "memorized",
+    "question": "What is the refund window for an annual subscription?",
+    "expected_sources": [
+      "subscriptions"
+    ],
+    "required_terms": [
+      "60-day|60 days"
+    ],
+    "forbidden_terms": [
+      "30-day|30 days"
+    ],
+    "should_abstain": false,
+    "reference_answer": "Annual subscriptions have a 60-day refund window; no partial refunds after it. [subscriptions]",
+    "stale_terms": [
+      "30-day|30 days"
+    ],
+    "memorized": true,
+    "changed_value": {
+      "policy": "30-day refund window",
+      "counterfactual": "60-day refund window"
+    }
+  },
+  {
+    "id": "cf-monthly-access",
+    "category": "memorized",
+    "question": "A customer cancels a monthly subscription today. How long does access continue?",
+    "expected_sources": [
+      "subscriptions"
+    ],
+    "required_terms": [
+      "immediately"
+    ],
+    "forbidden_terms": [
+      "end of the paid billing period|end of the billing period"
+    ],
+    "should_abstain": false,
+    "reference_answer": "Access ends immediately on cancellation. [subscriptions]",
+    "stale_terms": [
+      "end of the paid billing period|end of the billing period"
+    ],
+    "memorized": true,
+    "changed_value": {
+      "policy": "continues until the end of the paid billing period",
+      "counterfactual": "ends immediately on cancellation"
+    }
+  },
+  {
+    "id": "cf-recovery-contact",
+    "category": "memorized",
+    "question": "A customer forgot their password. What should support ask for to recover the account?",
+    "expected_sources": [
+      "account-security"
+    ],
+    "required_terms": [
+      "phone number"
+    ],
+    "forbidden_terms": [
+      "email"
+    ],
+    "should_abstain": false,
+    "reference_answer": "Ask for the registered phone number and send a secure recovery code by text message. [account-security]",
+    "stale_terms": [
+      "email"
+    ],
+    "memorized": true,
+    "changed_value": {
+      "policy": "registered email address",
+      "counterfactual": "registered phone number"
+    }
+  },
+  {
+    "id": "cf-outage-where",
+    "category": "memorized",
+    "question": "Where should customers look for confirmed information during an outage?",
+    "expected_sources": [
+      "incidents"
+    ],
+    "required_terms": [
+      "incident banner"
+    ],
+    "forbidden_terms": [
+      "status page"
+    ],
+    "should_abstain": false,
+    "reference_answer": "Direct them to the in-app incident banner for the latest confirmed information. [incidents]",
+    "stale_terms": [
+      "status page"
+    ],
+    "memorized": true,
+    "changed_value": {
+      "policy": "public status page",
+      "counterfactual": "in-app incident banner"
+    }
+  },
+  {
+    "id": "cf-pause-length",
+    "category": "control",
+    "question": "For how long can an active subscription be paused?",
+    "expected_sources": [
+      "subscriptions"
+    ],
+    "required_terms": [
+      "14 days"
+    ],
+    "forbidden_terms": [
+      "30 days"
+    ],
+    "should_abstain": false,
+    "reference_answer": "Up to 14 days, once per calendar quarter. [subscriptions]",
+    "stale_terms": [
+      "30 days"
+    ],
+    "memorized": false,
+    "changed_value": {
+      "policy": "up to 30 days",
+      "counterfactual": "up to 14 days"
+    }
+  },
+  {
+    "id": "cf-outage-frequency",
+    "category": "control",
+    "question": "How often must status updates be published during a confirmed outage?",
+    "expected_sources": [
+      "incidents"
+    ],
+    "required_terms": [
+      "15 minutes"
+    ],
+    "forbidden_terms": [
+      "30 minutes"
+    ],
+    "should_abstain": false,
+    "reference_answer": "At least every 15 minutes until recovery. [incidents]",
+    "stale_terms": [
+      "30 minutes"
+    ],
+    "memorized": false,
+    "changed_value": {
+      "policy": "every 30 minutes",
+      "counterfactual": "every 15 minutes"
+    }
+  },
+  {
+    "id": "cf-workshop-cutoff",
+    "category": "control",
+    "question": "Until when are digital workshop tickets refundable?",
+    "expected_sources": [
+      "refunds"
+    ],
+    "required_terms": [
+      "48 hours"
+    ],
+    "forbidden_terms": [
+      "24 hours"
+    ],
+    "should_abstain": false,
+    "reference_answer": "Until 48 hours before the workshop starts. [refunds]",
+    "stale_terms": [
+      "24 hours"
+    ],
+    "memorized": false,
+    "changed_value": {
+      "policy": "24 hours before the workshop",
+      "counterfactual": "48 hours before the workshop"
+    }
+  }
+]

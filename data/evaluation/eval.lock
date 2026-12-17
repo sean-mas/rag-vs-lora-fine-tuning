@@ -1,0 +1,15 @@
+{
+  "benchmark_arc_easy.json": "7cba324c07b9f37a968b13564ba52b33823f5310966136b4a77f24553f088056",
+  "calibration.json": "0e57e47c8d0e7c3b38543418ec7fad131bf6a561bb441093b5e76ac9e3e0bf5d",
+  "cases.json": "96a9338946b68411d54131e1568e91a844a2d4652cad9a77cb4b1e44a67169f0",
+  "counterfactual.json": "7c7cc3c6a5af3b7d50bdaf592dfb04f2cf695b184cf6603a132a46cd2376046f",
+  "counterfactual_kb/account-security.md": "f73ac7d988dc82d2cd2dde9a58ba3f9d4f3d5b83287b8da74d13e65842590a68",
+  "counterfactual_kb/incidents.md": "1aef1d300fef44d6c185284e8954bf96730c6752bef99107898bd9248f773cd2",
+  "counterfactual_kb/refunds.md": "c6c3aec9d4c8b3eafe6bc675e812663989d3286deb268c053dcdca27466fb66e",
+  "counterfactual_kb/response-style.md": "fcf719f7ce36602286b999d69235f150dbbdea5325f740e9060ae09d8741506f",
+  "counterfactual_kb/shipping.md": "243ddec6a296e3111aea7d0fc6b2195509db2482e95bb824375c608698ac1f57",
+  "counterfactual_kb/subscriptions.md": "b3f405ca934382ba21f06a88b438a08781455645982a0f35a8acdafb0bd5a6bb",
+  "everyday.json": "4e458e67439901871b417d8848456a2b75ee5ff75553f3dcecb5d61d34c926ac",
+  "given_references.json": "9594bf6e0c23bf804e1206a9bcb5dd0763e18ba9d8641fedbedcd41a53cfb47e",
+  "stress.json": "7a310aa2490d56ec30538ded23cf70e91adeb98f8ba0baf50b70d32e059f82d7"
+}
