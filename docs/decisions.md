@@ -40,3 +40,14 @@ The policies are 2–3 short paragraphs each; a paragraph holds one condition wi
 ### 10. Threshold from calibration only, kept even though it is strict
 The widest-margin rule on 8 calibration cases picks 0.47. On the stress set that refuses 6 answerable questions before the model sees them. Changing the rule after seeing stress scores would be tuning on the test set, so 0.47 stays for the verdict and a what-if at 0.30 is reported next to it.
 *Not picked:* hand-picking a lower threshold now.
+
+### 11. Loss on answer tokens only, same prompt for training and inference
+`prompts.py` renders training rows and inference questions through one function and the tokenizer's chat template. The prompt part of each training example is masked (-100), so the adapter learns the reply, not the evidence. Over-long examples fail loudly instead of being truncated.
+*Not picked:* training on the full text (it would also learn to reproduce the policies).
+
+### 12. One base model in memory, adapters switched by name
+The generator loads SmolLM2 once and attaches all five adapters; S1/S2 run with the adapter disabled. So "the only difference is the adapter" holds in code, not just on paper.
+*Not picked:* separate model objects per arm (more memory, and a chance of loading a different revision).
+
+### 13. The pre-registered model switch did not trigger
+The rule said: move every arm to the 360M model only if all arms score below 0.20 on the stress set at M3. S2 (0.25) and S3 (0.275) did not, so the weaker 135M model stays even though its answers are often wrong. Following the rule matters more than a nicer-looking benchmark.

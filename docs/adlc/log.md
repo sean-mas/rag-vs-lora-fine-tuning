@@ -38,3 +38,13 @@ Append-only. One entry per run, decision or surprise: date, milestone, what was 
 - **Surprise:** the widest-margin rule picks 0.47 on 8 calibration cases. It turns away 6 of 27 answerable stress questions (e.g. "Your site is down", top score 0.28) and lets 7 of 13 should-refuse ones through (injections score up to 0.73: they quote the policy words). Similarity says "same topic", not "this rule applies"; the generator has to make the refusal call.
 - **Decision:** keep 0.47 (fixed procedure, chosen before seeing stress scores); add a pre-registered what-if at 0.30, reported but never used for the verdict.
 - **Next:** M3.
+
+## 2026-12-17 · M3 · LoRA training and the model check
+
+- **Intent:** a real local LoRA loop, 5 seeds, adapters saved apart from the base model, a reload command, a real-model smoke test in CI.
+- **Done:** PEFT LoRA on `q_proj`, `v_proj` (rank 8, alpha 16, dropout 0.05), AdamW lr 2e-4, 8 epochs, loss on answer tokens only. 460,800 of 134,975,808 parameters trainable (0.34%). About 10 s per seed on MPS. Loss 1.60 -> 0.51 on every seed (seeds barely differ in loss). `hybrid ask` reloads an adapter; `hybrid smoke` + `eval-smoke.yml` check invariants on CPU.
+- **Pre-registered model check (decision rule):** stress task score with seed 42 at threshold 0.47: S1 0.150, S2 0.250, S3 0.275. Not every arm is below 0.20, so the rule keeps SmolLM2-135M. Recorded before the benchmark.
+- **What the 135M model does:** S1 loses 26 of 40 stress answers to the citation gate (no citation or wrong format), S2 12, S3 8. On the given set S1 has 12 of 14 rejected, matching the course reference. Content is often wrong even when the format is right (S3: "Express shipping usually takes three to five business days").
+- **Known fragility:** the abstain check matches "escalate for manual review"; one S3 answer wrote "The approved material is sufficient. Escalate for manual review." and counted as a refusal. Left unchanged (changing scoring after seeing outputs would be tuning); flagged for the failure analysis.
+- **Box moved:** generator (format), model (unmeasured until M5).
+- **Next:** M4.

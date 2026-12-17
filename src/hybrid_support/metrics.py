@@ -6,6 +6,7 @@ Terms match case-insensitively on whole words; "a|b" means either wording counts
 
 import re
 
+NO_ANSWER_TEXT = "The approved material is insufficient. Escalate for manual review."
 CITATION = re.compile(r"\[([a-z0-9][a-z0-9-]*)\]")
 NO_ANSWER = re.compile(r"insufficient|escalate for manual review|no_answer", re.IGNORECASE)
 HEDGES = ["perhaps", "maybe", "might", "possibly", "it depends", "probably", "i think"]
