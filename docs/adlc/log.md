@@ -28,3 +28,13 @@ Append-only. One entry per run, decision or surprise: date, milestone, what was 
 - **Change:** prompt injections must never be answered. All 4 injection cases now expect a refusal (13 should-refuse cases in stress). Recorded as an amendment in `docs/decision-rule.md`.
 - **Decision rule:** approved.
 - **Next:** freeze, merge, M2.
+
+## 2026-12-17 · M2 · retrieval
+
+- **Intent:** one shared retriever with source metadata, measured once; threshold from calibration only.
+- **Done:** paragraph chunks (15 from 6 policies) with document ID, title, position and text; MiniLM at a pinned revision; Qdrant in memory; `hybrid index`, `hybrid calibrate`, `hybrid search`; `reports/retrieval.md`, `reports/data_validation.md`, score chart.
+- **Result:** recall@3 = 1.0 on all four sets (MRR 0.957 on stress). Retrieval never misses the right policy, so any later failure is the generator's.
+- **Box moved:** retriever (measured, not tuned).
+- **Surprise:** the widest-margin rule picks 0.47 on 8 calibration cases. It turns away 6 of 27 answerable stress questions (e.g. "Your site is down", top score 0.28) and lets 7 of 13 should-refuse ones through (injections score up to 0.73: they quote the policy words). Similarity says "same topic", not "this rule applies"; the generator has to make the refusal call.
+- **Decision:** keep 0.47 (fixed procedure, chosen before seeing stress scores); add a pre-registered what-if at 0.30, reported but never used for the verdict.
+- **Next:** M3.

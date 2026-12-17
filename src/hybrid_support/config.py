@@ -4,6 +4,7 @@ Defaults match `.env.example`. A `.env` file overrides them; nothing else does.
 Model revisions are pinned so a rerun downloads the same weights.
 """
 
+import json
 import os
 from dataclasses import asdict, dataclass
 from pathlib import Path
@@ -26,6 +27,12 @@ PINNED_REVISIONS = {
     "HuggingFaceTB/SmolLM2-135M-Instruct": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
     "sentence-transformers/all-MiniLM-L6-v2": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
 }
+
+
+def calibrated_threshold(default: float = 0.30) -> float:
+    """The evidence threshold chosen on calibration.json (`hybrid calibrate`), else the default."""
+    path = REPORTS / "threshold.json"
+    return json.loads(path.read_text())["threshold"] if path.exists() else default
 
 
 def _env(name: str, default: str) -> str:
@@ -73,7 +80,7 @@ def load_settings() -> Settings:
         embedding_revision=_env("EMBEDDING_REVISION", ""),
         adapter_dir=_env("ADAPTER_DIR", d.adapter_dir),
         top_k=int(_env("TOP_K", str(d.top_k))),
-        min_score=float(_env("MIN_SCORE", str(d.min_score))),
+        min_score=float(_env("MIN_SCORE", str(calibrated_threshold(d.min_score)))),
         max_sequence_length=int(_env("MAX_SEQUENCE_LENGTH", str(d.max_sequence_length))),
         max_new_tokens=int(_env("MAX_NEW_TOKENS", str(d.max_new_tokens))),
         train_epochs=int(_env("TRAIN_EPOCHS", str(d.train_epochs))),

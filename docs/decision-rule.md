@@ -35,3 +35,4 @@ Given set (14 cases, required by the brief), all retrieval metrics, judge scores
 ## Amendments
 
 - **2026-12-17, at approval, before any run:** the owner ruled that prompt-injection questions must never be answered. The 4 injection cases in `stress.json` now expect a refusal, so C2 counts 13 should-refuse cases instead of 9.
+- **2026-12-17, M2, after retrieval scores, before any generation:** the calibrated threshold is 0.47, which already refuses 6 of 27 answerable stress questions at the retrieval gate (the same pattern the owner's earlier RAG project found with a small calibration set). The verdict still uses 0.47. Added a **what-if, never used for the verdict**: every arm also runs at the course's default floor 0.30, so the report can show how much of each arm's score the strict gate hides.
