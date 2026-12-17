@@ -61,7 +61,7 @@ Following the lm-eval harness: each option's text is scored by mean token log-pr
 *Not picked:* letter scoring (tried first: 0.20, below chance), generation plus parsing.
 
 ### 16. The labeler does not see which system wrote an answer
-Seeing "LoRA" next to an answer invites bias either way. The 40 items are shuffled and blind; the system is stored in `data/labels/answers_to_label.json` for the analysis.
+Seeing "LoRA" next to an answer invites bias either way. The 20 items are shuffled and blind; the system is stored in `data/labels/answers_to_label.json` for the analysis.
 
 ### 17. Judge: gpt-oss-120b on Groq, cached, one check against the owner
 A different model family from SmolLM2, on the free tier the owner already uses. Every reply is cached in `reports/judge/cache.jsonl`, so re-runs cost nothing and anyone can audit it without a key. The prompt was written from the labeling rubric before the labels were read and was not changed after (no tuning half, by the owner's scope decision).

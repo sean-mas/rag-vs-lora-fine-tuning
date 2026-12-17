@@ -86,16 +86,16 @@
   LoRA adapter, tested against a cheaper prompt fix under rules fixed in advance.</p>
   <div class="by">Sean Kress · github.com/sean-mas/rag-vs-lora-fine-tuning · December 2026</div>
 </div></section>
-<section class="slide"><div class="tracker">Executive summary</div><h2 class="title">A tiny local model gains real ground from fine-tuning, but a one-example prompt gets almost as far</h2><div class="cols wide"><div class="num-list"><div class="num-item"><div class="i">1</div><p><b>Fine-tuning pays off against plain RAG.</b> The adapter lifts the task score from 0.14 to 0.43 on the course questions (3×) and from 0.00 to 0.48 on changed policies.</p></div><div class="num-item"><div class="i">2</div><p><b>What it learns is format.</b> Valid citations rise from 7% to 77% of answers. Most remaining failures are wrong or missing facts.</p></div><div class="num-item"><div class="i">3</div><p><b>A one-example prompt nearly matches it on hard questions</b> (0.25 vs 0.28). The gain of +2.5 points misses the pre-registered +10, so the verdict is <b>Reject</b>.</p></div><div class="num-item"><div class="i">4</div><p><b>Model size is the ceiling.</b> When the adapter fails, it usually cites the right policy and then states a wrong or incomplete fact.</p></div></div>
+<section class="slide"><div class="tracker">Executive summary</div><h2 class="title">A tiny local model gains real ground from fine-tuning, but a one-example prompt gets almost as far</h2><div class="cols wide"><div class="num-list"><div class="num-item"><div class="i">1</div><p><b>Fine-tuning pays off against plain RAG.</b> The adapter lifts the task score from 0.14 to 0.43 on the given cases (3×) and from 0.00 to 0.48 on changed policies.</p></div><div class="num-item"><div class="i">2</div><p><b>What it learns is format.</b> Valid citations rise from 7% to 77% of answers. Most remaining failures are wrong or missing facts.</p></div><div class="num-item"><div class="i">3</div><p><b>A one-example prompt nearly matches it on hard questions</b> (0.25 vs 0.28). The gain of +2.5 points misses the pre-registered +10, so the verdict is <b>Reject</b>.</p></div><div class="num-item"><div class="i">4</div><p><b>Facts are the ceiling.</b> When the adapter fails, it usually cites the right policy and then states a wrong or incomplete fact, likely a limit of model size (not tested here).</p></div></div>
   <div style="display:flex;flex-direction:column;gap:18px;justify-content:center">
     <div class="box"><div class="label">Recommendation</div><p>For small local models, start with a worked
-    example in the prompt. Fine-tune when the answer format must be reliable. Use a larger model when the facts
-    must be right.</p></div>
+    example in the prompt. Fine-tune when the answer format must be reliable. For facts, a larger model is the
+    likely next lever (not tested here).</p></div>
     <div class="box"><div class="label">Verdict on the adapter</div><p><b>Reject</b>: no harm on refusals,
     changed policies or general skills, but no clear edge over the cheaper fix.</p></div></div></div><div class="foot"><span class="src">Source: reports/verdict.json, reports/runs/ (task score at threshold 0.47; adapter = mean of 5 seeds)</span><span>2</span></div></section>
-<section class="slide"><div class="tracker">Set-up</div><h2 class="title">The experiment uses the smallest practical model on purpose, to find where fine-tuning still pays off</h2><div class="cols"><div><h3>Why a 135M model</h3><ul>
+<section class="slide"><div class="tracker">Set-up</div><h2 class="title">The course's reference model is kept deliberately small, to find where fine-tuning still pays off</h2><div class="cols"><div><h3>Why a 135M model</h3><ul>
     <li><b>Runs anywhere:</b> a laptop or a free CI runner, no GPU, no API</li>
-    <li><b>Private and free:</b> no customer text leaves the machine</li>
+    <li><b>Private and free:</b> customer text stays on the machine (the optional grading judge aside)</li>
     <li><b>Cheap to tune:</b> about 10 seconds per adapter, 1.9 MB on disk</li>
     <li><b>A hard test for RAG:</b> my earlier projects used 120B cloud models; small models are where help matters most</li>
     <li>The switch to a 3× larger model was written down in advance, so the model could not be swapped for better numbers</li></ul></div>
@@ -117,7 +117,7 @@
   <div><h3>Engineering</h3><ul><li>One prompt file for training and every system</li><li>CI runs the real model on every pull request</li>
     <li>Every number is generated from saved run files</li></ul></div></div><div class="foot"><span class="src">Source: src/hybrid_support/ (pipeline.py, prompts.py, training.py); reports/retrieval.md</span><span>4</span></div></section>
 <section class="slide"><div class="tracker">Evaluation design</div><h2 class="title">The tests and the decision rule were fixed before any model ran, so results could not shape the rules</h2><div class="cols narrow"><table><tr><th>Test set</th><th class="n">Questions</th></tr>
-    <tr><td>Course questions</td><td class="n">14</td></tr>
+    <tr><td>Given cases (course)</td><td class="n">14</td></tr>
     <tr class="hi"><td>Stress: rewordings, near misses, injections</td><td class="n">40</td></tr>
     <tr><td>Changed policies (e.g. 30 → 45 days)</td><td class="n">12</td></tr>
     <tr><td>Everyday tasks · ARC-Easy (forgetting)</td><td class="n">20 · 100</td></tr>
@@ -129,13 +129,13 @@
     <ul><li><b>Task score:</b> share of questions fully right: cited, every key fact, no wrong claim, or a correct refusal</li>
     <li><b>Frozen:</b> a hash file checked in CI and a hook that blocks edits</li>
     <li><b>Statistics:</b> bootstrap over questions × seeds, McNemar test</li></ul></div></div><div class="foot"><span class="src">Source: docs/decision-rule.md; data/evaluation/ (eval.lock)</span><span>5</span></div></section>
-<section class="slide"><div class="tracker">Results</div><h2 class="title">Fine-tuning lifts plain RAG 3× on the course questions; on harder ones a prompt example nearly catches up</h2><div class="cols wide" style="gap:36px"><div class="fig"><img src="../images/results.png" alt="Task score per system and test set"></div>
+<section class="slide"><div class="tracker">Results</div><h2 class="title">Fine-tuning lifts plain RAG 3× on the given cases; on harder ones a prompt example nearly catches up</h2><div class="cols wide" style="gap:36px"><div class="fig"><img src="../images/results.png" alt="Task score per system and test set"></div>
   <div style="display:flex;flex-direction:column;gap:24px">
     <div class="kpi"><div class="v">+12.5</div><p>points over plain RAG on the stress set</p>
       <p class="ci">95% CI +4.0 to +23.0: a real gain</p></div>
     <div class="kpi"><div class="v soft">+2.5</div><p>points over the one-example prompt</p>
       <p class="ci">95% CI -7.5 to +12.0: within noise; +10 required</p></div>
-    <p style="font-size:13.5px;color:var(--mute)">Course questions closely resemble the training examples, which
+    <p style="font-size:13.5px;color:var(--mute)">The given cases closely resemble the training examples, which
     flatters the adapter there; the stress set decides.</p></div></div><div class="foot"><span class="src">Source: reports/runs/, reports/verdict.json. Bars: task score; adapter = mean of 5 seeds, whiskers = seed range</span><span>6</span></div></section>
 <section class="slide"><div class="tracker">Mechanism</div><h2 class="title">What the adapter learns is format: 77% of its answers carry a valid citation, against 7% for plain RAG</h2><div class="cols"><div><h3>Answers that pass the citation gate (stress set)</h3>
     <div class="bar"><span>Plain RAG</span><div class="track"><div class="fill" style="width:7%"></div></div><span class="n">7%</span></div>
@@ -151,7 +151,7 @@
   <div style="display:flex;flex-direction:column;gap:16px"><h3>Example</h3>
     <p><b>Question:</b> "How much does express shipping cost?" (the policies don't say)</p>
     <div class="quote">"Express shipping usually takes three to five business days. Express shipping usually takes
-    one to two business days. [shipping]"</div>
+    one to two business days. … [shipping]"</div>
     <p>Correct format, cited source, invented and contradictory content. Training on 16 examples teaches the form
     of an answer, not more knowledge or reasoning.</p></div></div><div class="foot"><span class="src">Source: reports/error_analysis.md (S3, mean of 5 seeds, threshold 0.47)</span><span>8</span></div></section>
 <section class="slide"><div class="tracker">Decision</div><h2 class="title">By the rule fixed in advance the verdict is Reject: the adapter does no harm, but its edge over a prompt is within noise</h2><div class="cols wide"><table><tr><th></th><th>Condition</th><th class="n">Result</th><th></th></tr><tr><td>C1</td><td>Beats the best prompt-only system by ≥ 10 points</td><td class="n">+2.5</td><td class="x">Fails</td></tr><tr><td>C2</td><td>Refuses as often (13 questions)</td><td class="n">6.4 vs 6</td><td class="y">Holds</td></tr><tr><td>C3</td><td>Follows changed policies</td><td class="n">0.48 vs 0.25</td><td class="y">Holds</td></tr><tr><td>C4</td><td>Forgets nothing (ARC-Easy)</td><td class="n">0.56 vs 0.55</td><td class="y">Holds</td></tr></table>
@@ -173,10 +173,10 @@
     with the policies; on the changed copy it flags <b>7 of 16</b> examples to update before the next
     retraining.</p><pre style="margin-top:14px">$ uv run hybrid policy-check
 7 training examples quote policy values that changed.</pre></div></div><div class="foot"><span class="src">Source: reports/runs/ (changed-policy set); .github/workflows/policy-change.yml</span><span>11</span></div></section>
-<section class="slide"><div class="tracker">Implications and limits</div><h2 class="title">For small local models: prompt first, fine-tune for format, scale the model for facts</h2><div class="cols"><div><h3>Implications</h3><ul>
+<section class="slide"><div class="tracker">Implications and limits</div><h2 class="title">For small local models: prompt first, fine-tune for format, and expect a ceiling on facts</h2><div class="cols"><div><h3>Implications</h3><ul>
     <li><b>Try the prompt first.</b> One worked example captured most of the adapter's gain at no training cost</li>
     <li><b>Fine-tune for reliability of form.</b> The adapter was the most consistent at citing</li>
-    <li><b>Expect a fact ceiling.</b> At 135M parameters neither method stops invented details</li>
+    <li><b>Expect a fact ceiling.</b> At 135M parameters neither method stops invented details; a larger model is the untested next step</li>
     <li><b>Test changes like code.</b> Frozen sets, a fixed rule and CI made the result trustworthy</li></ul></div>
   <div><h3>Limits of this experiment</h3><ul>
     <li>One model size; larger models were deliberately out of scope</li>

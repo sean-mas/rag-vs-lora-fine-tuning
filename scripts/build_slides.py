@@ -161,7 +161,7 @@ def main() -> None:
     items = [
         (
             f"<b>Fine-tuning pays off against plain RAG.</b> The adapter lifts the task score from "
-            f"{ts('cases', 'S1'):.2f} to {ts('cases', 'S3'):.2f} on the course questions ({given_x:.0f}×) and from "
+            f"{ts('cases', 'S1'):.2f} to {ts('cases', 'S3'):.2f} on the given cases ({given_x:.0f}×) and from "
             f"{ts('counterfactual', 'S1'):.2f} to {ts('counterfactual', 'S3'):.2f} on changed policies."
         ),
         (
@@ -174,8 +174,8 @@ def main() -> None:
             f"is <b>{v['verdict']}</b>."
         ),
         (
-            "<b>Model size is the ceiling.</b> When the adapter fails, it usually cites the right policy and then "
-            "states a wrong or incomplete fact."
+            "<b>Facts are the ceiling.</b> When the adapter fails, it usually cites the right policy and then "
+            "states a wrong or incomplete fact, likely a limit of model size (not tested here)."
         ),
     ]
     lis = "".join(
@@ -189,8 +189,8 @@ def main() -> None:
             f"""<div class="cols wide"><div class="num-list">{lis}</div>
   <div style="display:flex;flex-direction:column;gap:18px;justify-content:center">
     <div class="box"><div class="label">Recommendation</div><p>For small local models, start with a worked
-    example in the prompt. Fine-tune when the answer format must be reliable. Use a larger model when the facts
-    must be right.</p></div>
+    example in the prompt. Fine-tune when the answer format must be reliable. For facts, a larger model is the
+    likely next lever (not tested here).</p></div>
     <div class="box"><div class="label">Verdict on the adapter</div><p><b>{v["verdict"]}</b>: no harm on refusals,
     changed policies or general skills, but no clear edge over the cheaper fix.</p></div></div></div>""",
             "reports/verdict.json, reports/runs/ (task score at threshold 0.47; adapter = mean of 5 seeds)",
@@ -201,10 +201,10 @@ def main() -> None:
         slide(
             3,
             "Set-up",
-            "The experiment uses the smallest practical model on purpose, to find where fine-tuning still pays off",
+            "The course's reference model is kept deliberately small, to find where fine-tuning still pays off",
             """<div class="cols"><div><h3>Why a 135M model</h3><ul>
     <li><b>Runs anywhere:</b> a laptop or a free CI runner, no GPU, no API</li>
-    <li><b>Private and free:</b> no customer text leaves the machine</li>
+    <li><b>Private and free:</b> customer text stays on the machine (the optional grading judge aside)</li>
     <li><b>Cheap to tune:</b> about 10 seconds per adapter, 1.9 MB on disk</li>
     <li><b>A hard test for RAG:</b> my earlier projects used 120B cloud models; small models are where help matters most</li>
     <li>The switch to a 3× larger model was written down in advance, so the model could not be swapped for better numbers</li></ul></div>
@@ -244,7 +244,7 @@ def main() -> None:
             "Evaluation design",
             "The tests and the decision rule were fixed before any model ran, so results could not shape the rules",
             """<div class="cols narrow"><table><tr><th>Test set</th><th class="n">Questions</th></tr>
-    <tr><td>Course questions</td><td class="n">14</td></tr>
+    <tr><td>Given cases (course)</td><td class="n">14</td></tr>
     <tr class="hi"><td>Stress: rewordings, near misses, injections</td><td class="n">40</td></tr>
     <tr><td>Changed policies (e.g. 30 → 45 days)</td><td class="n">12</td></tr>
     <tr><td>Everyday tasks · ARC-Easy (forgetting)</td><td class="n">20 · 100</td></tr>
@@ -264,7 +264,7 @@ def main() -> None:
         slide(
             6,
             "Results",
-            f"Fine-tuning lifts plain RAG {given_x:.0f}× on the course questions; on harder ones a prompt example nearly "
+            f"Fine-tuning lifts plain RAG {given_x:.0f}× on the given cases; on harder ones a prompt example nearly "
             "catches up",
             f"""<div class="cols wide" style="gap:36px"><div class="fig"><img src="../images/results.png" alt="Task score per system and test set"></div>
   <div style="display:flex;flex-direction:column;gap:24px">
@@ -272,7 +272,7 @@ def main() -> None:
       <p class="ci">95% CI {pts(b["stress"]["ci95"][0])} to {pts(b["stress"]["ci95"][1])}: a real gain</p></div>
     <div class="kpi"><div class="v soft">{pts(gain)}</div><p>points over the one-example prompt</p>
       <p class="ci">95% CI {pts(c["C1"]["ci95"][0])} to {pts(c["C1"]["ci95"][1])}: within noise; +10 required</p></div>
-    <p style="font-size:13.5px;color:var(--mute)">Course questions closely resemble the training examples, which
+    <p style="font-size:13.5px;color:var(--mute)">The given cases closely resemble the training examples, which
     flatters the adapter there; the stress set decides.</p></div></div>""",
             "reports/runs/, reports/verdict.json. Bars: task score; adapter = mean of 5 seeds, whiskers = seed range",
         )
@@ -322,7 +322,7 @@ def main() -> None:
   <div style="display:flex;flex-direction:column;gap:16px"><h3>Example</h3>
     <p><b>Question:</b> "How much does express shipping cost?" (the policies don't say)</p>
     <div class="quote">"Express shipping usually takes three to five business days. Express shipping usually takes
-    one to two business days. [shipping]"</div>
+    one to two business days. … [shipping]"</div>
     <p>Correct format, cited source, invented and contradictory content. Training on 16 examples teaches the form
     of an answer, not more knowledge or reasoning.</p></div></div>""",
             "reports/error_analysis.md (S3, mean of 5 seeds, threshold 0.47)",
@@ -407,11 +407,11 @@ def main() -> None:
         slide(
             12,
             "Implications and limits",
-            "For small local models: prompt first, fine-tune for format, scale the model for facts",
+            "For small local models: prompt first, fine-tune for format, and expect a ceiling on facts",
             f"""<div class="cols"><div><h3>Implications</h3><ul>
     <li><b>Try the prompt first.</b> One worked example captured most of the adapter's gain at no training cost</li>
     <li><b>Fine-tune for reliability of form.</b> The adapter was the most consistent at citing</li>
-    <li><b>Expect a fact ceiling.</b> At 135M parameters neither method stops invented details</li>
+    <li><b>Expect a fact ceiling.</b> At 135M parameters neither method stops invented details; a larger model is the untested next step</li>
     <li><b>Test changes like code.</b> Frozen sets, a fixed rule and CI made the result trustworthy</li></ul></div>
   <div><h3>Limits of this experiment</h3><ul>
     <li>One model size; larger models were deliberately out of scope</li>
