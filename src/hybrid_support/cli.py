@@ -92,6 +92,78 @@ def search(question: str) -> None:
 
 
 @main.command()
+@click.option("--seed", type=int, default=None, help="One seed (default: RANDOM_SEED).")
+@click.option("--all-seeds", is_flag=True, help="Train the five benchmark seeds.")
+@click.option("--epochs", type=int, default=None, help="Override TRAIN_EPOCHS (the CI smoke test uses 1).")
+def train(seed: int | None, all_seeds: bool, epochs: int | None) -> None:
+    """Train LoRA adapter(s) locally with PEFT; save each to artifacts/adapters/seed-<n>/."""
+    from .training import SEEDS
+    from .training import train as run_training
+
+    settings = load_settings()
+    for s in SEEDS if all_seeds else [seed if seed is not None else settings.random_seed]:
+        summary = run_training(settings, s, epochs=epochs, log=click.echo)
+        click.echo(
+            f"seed {s}: loss {summary.loss_per_epoch[0]} -> {summary.loss_per_epoch[-1]}, "
+            f"{summary.trainable_parameters:,} of {summary.total_parameters:,} parameters trainable "
+            f"({summary.trainable_share:.3%}), {summary.seconds}s on {summary.device}, saved to {summary.adapter_path}"
+        )
+    from .training_report import write_training_report
+
+    for path in write_training_report():
+        click.echo(f"wrote {path}")
+
+
+@main.command()
+@click.argument("question")
+@click.option("--system", "arm", default="S3", type=click.Choice(["S0", "S1", "S2", "S3"]), show_default=True)
+@click.option("--seed", type=int, default=42, show_default=True, help="Which adapter S3 loads.")
+def ask(question: str, arm: str, seed: int) -> None:
+    """Answer one question with one system; shows evidence, status and the raw answer."""
+    from .generation import Generator
+    from .pipeline import ARMS, answer
+    from .retrieval import Retriever
+    from .training import adapter_dir
+
+    settings = load_settings()
+    adapters = {}
+    if ARMS[arm]["adapter"]:
+        path = adapter_dir(settings, seed)
+        if not path.exists():
+            raise click.ClickException(
+                f"No adapter at {path}: run `uv run hybrid train --seed {seed}` first."
+            )
+        adapters = {f"seed-{seed}": str(path)}
+    gen = Generator(settings, adapters)
+    a = answer(question, arm, Retriever(settings), gen, adapter=next(iter(adapters), None))
+    click.echo(f"{arm} ({ARMS[arm]['label']})  status: {a.status} ({a.reason})")
+    if a.top_score is not None:
+        click.echo(f"retrieved: {', '.join(a.retrieved_chunks)}  top score {a.top_score:.3f}")
+    click.echo(f"\n{a.answer or '(no generation: retrieval abstained)'}")
+
+
+@main.command()
+@click.option("--seed", type=int, default=42, show_default=True)
+def smoke(seed: int) -> None:
+    """CI regression invariants with the real model: statuses, citation gate, shared evidence, adapter active."""
+    from .smoke import run_smoke
+    from .training import adapter_dir
+
+    settings = load_settings()
+    failures, rows = run_smoke(settings, str(adapter_dir(settings, seed)))
+    counts = {}
+    for r in rows:
+        counts.setdefault(r["arm"], {}).setdefault(r["status"], 0)
+        counts[r["arm"]][r["status"]] += 1
+    click.echo(f"{len(rows)} answers on the given set: {counts}")
+    for f in failures:
+        click.echo(f"FAIL {f}")
+    if failures:
+        raise SystemExit(1)
+    click.echo("All invariants hold.")
+
+
+@main.command()
 @click.option("--yes", is_flag=True, help="Confirm the owner approved the eval sets.")
 def freeze(yes: bool) -> None:
     """Write data/evaluation/eval.lock (SHA-256 per file). Only after the owner's M1 approval."""

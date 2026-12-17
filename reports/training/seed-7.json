@@ -1,0 +1,46 @@
+{
+  "seed": 7,
+  "base_model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "base_model_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "adapter_path": "artifacts/adapters/seed-7",
+  "device": "mps",
+  "lora": {
+    "r": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ]
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "batch_size": 1,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "weight_decay": 0.01
+  },
+  "epochs": 8,
+  "learning_rate": 0.0002,
+  "max_sequence_length": 256,
+  "prompt_format": "tokenizer chat template: system + user('Evidence: ... Question: ...') + assistant answer; loss on answer tokens only",
+  "training_data_sha256": "a842ca7e98e2f0e37877f0c6d8d60b62479b217e1e0338ef0187b9fd6e65de07",
+  "examples": 16,
+  "trainable_parameters": 460800,
+  "total_parameters": 134975808,
+  "trainable_share": 0.00341,
+  "loss_per_epoch": [
+    1.5954,
+    1.3713,
+    1.1384,
+    0.9604,
+    0.8407,
+    0.7301,
+    0.6269,
+    0.5101
+  ],
+  "seconds": 9.6,
+  "adapter_sha256": "3e07eb642c572dba8a41e189d61270688a126ca369fe8a4e4f72ed12cc83fee5"
+}

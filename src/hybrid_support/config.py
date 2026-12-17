@@ -49,7 +49,8 @@ class Settings:
     adapter_dir: str = "artifacts/adapters"
     top_k: int = 3
     min_score: float = 0.30
-    max_sequence_length: int = 256
+    max_sequence_length: int = 256  # training: prompt + answer
+    max_prompt_tokens: int = 512  # inference: S2 carries one worked example, so prompts run longer
     max_new_tokens: int = 80
     train_epochs: int = 8
     learning_rate: float = 2e-4
@@ -82,6 +83,7 @@ def load_settings() -> Settings:
         top_k=int(_env("TOP_K", str(d.top_k))),
         min_score=float(_env("MIN_SCORE", str(calibrated_threshold(d.min_score)))),
         max_sequence_length=int(_env("MAX_SEQUENCE_LENGTH", str(d.max_sequence_length))),
+        max_prompt_tokens=int(_env("MAX_PROMPT_TOKENS", str(d.max_prompt_tokens))),
         max_new_tokens=int(_env("MAX_NEW_TOKENS", str(d.max_new_tokens))),
         train_epochs=int(_env("TRAIN_EPOCHS", str(d.train_epochs))),
         learning_rate=float(_env("LEARNING_RATE", str(d.learning_rate))),
