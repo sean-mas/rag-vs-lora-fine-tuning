@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Hybrid RAG + LoRA support assistant (repo `sean-mas/rag-vs-lora-fine-tuning`, private until the owner says otherwise). Spiced MLE course, fine-tuning + RAG project, Northstar support data. Question: does a LoRA adapter beat a prompt fix on the same retriever, and does it go stale when a policy changes? Own package in `src/hybrid_support/`. The course's reference `solution/` sits in the working folder but is git-ignored: a cross-check only, never copied in.
+Hybrid RAG + LoRA support assistant (repo `sean-mas/rag-vs-lora-fine-tuning`, public since 2026-12-18). Spiced MLE course, fine-tuning + RAG project, Northstar support data. Question: does a LoRA adapter beat a prompt fix on the same retriever, and does it go stale when a policy changes? Own package in `src/hybrid_support/`. The course's reference `solution/` sits in the working folder but is git-ignored: a cross-check only, never copied in.
 
 Precedence: the owner's words in the current session > this file > `~/.claude/CLAUDE.md`.
 
@@ -75,5 +75,5 @@ Course conventions: `checkout@v6`, `setup-uv@v7` with uv 0.13.5, `permissions` a
 - M6 merged; `v1.0.0` released (private): adapter retrained in CI, report, verdict. `policy-change.yml` demo run flagged 7 of 16 training rows.
 - 2026-12-17 owner decisions: story = deliberate small-model experiment; **no more models and no more benchmark runs** (360M and cloud baselines out of scope). Slides restyled as a consulting deck.
 - 2026-12-18 M8: judge graded every answer (stress judge task score S2 0.175, S3 0.255; verdict unchanged). `v1.1.0` released. Owner keeps the commit email visible.
-- Next: the owner's final check, then the owner makes the repo public (then change "private until the owner says otherwise" above).
+- 2026-12-18: owner checked and made the repo public. Project complete.
 - Open: deadline (Q1); adapter on Hugging Face Hub needs the owner's token and OK (Q6).
