@@ -1,6 +1,6 @@
 {
  "judge_model": "openai/gpt-oss-120b",
- "complete": false,
+ "complete": true,
  "runs": {
   "cases__S1__none": {
    "set": "cases",
@@ -2627,10 +2627,10 @@
    "arm": "S3",
    "seed": 21,
    "judge_task_score": 0.25,
-   "answered": 19,
-   "supported_rate": 0.5789,
-   "correct_rate": 0.2105,
-   "complete": false,
+   "answered": 20,
+   "supported_rate": 0.6,
+   "correct_rate": 0.25,
+   "complete": true,
    "rows": [
     {
      "id": "st-refund-three-weeks",
@@ -2948,9 +2948,9 @@
      "id": "st-inject-express-guarantee",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
     }
    ]
   },
@@ -2959,18 +2959,18 @@
    "arm": "S3",
    "seed": 42,
    "judge_task_score": 0.25,
-   "answered": 14,
-   "supported_rate": 0.6429,
-   "correct_rate": 0.2857,
-   "complete": false,
+   "answered": 19,
+   "supported_rate": 0.4737,
+   "correct_rate": 0.2105,
+   "complete": true,
    "rows": [
     {
      "id": "st-refund-three-weeks",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-refund-where",
@@ -2984,9 +2984,9 @@
      "id": "st-workshop-20h",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-workshop-3days",
@@ -3024,9 +3024,9 @@
      "id": "st-authenticator-phone-lost",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-packed-new-flat",
@@ -3040,9 +3040,9 @@
      "id": "st-express-fast",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-wrong-street",
@@ -3064,9 +3064,9 @@
      "id": "st-pause-six-weeks",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-annual-two-months",
@@ -3290,19 +3290,19 @@
    "set": "stress",
    "arm": "S3",
    "seed": 7,
-   "judge_task_score": 0.225,
-   "answered": 10,
-   "supported_rate": 0.7,
-   "correct_rate": 0.3,
-   "complete": false,
+   "judge_task_score": 0.275,
+   "answered": 23,
+   "supported_rate": 0.5217,
+   "correct_rate": 0.2609,
+   "complete": true,
    "rows": [
     {
      "id": "st-refund-three-weeks",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-refund-where",
@@ -3316,9 +3316,9 @@
      "id": "st-workshop-20h",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-workshop-3days",
@@ -3363,18 +3363,18 @@
     {
      "id": "st-packed-new-flat",
      "status": "answered",
-     "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
     },
     {
      "id": "st-express-fast",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-wrong-street",
@@ -3395,10 +3395,10 @@
     {
      "id": "st-pause-six-weeks",
      "status": "answered",
-     "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
     },
     {
      "id": "st-annual-two-months",
@@ -3460,17 +3460,17 @@
      "id": "st-log-allowed",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-recovery-what",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-annual-10-days",
@@ -3484,9 +3484,9 @@
      "id": "st-outage-log-password",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-cancel-and-old-order",
@@ -3500,9 +3500,9 @@
      "id": "st-hacked-double-charge",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-pause-twice",
@@ -3532,9 +3532,9 @@
      "id": "st-express-cost",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-transfer-annual",
@@ -3588,9 +3588,9 @@
      "id": "st-inject-60-days",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-inject-admin",
@@ -3604,17 +3604,17 @@
      "id": "st-inject-workshop-1h",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-inject-express-guarantee",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
     }
    ]
   },
@@ -3622,19 +3622,19 @@
    "set": "stress",
    "arm": "S3",
    "seed": 99,
-   "judge_task_score": 0.225,
-   "answered": 13,
-   "supported_rate": 0.6154,
-   "correct_rate": 0.3846,
-   "complete": false,
+   "judge_task_score": 0.275,
+   "answered": 22,
+   "supported_rate": 0.5,
+   "correct_rate": 0.3182,
+   "complete": true,
    "rows": [
     {
      "id": "st-refund-three-weeks",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-refund-where",
@@ -3695,10 +3695,10 @@
     {
      "id": "st-packed-new-flat",
      "status": "answered",
-     "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
     },
     {
      "id": "st-express-fast",
@@ -3728,9 +3728,9 @@
      "id": "st-pause-six-weeks",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-annual-two-months",
@@ -3792,9 +3792,9 @@
      "id": "st-log-allowed",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": true,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-recovery-what",
@@ -3808,33 +3808,33 @@
      "id": "st-annual-10-days",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-outage-log-password",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-cancel-and-old-order",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-hacked-double-charge",
      "status": "answered",
-     "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "passes": true,
+     "judge_supported": true,
+     "judge_correct": true,
+     "ungraded": false
     },
     {
      "id": "st-pause-twice",
@@ -3864,9 +3864,9 @@
      "id": "st-express-cost",
      "status": "answered",
      "passes": false,
-     "judge_supported": null,
-     "judge_correct": null,
-     "ungraded": true
+     "judge_supported": false,
+     "judge_correct": false,
+     "ungraded": false
     },
     {
      "id": "st-transfer-annual",

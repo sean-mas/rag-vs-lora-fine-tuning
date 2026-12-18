@@ -1,6 +1,6 @@
 [project]
 name = "rag-vs-lora-fine-tuning"
-version = "1.0.0"
+version = "1.1.0"
 description = "Hybrid RAG + LoRA support assistant benchmarked against baseline RAG and a few-shot prompt control on a frozen eval contract."
 requires-python = ">=3.13.17"
 dependencies = [

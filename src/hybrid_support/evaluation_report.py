@@ -517,6 +517,20 @@ START, END = "<!-- results:start -->", "<!-- results:end -->"
 EXAMPLE_ID = "st-window-days"
 
 
+def _judge_gap() -> str:
+    """One sentence on the judge's stress-set view, when every stress answer is graded."""
+    scores = _j("judge/scores.json")
+    if not scores or not scores.get("complete"):
+        return ""
+    runs = scores["runs"]
+    s2 = runs["stress__S2__none"]["judge_task_score"]
+    s3 = mean(r["judge_task_score"] for k, r in runs.items() if k.startswith("stress__S3__"))
+    return (
+        f" Graded by the judge, the stress-set gap between the prompt fix and the adapter is wider ({s2:.3f} vs "
+        f"{s3:.3f}); the judge is a second opinion, so the pre-registered verdict stands."
+    )
+
+
 def readme_results() -> str:
     """The README's results block, from reports/verdict.json and the run files."""
     verdict = _j("verdict.json")
@@ -621,7 +635,7 @@ def readme_results() -> str:
                 f"An LLM judge (`{judge_check['judge_model']}`) and the keyword rules each agree with my own blind labels "
                 f"on {judge_check['correct']['agree']} and {judge_check['rules_vs_owner_correct']['agree']} of "
                 f"{judge_check['n']} answers: automatic grading of a model this small is noisy, so the verdict rests on "
-                "transparent rules and a pre-registered threshold, not on the judge."
+                "transparent rules and a pre-registered threshold, not on the judge." + _judge_gap()
             ),
         ]
     lines.append(END)

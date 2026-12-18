@@ -34,7 +34,7 @@ A real answer from the hybrid (seed 42, stress set, status `answered`):
 
 Verdict: **Reject** (Keep = all hold, Revise = C1 holds, Reject = C1 fails).
 
-An LLM judge (`openai/gpt-oss-120b`) and the keyword rules each agree with my own blind labels on 12 and 12 of 20 answers: automatic grading of a model this small is noisy, so the verdict rests on transparent rules and a pre-registered threshold, not on the judge.
+An LLM judge (`openai/gpt-oss-120b`) and the keyword rules each agree with my own blind labels on 12 and 12 of 20 answers: automatic grading of a model this small is noisy, so the verdict rests on transparent rules and a pre-registered threshold, not on the judge. Graded by the judge, the stress-set gap between the prompt fix and the adapter is wider (0.175 vs 0.255); the judge is a second opinion, so the pre-registered verdict stands.
 <!-- results:end -->
 
 [Evaluation report](reports/evaluation_report.md) · [Benchmark tables](reports/benchmark.md) · [Every answer with its evidence](reports/traces.html) · [Error analysis](reports/error_analysis.md) · [Decision rule](docs/decision-rule.md) · [Decisions](docs/decisions.md) · [Build log](docs/adlc/log.md) · [Slides](docs/presentation.pdf)
@@ -105,7 +105,7 @@ flowchart LR
 - **One model size, on purpose.** The experiment is about the low end. A pre-registered switch to SmolLM2-360M would have triggered only if every system scored below 0.20; two didn't, and larger models were kept out of scope. A stronger model may follow the evidence well enough without any adapter.
 - **Small samples.** 40 stress questions and 5 seeds give a wide interval for the key comparison (C1 above). The verdict would need a much larger effect to change.
 - **Keyword scoring is noisy.** The rules check for key words, not meaning: on my 20 hand-labeled answers they agree with me only 12 times, and so does the judge. Twenty labels are too few to tell which grader is better.
-- **The judge is incomplete.** The Groq free tier allows 100 requests a day for this model; the report shows which runs are fully graded and marks the rest.
+- **The judge is only checked on 20 labels.** It graded every answer, but its agreement with my labels is as weak as the rules'. It is reported as a second opinion; the verdict uses the pre-registered rules.
 - **The threshold is strict.** Chosen on only 8 calibration questions, it refuses some answerable questions for every system. A pre-registered what-if at 0.30 is in the benchmark tables; it does not change the ranking.
 
 ## Quick start

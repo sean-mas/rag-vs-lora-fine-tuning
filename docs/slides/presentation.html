@@ -165,7 +165,7 @@
     <tr><td>LLM judge (gpt-oss-120b on Groq)</td><td class="n">12 of 20</td></tr></table></div>
   <div><h3>What this means</h3><ul><li>Most disagreements: a right first sentence followed by an invented next step</li>
     <li>The judge fails any invented step; my own labels were more lenient, and wrong twice</li>
-    <li>The judge sees a <b>larger</b> adapter advantage than the rules, so the rules are the conservative choice</li><li>28 answers are still waiting for the judge (free-tier daily limit)</li></ul></div></div><div class="foot"><span class="src">Source: reports/judge/owner_check.json, reports/judge/scores.json; data/labels/owner_labels.json</span><span>10</span></div></section>
+    <li>The judge sees a <b>larger</b> adapter advantage than the rules on the stress set (0.175 vs 0.255; rules 0.250 vs 0.275), so the rules are the conservative choice</li></ul></div></div><div class="foot"><span class="src">Source: reports/judge/owner_check.json, reports/judge/scores.json; data/labels/owner_labels.json</span><span>10</span></div></section>
 <section class="slide"><div class="tracker">Operations</div><h2 class="title">Retrieval absorbs a policy change at once; the adapter's training data needs a check before it goes stale</h2><div class="cols"><div><h3>RAG is current immediately</h3><p>Retrieval reads the policy files, so a new
     value is used as soon as the file changes. On 12 changed values the adapter repeated an old trained value
     <b>0 times</b>: it learned style, not facts.</p></div>

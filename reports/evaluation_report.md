@@ -103,7 +103,7 @@ Agreement is weak for both automatic graders. Most disagreements are half-right 
 | cases | S3 (5 of 5 seeds) | 0.343 | 8.2 | 46% | 34% |
 | stress | S1 | 0.150 | 2.0 | 50% | 0% |
 | stress | S2 | 0.175 | 16.0 | 19% | 12% |
-| stress | S3 (1 of 5 seeds) | 0.225 | 22.0 | 45% | 18% |
+| stress | S3 (5 of 5 seeds) | 0.255 | 21.2 | 51% | 24% |
 | counterfactual | S1 | 0.000 | 0.0 | – | – |
 | counterfactual | S2 | 0.083 | 4.0 | 25% | 25% |
 | counterfactual | S3 (5 of 5 seeds) | 0.317 | 8.6 | 47% | 46% |
