@@ -144,6 +144,8 @@ def main() -> None:
     s1_rejected = runs["stress"]["S1"][0]["summary"]["rejected"]
     ungraded = sum(1 for run in judge["runs"].values() for row in run["rows"] if row.get("ungraded"))
     given_x = ts("cases", "S3") / ts("cases", "S1")
+    judge_s2 = judge["runs"]["stress__S2__none"]["judge_task_score"]
+    judge_s3 = mean(r["judge_task_score"] for k, r in judge["runs"].items() if k.startswith("stress__S3__"))
     gain = c["C1"]["gain"]
 
     slides = []
@@ -382,7 +384,7 @@ def main() -> None:
     <tr><td>LLM judge (gpt-oss-120b on Groq)</td><td class="n">{jc["correct"]["agree"]} of {jc["n"]}</td></tr></table></div>
   <div><h3>What this means</h3><ul><li>Most disagreements: a right first sentence followed by an invented next step</li>
     <li>The judge fails any invented step; my own labels were more lenient, and wrong twice</li>
-    <li>The judge sees a <b>larger</b> adapter advantage than the rules, so the rules are the conservative choice</li>{ungraded_li}</ul></div></div>""",
+    <li>The judge sees a <b>larger</b> adapter advantage than the rules on the stress set ({judge_s2:.3f} vs {judge_s3:.3f}; rules {ts("stress", "S2"):.3f} vs {ts("stress", "S3"):.3f}), so the rules are the conservative choice</li>{ungraded_li}</ul></div></div>""",
             "reports/judge/owner_check.json, reports/judge/scores.json; data/labels/owner_labels.json",
         )
     )

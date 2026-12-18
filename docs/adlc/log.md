@@ -87,3 +87,9 @@ Append-only. One entry per run, decision or surprise: date, milestone, what was 
 - **Public-readiness check:** no secrets, tokens, local paths or `solution/` anywhere in git history; licence now credits neuefische GmbH for the course material and AllenAI (CC BY-SA 4.0) for the ARC sample.
 - **Lesson:** the generator was inherited from the course default without an explicit owner decision. New CLAUDE.md rule: the owner picks every model.
 - **Independent portfolio review** (fresh reviewer, read-only): fixed inconsistent ungraded counts, a stale "40 labels" note, the "every failure is the generator's" overstatement, two untested claims about model size (now marked "not tested here"), the privacy claim (the optional judge sends answers to Groq), an unmarked cut in a quoted answer, stale M5 wording and an unlabeled table in `benchmark.md`, and the package version (now 1.0.0). README now leads with a one-line verdict and shows a real answer from the run files.
+
+## 2026-12-18 · M8 · Judge complete, v1.1.0
+
+- **Judge:** the last 28 answers graded after the Groq daily limit reset; every run is now complete. On the stress set the judge scores the prompt fix 0.175 and the adapter 0.255 (mean of 5 seeds), a wider gap than the rules (0.250 vs 0.275). The verdict stays Reject: the decision rule was pre-registered on the rule-based task score, and the judge agrees with the owner's labels no better than the rules do (12 of 20).
+- **Owner decisions:** keep the commit email visible; no history rewrite.
+- **Release:** v1.1.0 with the complete report.
