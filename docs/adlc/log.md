@@ -93,3 +93,4 @@ Append-only. One entry per run, decision or surprise: date, milestone, what was 
 - **Judge:** the last 28 answers graded after the Groq daily limit reset; every run is now complete. On the stress set the judge scores the prompt fix 0.175 and the adapter 0.255 (mean of 5 seeds), a wider gap than the rules (0.250 vs 0.275). The verdict stays Reject: the decision rule was pre-registered on the rule-based task score, and the judge agrees with the owner's labels no better than the rules do (12 of 20).
 - **Owner decisions:** keep the commit email visible; no history rewrite.
 - **Release:** v1.1.0 with the complete report.
+- **Public:** the owner checked the final state and made the repo public on 2026-12-18.
